@@ -17,7 +17,8 @@ upstream, a better description, a broken icon.
 2. Pin images to a version (`:1.4.2`), not `latest`, where the project publishes versions.
 3. Run `npm ci`, then `npm run validate`. It must say `0 errors`.
 4. Install the changed app on My Own Data Center to check it: push to your fork, then **App Store › Stores › Add by
-   link** with your fork's address. Remove it again afterwards.
+   link** with your fork's address. Remove it again afterwards. On the server itself, `modc` shows the address and
+   opens the app; `modc logs` shows recent logs and `modc uninstall` removes it.
 5. Open the pull request and say what changed and how you tested it.
 
 The listing format is described in the
