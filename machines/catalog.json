@@ -334,6 +334,19 @@
       "sha256": "49065f7e818867275fa4a01a1aecf5deaf8e77c39cdd8cde5cbd7a2ca22afb78"
     },
     {
+      "id": "omarchy-4.6.1-amd64",
+      "familyId": "omarchy",
+      "name": "Omarchy",
+      "version": "4.6.1",
+      "arch": "amd64",
+      "kind": "iso",
+      "install": "omarchy",
+      "requiresDiskEncryption": true,
+      "url": "https://iso.omarchy.org/omarchy-4.6.1-x86.iso",
+      "sha256": "9421056d1963885737e2748ccd8e4c64776a04c335588c8dd70c97b621d4a594",
+      "sizeMb": 6428
+    },
+    {
       "id": "omarchy-4.5.0-amd64",
       "familyId": "omarchy",
       "name": "Omarchy",
