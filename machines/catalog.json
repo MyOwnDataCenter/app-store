@@ -275,7 +275,7 @@
       "firmware": "efi",
       "url": "https://github.com/calledtoconstruct/up/releases/download/0.6.2/up-0.6.2-amd64.qcow2",
       "sha256": "e067a340fd7d363b7551c66764d7593988a1704bf2a2fdbb0d5c763f51435be4",
-      "sizeMb": 1375,
+      "sizeMb": 1442,
       "adminGroup": "wheel",
       "minDiskGb": 40
     },
