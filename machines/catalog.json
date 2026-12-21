@@ -266,15 +266,15 @@
       "adminGroup": "wheel"
     },
     {
-      "id": "up-0.6.3-amd64",
+      "id": "up-0.6.4-amd64",
       "familyId": "up",
       "name": "Up Linux",
-      "version": "0.6.3",
+      "version": "0.6.4",
       "arch": "amd64",
       "kind": "cloud",
       "firmware": "efi",
-      "url": "https://github.com/calledtoconstruct/up/releases/download/0.6.3/up-0.6.3-amd64.qcow2",
-      "sha256": "8285da7d834fcafcee892e47aa0d8bfc3f31a9b42d188ab0d38fc31b2c77bcac",
+      "url": "https://github.com/calledtoconstruct/up/releases/download/0.6.4/up-0.6.4-amd64.qcow2",
+      "sha256": "f054838367f2750d45b7eff5e3f19d9aa49375635e8316a0e0b61c5ccc07a5a7",
       "sizeMb": 1444,
       "adminGroup": "wheel",
       "minDiskGb": 40
