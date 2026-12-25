@@ -179,3 +179,36 @@ test('websurfx pins the published 1.0.0-hybrid image and keeps id and port', asy
 	assert.equal(String(app.version), '1.0.0-hybrid')
 	assert.ok(images(doc).some((img) => img.includes('neonmmd/websurfx:1.0.0-hybrid')), images(doc).join('\n'))
 })
+
+test('bracket keeps the previous postgres image so Update does not jump majors', async () => {
+	const app = await listing('bracket')
+	const doc = await compose('bracket')
+	assert.equal(app.id, 'bracket')
+	assert.equal(app.port, 10098)
+	assert.equal(String(app.version), 'v3.0.0-rc1')
+	assert.ok(images(doc).some((img) => img.includes('bracket:v3.0.0-rc1')), images(doc).join('\n'))
+	assert.ok(images(doc).some((img) => img === 'postgres'), images(doc).join('\n'))
+	assert.ok(!images(doc).some((img) => img.includes('postgres:19')), images(doc).join('\n'))
+})
+
+test('codex-docs keeps mongo on latest so Update does not jump majors', async () => {
+	const app = await listing('codex-docs')
+	const doc = await compose('codex-docs')
+	assert.equal(app.id, 'codex-docs')
+	assert.equal(app.port, 8101)
+	assert.ok(images(doc).some((img) => img.includes('codex.docs:v2.3.4')), images(doc).join('\n'))
+	assert.ok(images(doc).some((img) => img === 'mongo:latest'), images(doc).join('\n'))
+	assert.ok(!images(doc).some((img) => img.includes('mongo:9')), images(doc).join('\n'))
+})
+
+test('canary-tokens-floating runs one host-network opencanary service', async () => {
+	const app = await listing('canary-tokens-floating')
+	const doc = await compose('canary-tokens-floating')
+	assert.equal(app.id, 'canary-tokens-floating')
+	assert.equal(app.port, 12000)
+	assert.equal(app.web?.service, 'latest')
+	const services = Object.values(doc.services ?? {})
+	assert.equal(services.length, 1)
+	assert.equal(String(services[0].image), 'thinkst/opencanary:latest')
+	assert.equal(services[0].network_mode, 'host')
+})

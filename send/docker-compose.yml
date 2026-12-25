@@ -15,7 +15,7 @@ services:
     ports:
       - "8126:1443"
   send-redis:
-    image: redis:8.12.2-alpine
+    image: redis:alpine
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"

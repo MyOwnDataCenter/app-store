@@ -10,7 +10,7 @@ services:
     ports:
       - "10086:8080"
   redis:
-    image: redis:8.12.2
+    image: redis
     restart: unless-stopped
     environment:
       ALLOW_EMPTY_PASSWORD: "yes"

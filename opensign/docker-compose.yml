@@ -13,7 +13,7 @@ services:
     ports:
       - "10093:8080"
   mongo:
-    image: mongo:9.0.9
+    image: mongo:latest
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/data-volume:/data/db"

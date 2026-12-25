@@ -13,7 +13,7 @@ services:
     ports:
       - "10092:3000"
   paaster_mongodb:
-    image: mongo:9.0.9
+    image: mongo
     restart: unless-stopped
     environment:
       MONGODB_DATA_DIR: /data/db

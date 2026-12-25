@@ -8,7 +8,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db-data:/var/lib/postgresql/data"
   typebot-redis:
-    image: redis:8.12.2-alpine
+    image: redis:alpine
     restart: unless-stopped
     command: "--save 60 1 --loglevel warning"
     volumes:
