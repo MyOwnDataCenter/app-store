@@ -4,7 +4,7 @@ name: "Listmonk"
 tagline: "High performance newsletter and mailing list manager with a modern"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/listmonk.webp
 category: social
-version: "latest"
+version: "v6.2.0"
 port: 10102
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

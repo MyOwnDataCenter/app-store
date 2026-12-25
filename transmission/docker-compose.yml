@@ -1,6 +1,6 @@
 services:
   transmission:
-    image: lscr.io/linuxserver/transmission:latest
+    image: lscr.io/linuxserver/transmission:version-4.1.5-r0
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

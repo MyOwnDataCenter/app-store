@@ -4,7 +4,7 @@ name: "Resilio"
 tagline: "Proprietary peer-to-peer file synchronisation tool"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/resiliosync.webp
 category: files
-version: "latest"
+version: "3.1.2"
 port: 8113
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

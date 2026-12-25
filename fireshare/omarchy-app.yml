@@ -4,7 +4,7 @@ name: "Fireshare"
 tagline: "Share game clips and videos with a link"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fireshare.png
 category: gaming
-version: "latest"
+version: "1.10.2"
 port: 8140
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

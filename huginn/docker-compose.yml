@@ -1,6 +1,6 @@
 services:
   huginn:
-    image: ghcr.io/huginn/huginn:latest
+    image: ghcr.io/huginn/huginn:v2026.12.25.2
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/var/lib/mysql

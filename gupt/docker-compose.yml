@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/besoeasy/gupt:6.0.0@sha256:5f965544aa3f4df215895a83acaab4acbe45a532c1f012ac5d22de4613e0801a
+    image: ghcr.io/besoeasy/gupt:6.2.5@sha256:6f239f1b39074e821aa2c643a84693f68f494b4174cf6040cfe704340e41d654
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m

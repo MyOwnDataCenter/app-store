@@ -1,6 +1,6 @@
 services:
   deluge:
-    image: lscr.io/linuxserver/deluge:latest
+    image: lscr.io/linuxserver/deluge:version-2.2.0
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

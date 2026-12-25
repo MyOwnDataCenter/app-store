@@ -4,7 +4,7 @@ name: "BeaverHabitTracker"
 tagline: "Habit tracking app to save your precious moments in your fleeting life"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/beaver-habit-tracker.webp
 category: files
-version: "latest"
+version: "0.11.1"
 port: 15580
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

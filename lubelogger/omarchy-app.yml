@@ -4,7 +4,7 @@ name: "LubeLogger"
 tagline: "Maintenance records for your vehicles"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lubelogger.png
 category: files
-version: "latest"
+version: "v1.7.5"
 port: 8392
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Email OAuth2 Proxy"
 tagline: "Use modern mail sign-in with older apps"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/email-oauth2-proxy.png
 category: files
-version: "latest"
+version: "2026.12.21.1"
 port: 1999
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

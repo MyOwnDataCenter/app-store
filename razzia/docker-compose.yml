@@ -1,6 +1,6 @@
 services:
   razzia:
-    image: ralex91/razzia:latest
+    image: ralex91/razzia:4.1.3
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/config:/app/config"

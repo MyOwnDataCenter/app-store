@@ -4,7 +4,7 @@ name: "Umami"
 tagline: "Simple, fast, privacy-focused (alternative to Google Analytics)"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/umami.webp
 category: files
-version: "latest"
+version: "3.5.1"
 port: 8153
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Starbase 80"
 tagline: "Simple homepage with an iPad-style application grid, for mobile and"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/starbase-80.webp
 category: files
-version: "latest"
+version: "1.6.7"
 port: 4173
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

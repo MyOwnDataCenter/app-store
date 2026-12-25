@@ -1,6 +1,6 @@
 services:
   app:
-    image: websurfx:latest
+    image: neonmmd/websurfx:1.0.0-hybrid
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/websurfx/:/etc/xdg/websurfx/"

@@ -4,7 +4,7 @@ name: "Odoo"
 tagline: "Suite of web based business apps for ERP"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/odoo.webp
 category: files
-version: "latest"
+version: "20.0"
 port: 8017
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

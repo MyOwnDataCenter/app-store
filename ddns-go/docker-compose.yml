@@ -1,6 +1,6 @@
 services:
   ddns-go:
-    image: jeessy/ddns-go:v6.17.1
+    image: jeessy/ddns-go:v6.18.4
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/config:/root"

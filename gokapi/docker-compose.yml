@@ -1,6 +1,6 @@
 services:
   gokapi:
-    image: f0rc3/gokapi:latest
+    image: f0rc3/gokapi:v2.2.4
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/gokapi-data:/app/data"

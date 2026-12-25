@@ -4,7 +4,7 @@ name: "Grav"
 tagline: "A flat-file website builder"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/grav.png
 category: social
-version: "latest"
+version: "2.2.48"
 port: 8161
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

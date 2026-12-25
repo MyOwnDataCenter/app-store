@@ -1,6 +1,6 @@
 services:
   anything-llm:
-    image: mintplexlabs/anythingllm:latest
+    image: mintplexlabs/anythingllm:1.21.0
     restart: unless-stopped
     environment:
       STORAGE_DIR: /app/server/storage

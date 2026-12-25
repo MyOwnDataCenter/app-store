@@ -4,7 +4,7 @@ name: "Moodist"
 tagline: "Ambient sounds for focus and calm"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/moodist.png
 category: media
-version: "latest"
+version: "v3.1.1"
 port: 8221
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Inspircd"
 tagline: "Modular IRC server written in C++ for Linux, BSD, Windows, and macOS"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/inspircd.webp
 category: social
-version: "latest"
+version: "4.12.1"
 port: 6697
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

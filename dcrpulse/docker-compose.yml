@@ -1,6 +1,6 @@
 services:
   dcrd:
-    image: ghcr.io/karamble/dcrpulse-dcrd:2.1.3@sha256:d5c6c04af574d949db5b32181e3d8f223707e019c7745b45424634f3af6714a3
+    image: ghcr.io/karamble/dcrpulse-dcrd:2.1.7@sha256:6e214f85157fa777f14d624ca34ccf1b91136893eefe8bb521a4c4f91e758ce9
     restart: unless-stopped
     user: "1000:1000"
     command: "--rpcuser=${APP_SEED:?set APP_SEED} --rpcpass=${APP_SEED:?set APP_SEED} --rpclisten=0.0.0.0:9109 --rpccert=/app-data/dcrd/rpc.cert --rpckey=/app-data/dcrd/rpc.key\n"
@@ -14,7 +14,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/data:/app-data"
   dcrwallet:
-    image: ghcr.io/karamble/dcrpulse-dcrwallet:2.1.3@sha256:94caf7a6c57d49083dd73003f94e4dec804a85ed18c5413f489e4550ffb2f395
+    image: ghcr.io/karamble/dcrpulse-dcrwallet:2.1.7@sha256:5d2e6abaf492a54858fbc8427151eebcfcc1ff6196650ddc0f79476e86e36b84
     restart: unless-stopped
     user: "1000:1000"
     command: "--gaplimit=400\n"

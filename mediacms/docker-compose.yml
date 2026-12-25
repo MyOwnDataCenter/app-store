@@ -1,6 +1,6 @@
 services:
   migrations:
-    image: mediacms/mediacms:latest
+    image: mediacms/mediacms:7.2.0
     restart: unless-stopped
     command: ./deploy/docker/prestart.sh
     environment:
@@ -17,7 +17,7 @@ services:
       - redis
       - db
   web:
-    image: mediacms/mediacms:latest
+    image: mediacms/mediacms:7.2.0
     restart: unless-stopped
     environment:
       ENABLE_CELERY_BEAT: "no"
@@ -31,7 +31,7 @@ services:
     ports:
       - "10056:80"
   celery_beat:
-    image: mediacms/mediacms:latest
+    image: mediacms/mediacms:7.2.0
     restart: unless-stopped
     environment:
       ENABLE_UWSGI: "no"
@@ -44,7 +44,7 @@ services:
     depends_on:
       - redis
   celery_worker:
-    image: mediacms/mediacms:latest
+    image: mediacms/mediacms:7.2.0
     restart: unless-stopped
     environment:
       ENABLE_UWSGI: "no"

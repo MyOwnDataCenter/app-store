@@ -1,6 +1,6 @@
 services:
   drawdb:
-    image: node:20-alpine
+    image: node:20.20.2-alpine
     restart: unless-stopped
     command: "sh -c \"npm install && npm run dev -- --host\""
     working_dir: /var/www/html

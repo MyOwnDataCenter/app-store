@@ -4,7 +4,7 @@ name: "Chiyogami"
 tagline: "Pastebin with API, client-side encryption, user accounts, syntax"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chiyogami.png
 category: files
-version: "latest"
+version: "1.5.7"
 port: 10114
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

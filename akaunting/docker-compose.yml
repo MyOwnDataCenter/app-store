@@ -1,6 +1,6 @@
 services:
   app:
-    image: akaunting/akaunting:3.1.21@sha256:918bbc77981e5b96ab6aa6838491cfa7c98cb4ee7bbf9532ee083e7e66d04255
+    image: akaunting/akaunting:3.3.3@sha256:053be71222eb6397924ee6d3c2250f078750ad0f07bd38364f35e55bf57a711c
     restart: unless-stopped
     environment:
       AKAUNTING_SETUP: "true"
@@ -20,7 +20,7 @@ services:
     ports:
       - "8773:80"
   db:
-    image: mariadb:11.8.2@sha256:2bcbaec92bd9d4f6591bc8103d3a8e6d0512ee2235506e47a2e129d190444405
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     user: "1000:1000"
     environment:

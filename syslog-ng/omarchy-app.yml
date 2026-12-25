@@ -4,7 +4,7 @@ name: "Syslog-ng"
 tagline: "Collect logs from your network"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/syslog-ng.png
 category: networking
-version: "latest"
+version: "4.11.0"
 port: 5142
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

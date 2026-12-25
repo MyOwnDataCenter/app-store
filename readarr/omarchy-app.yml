@@ -4,7 +4,7 @@ name: "Readarr"
 tagline: "Automatic ebook and audiobook downloads"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/readarr.png
 category: media
-version: "latest"
+version: "develop-version-0.4.18.2805"
 port: 10002
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

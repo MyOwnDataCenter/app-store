@@ -1,0 +1,11 @@
+services:
+  pinchflat:
+    image: ghcr.io/kieraneglin/pinchflat:latest
+    restart: unless-stopped
+    environment:
+      TZ: "${TZ:-UTC}"
+    volumes:
+      - ${APP_DATA_DIR:-.}/data/config:/config
+      - ${VIDEOS_DIR:-./media/videos}/YouTube:/downloads
+    ports:
+      - "12003:8945"

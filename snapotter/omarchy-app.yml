@@ -4,7 +4,7 @@ name: "SnapOtter"
 tagline: "Suite of 200+ web tools for converting and editing images, videos"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/snapotter.webp
 category: files
-version: "latest"
+version: "2.4.0"
 port: 1349
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

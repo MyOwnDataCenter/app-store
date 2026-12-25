@@ -4,7 +4,7 @@ name: "Nginx"
 tagline: "HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/nginx.webp
 category: files
-version: "latest"
+version: "1.31.8"
 port: 8754
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

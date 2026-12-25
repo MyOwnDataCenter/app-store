@@ -4,7 +4,7 @@ name: "PairDrop"
 tagline: "Send files between devices in the browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pairdrop.png
 category: media
-version: "latest"
+version: "1.11.3"
 port: 10015
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

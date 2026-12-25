@@ -4,7 +4,7 @@ name: "IPFS Podcasting"
 tagline: "Help host podcasts on IPFS"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ipfs-podcasting.png
 category: files
-version: "latest"
+version: "v0.6"
 port: 8675
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

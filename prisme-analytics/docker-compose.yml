@@ -1,6 +1,6 @@
 services:
   prisme:
-    image: docker.io/prismelabs/analytics:v0.17.0
+    image: docker.io/prismelabs/analytics:v0.20.0
     restart: unless-stopped
     environment:
       PRISME_ACCESS_LOG: /dev/stdout
@@ -21,7 +21,7 @@ services:
     ports:
       - "10090:8000"
   clickhouse:
-    image: clickhouse/clickhouse-server:25.8.1.5101-alpine
+    image: clickhouse/clickhouse-server:25.12.11.4-alpine
     restart: unless-stopped
     environment:
       CLICKHOUSE_USER: default

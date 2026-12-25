@@ -4,7 +4,7 @@ name: "docker-mailserver"
 tagline: "Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/docker-mailserver.webp
 category: social
-version: "latest"
+version: "18.0.1-r0"
 port: 10095
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

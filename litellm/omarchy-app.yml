@@ -4,7 +4,7 @@ name: "LiteLLM"
 tagline: "One API for many AI providers"
 icon: https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram.png
 category: ai
-version: "latest"
+version: "1.115.1"
 port: 8710
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

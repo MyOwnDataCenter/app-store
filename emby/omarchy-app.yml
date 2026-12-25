@@ -4,7 +4,7 @@ name: "Emby"
 tagline: "A media server for your movies, shows and music"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/emby.png
 category: media
-version: "latest"
+version: "4.10.3.0"
 port: 8920
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

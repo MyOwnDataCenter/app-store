@@ -1,6 +1,6 @@
 services:
   ersatztv-legacy:
-    image: jasongdove/ersatztv:latest
+    image: jasongdove/ersatztv:v26.3.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/config:/root/.local/share/ersatztv

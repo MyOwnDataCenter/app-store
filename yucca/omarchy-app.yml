@@ -4,7 +4,7 @@ name: "Yucca"
 tagline: "A video recorder for security cameras"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/yucca.png
 category: automation
-version: "latest"
+version: "0.13.4"
 port: 9910
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

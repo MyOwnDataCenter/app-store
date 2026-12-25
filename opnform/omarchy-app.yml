@@ -4,7 +4,7 @@ name: "OpnForm"
 tagline: "Beautiful form builder"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/opnform.webp
 category: files
-version: "latest"
+version: "2.9.0"
 port: 10108
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

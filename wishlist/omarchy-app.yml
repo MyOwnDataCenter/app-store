@@ -4,7 +4,7 @@ name: "Wishlist"
 tagline: "Wishlist application that you can share with your friends and family"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wishlist.webp
 category: files
-version: "latest"
+version: "v0.70.0"
 port: 3280
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

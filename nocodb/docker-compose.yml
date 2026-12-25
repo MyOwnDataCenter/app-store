@@ -1,6 +1,6 @@
 services:
   nocodb:
-    image: nocodb/nocodb:latest
+    image: nocodb/nocodb:2026.12.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/usr/app/data

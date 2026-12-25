@@ -1,6 +1,6 @@
 services:
   kept:
-    image: ghcr.io/ericerkz/kept:latest
+    image: ghcr.io/ericerkz/kept:1.9.12
     restart: unless-stopped
     environment:
       NODE_ENV: production

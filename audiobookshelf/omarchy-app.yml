@@ -4,7 +4,7 @@ name: "Audiobookshelf"
 tagline: "Audiobooks and podcasts, with your progress synced"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/audiobookshelf.png
 category: media
-version: "latest"
+version: "3.0.1"
 port: 13378
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

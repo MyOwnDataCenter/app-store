@@ -4,7 +4,7 @@ name: "Tolgee"
 tagline: "Developer & translator friendly web-based localization platform"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tolgee.webp
 category: developer
-version: "latest"
+version: "v3.269.4"
 port: 10085
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

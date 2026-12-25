@@ -4,7 +4,7 @@ name: "Pingvin Share X"
 tagline: "File sharing platform with support for logins, reverse shares, share"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pingvin-share-x.webp
 category: files
-version: "latest"
+version: "v2.3.0"
 port: 10137
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

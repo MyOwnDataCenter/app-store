@@ -1,6 +1,6 @@
 services:
   whisparr:
-    image: ghcr.io/hotio/whisparr:latest
+    image: ghcr.io/hotio/whisparr:v2
     restart: unless-stopped
     environment:
       PUID: ""

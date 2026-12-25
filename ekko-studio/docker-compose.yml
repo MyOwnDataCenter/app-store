@@ -1,6 +1,6 @@
 services:
   server:
-    image: ekkoye8888/hermes-web-ui:v0.8.21@sha256:547559855f006b29b69a8050ddda4a94836aa4bed9015e88670fe18033c070d5
+    image: ekkoye8888/hermes-web-ui:v0.8.48@sha256:ddc517e7ceb121775ba90308546cbad052be40445b59272b542b790bf1c2a540
     restart: unless-stopped
     user: "1000:1000"
     init: true

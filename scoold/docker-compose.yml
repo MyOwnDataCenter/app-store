@@ -1,6 +1,6 @@
 services:
   para:
-    image: erudikaltd/para:latest_stable
+    image: erudikaltd/para:1.57.1
     restart: unless-stopped
     environment:
       JAVA_OPTS: "-Dconfig.file=/para/application.conf -Dloader.path=/para/lib"
@@ -11,7 +11,7 @@ services:
     ports:
       - "10084:8080"
   scoold:
-    image: erudikaltd/scoold:latest_stable
+    image: erudikaltd/scoold:1.71.0
     restart: unless-stopped
     environment:
       JAVA_OPTS: "-Dconfig.file=/scoold/application.conf -Dscoold.autoinit.para_config_file=/scoold/para-application.conf -Dscoold.para_endpoint=http://para:8080"

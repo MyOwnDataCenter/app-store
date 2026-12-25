@@ -1,6 +1,6 @@
 services:
   metabase:
-    image: metabase/metabase:v0.65.4
+    image: metabase/metabase:v0.66.3.3
     restart: unless-stopped
     environment:
       MGID: "1000"

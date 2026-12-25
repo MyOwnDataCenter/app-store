@@ -4,7 +4,7 @@ name: "Habitica"
 tagline: "Habit tracker app which treats your goals like a Role Playing Game"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/habitica.webp
 category: files
-version: "latest"
+version: "5.55.4"
 port: 3944
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

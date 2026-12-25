@@ -4,7 +4,7 @@ name: "Ekko Studio"
 tagline: "A browser workspace for AI agents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ekko-studio.png
 category: ai
-version: "latest"
+version: "v0.8.48"
 port: 6063
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

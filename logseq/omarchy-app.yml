@@ -4,7 +4,7 @@ name: "Logseq"
 tagline: "An outliner for your knowledge"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/logseq.png
 category: files
-version: "latest"
+version: "v0.10.15"
 port: 3325
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

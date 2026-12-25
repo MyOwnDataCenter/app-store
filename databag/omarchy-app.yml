@@ -4,7 +4,7 @@ name: "Databag"
 tagline: "Private messaging on your own server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/databag.png
 category: social
-version: "latest"
+version: "0.1.18"
 port: 7000
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

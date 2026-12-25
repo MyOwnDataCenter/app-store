@@ -4,7 +4,7 @@ name: "Jenkins"
 tagline: "Automation server for builds and deployments"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jenkins.png
 category: developer
-version: "latest"
+version: "2.580.3-lts-jdk21"
 port: 8428
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

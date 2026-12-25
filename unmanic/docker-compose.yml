@@ -1,6 +1,6 @@
 services:
   unmanic:
-    image: josh5/unmanic:latest
+    image: josh5/unmanic:0.4.1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

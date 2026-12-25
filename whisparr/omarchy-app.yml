@@ -4,7 +4,7 @@ name: "Whisparr"
 tagline: "Adult content automation for the arr stack"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/whisparr.png
 category: media
-version: "latest"
+version: "v2"
 port: 6969
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

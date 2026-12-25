@@ -4,7 +4,7 @@ name: "Kiwix (latest image)"
 tagline: "Wikipedia and other reference sites, offline"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kiwix.png
 category: files
-version: "latest"
+version: "4.0.0"
 port: 8380
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

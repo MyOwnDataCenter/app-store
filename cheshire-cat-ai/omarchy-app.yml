@@ -4,7 +4,7 @@ name: "Cheshire Cat AI"
 tagline: "Build your own AI assistant"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cheshire-cat-ai.png
 category: ai
-version: "latest"
+version: "1.9.2"
 port: 1865
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

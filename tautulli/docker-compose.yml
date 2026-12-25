@@ -1,6 +1,6 @@
 services:
   tautulli:
-    image: lscr.io/linuxserver/tautulli:latest
+    image: lscr.io/linuxserver/tautulli:version-v2.19.2
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

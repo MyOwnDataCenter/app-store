@@ -1,6 +1,6 @@
 services:
   traduora:
-    image: everco/ever-traduora:latest
+    image: everco/ever-traduora:v0.27.0
     restart: unless-stopped
     entrypoint: ./docker-entrypoint.compose.sh
     environment:

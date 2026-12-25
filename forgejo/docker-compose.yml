@@ -1,6 +1,6 @@
 services:
   forgejo:
-    image: codeberg.org/forgejo/forgejo:11
+    image: codeberg.org/forgejo/forgejo:11.0.16
     restart: unless-stopped
     environment:
       USER_UID: "${PUID:-1000}"

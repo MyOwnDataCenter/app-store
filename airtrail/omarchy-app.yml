@@ -4,7 +4,7 @@ name: "AirTrail"
 tagline: "Personal flight tracking system"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/air-trail.webp
 category: files
-version: "latest"
+version: "v3.16.0"
 port: 3256
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

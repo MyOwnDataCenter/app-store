@@ -4,7 +4,7 @@ name: "BookStack"
 tagline: "Organize and store information"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bookstack.webp
 category: files
-version: "latest"
+version: "v26.12.1"
 port: 6875
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

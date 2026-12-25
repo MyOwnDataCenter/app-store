@@ -1,6 +1,6 @@
 services:
   code-server:
-    image: lscr.io/linuxserver/code-server:latest
+    image: lscr.io/linuxserver/code-server:version-4.151.0
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

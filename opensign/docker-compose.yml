@@ -25,7 +25,7 @@ services:
     depends_on:
       - server
   caddy:
-    image: caddy:latest
+    image: caddy:2.11.9
     restart: unless-stopped
     environment:
       HOST_URL: "localhost:3001"

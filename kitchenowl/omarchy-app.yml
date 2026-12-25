@@ -4,7 +4,7 @@ name: "KitchenOwl"
 tagline: "Grocery lists and recipes for the household"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kitchenowl.png
 category: files
-version: "latest"
+version: "v0.9.1"
 port: 8393
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

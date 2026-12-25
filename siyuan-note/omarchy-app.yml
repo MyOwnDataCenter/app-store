@@ -4,7 +4,7 @@ name: "SiYuan (v3.6)"
 tagline: "Block-based personal knowledge base"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/siyuan-note.png
 category: files
-version: "latest"
+version: "v3.9.1"
 port: 10030
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

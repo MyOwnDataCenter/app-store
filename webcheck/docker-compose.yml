@@ -1,6 +1,6 @@
 services:
   webcheck:
-    image: lissy93/web-check:latest
+    image: lissy93/web-check:2.4.10
     restart: unless-stopped
     ports:
       - "3023:3000"

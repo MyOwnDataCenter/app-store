@@ -4,7 +4,7 @@ name: "Formicaio"
 tagline: "Run nodes on the Autonomi network"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/formicaio.png
 category: crypto
-version: "latest"
+version: "0.8.10-native-lcd-disabled"
 port: 52100
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

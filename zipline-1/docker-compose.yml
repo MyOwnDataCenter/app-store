@@ -1,6 +1,6 @@
 services:
   zipline-1:
-    image: ghcr.io/diced/zipline:4.8.3
+    image: ghcr.io/diced/zipline:4.8.5
     restart: unless-stopped
     environment:
       CORE_RETURN_HTTPS: "false"
@@ -15,7 +15,7 @@ services:
     ports:
       - "9318:3000"
   zipline-1-db:
-    image: postgres:18
+    image: postgres:18.7
     restart: unless-stopped
     environment:
       POSTGRES_USER: tipi

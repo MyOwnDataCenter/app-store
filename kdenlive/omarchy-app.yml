@@ -4,7 +4,7 @@ name: "Kdenlive"
 tagline: "A video editor in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kdenlive.png
 category: media
-version: "latest"
+version: "26.12.0-2"
 port: 3040
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

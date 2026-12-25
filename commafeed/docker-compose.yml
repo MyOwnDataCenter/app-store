@@ -1,6 +1,6 @@
 services:
   commafeed:
-    image: athou/commafeed:latest-h2
+    image: athou/commafeed:7.7.2-h2
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/db:/commafeed/data

@@ -4,7 +4,7 @@ name: "HomeHub"
 tagline: "A small family dashboard"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homehub.png
 category: files
-version: "latest"
+version: "v0.7.0"
 port: 5001
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

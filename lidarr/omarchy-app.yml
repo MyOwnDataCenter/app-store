@@ -4,7 +4,7 @@ name: "Lidarr"
 tagline: "Builds and tidies your music collection"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lidarr.png
 category: media
-version: "latest"
+version: "3.1.6.5079"
 port: 8686
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

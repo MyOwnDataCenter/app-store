@@ -1,6 +1,6 @@
 services:
   server:
-    image: linuxserver/bookstack:version-v26.09.3@sha256:42d8c8a5b74e2fd8613547ce14a1c011293765ceb3cd50ef4e751597b457798b
+    image: linuxserver/bookstack:version-v26.12.1@sha256:cf3c407ddca8e1bdfac13d0ef46e9c8cc1ae9972ac4b417a153fc5c7e90b3b78
     restart: unless-stopped
     stop_grace_period: 1m
     environment:
@@ -22,7 +22,7 @@ services:
     ports:
       - "6875:80"
   db:
-    image: mariadb:11.4.5@sha256:49117dcc565cf51aa57ac5fca59ab31213402ff0eae6ffc13c46a37b938f7e4b
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m

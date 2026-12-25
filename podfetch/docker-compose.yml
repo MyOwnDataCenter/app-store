@@ -1,6 +1,6 @@
 services:
   podfetch:
-    image: samuel19982/podfetch:latest
+    image: samuel19982/podfetch:v6.1.1
     restart: unless-stopped
     environment:
       BASIC_AUTH: "true"

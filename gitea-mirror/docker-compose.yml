@@ -1,6 +1,6 @@
 services:
   gitea-mirror:
-    image: ghcr.io/raylabshq/gitea-mirror:latest
+    image: ghcr.io/raylabshq/gitea-mirror:v3.98.1
     restart: unless-stopped
     environment:
       BETTER_AUTH_SECRET: "${APP_SEED:?set APP_SEED}"

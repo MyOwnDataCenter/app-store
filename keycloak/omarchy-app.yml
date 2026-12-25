@@ -4,7 +4,7 @@ name: "Keycloak"
 tagline: "Single sign-on for your apps"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/keycloak.png
 category: developer
-version: "latest"
+version: "26.8.4-2"
 port: 8425
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

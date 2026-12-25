@@ -1,6 +1,6 @@
 services:
   db:
-    image: mariadb:11.4.5@sha256:5dfb3093333fa0ea53194ddef0a2bfa21d3b1e1353bd228b22610cd6fc0c04da
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -11,7 +11,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/mysql:rw"
   app:
-    image: interaapps/pastefy:7.1.6@sha256:353ce246ccf24ab1dec42e3c387744b47925065c207699f0bf1ce8e560619ca9
+    image: interaapps/pastefy:7.2.7@sha256:ff990286fab282039d7a5c926b3f51d8a20426eca118b653dd7483ec4a67644e
     restart: unless-stopped
     user: "1000:1000"
     environment:

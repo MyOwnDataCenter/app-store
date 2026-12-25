@@ -1,6 +1,6 @@
 services:
   gameap:
-    image: gameap/gameap:latest
+    image: gameap/gameap:4.5.11
     restart: unless-stopped
     entrypoint:
       - /bin/sh

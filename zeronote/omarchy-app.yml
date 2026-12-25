@@ -4,7 +4,7 @@ name: "ZeroNote"
 tagline: "Notes, passwords, bookmarks and 2FA in one"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zeronote.png
 category: files
-version: "latest"
+version: "1.0.12"
 port: 8000
 path: "/"
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

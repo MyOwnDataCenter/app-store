@@ -1,6 +1,6 @@
 services:
   influxdb2:
-    image: influxdb:2
+    image: influxdb:2.10.3
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/var/lib/influxdb2

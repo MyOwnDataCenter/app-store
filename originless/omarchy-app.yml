@@ -4,7 +4,7 @@ name: "Originless"
 tagline: "Anonymous file uploads to IPFS"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/originless.png
 category: files
-version: "latest"
+version: "2026.12.15"
 port: 3232
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

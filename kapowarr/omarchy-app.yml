@@ -4,7 +4,7 @@ name: "Kapowarr"
 tagline: "Build and manage a comic book library"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kapowarr.webp
 category: media
-version: "latest"
+version: "v1.3.2"
 port: 8194
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

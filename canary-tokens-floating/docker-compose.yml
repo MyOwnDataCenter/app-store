@@ -1,0 +1,9 @@
+services:
+  latest:
+    image: thinkst/opencanary:latest
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - "${APP_DATA_DIR:-.}/data/.opencanary.conf:/root/.opencanary.conf"
+    tmpfs:
+      - /run

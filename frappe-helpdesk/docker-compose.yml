@@ -15,7 +15,7 @@ services:
     image: redis:alpine
     restart: unless-stopped
   frappe:
-    image: frappe/bench:latest
+    image: frappe/bench:v5.32.0
     restart: unless-stopped
     command: bash /workspace/init.sh
     working_dir: /home/frappe

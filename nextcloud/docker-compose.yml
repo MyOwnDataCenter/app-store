@@ -1,6 +1,6 @@
 services:
   nextcloud:
-    image: nextcloud:stable
+    image: nextcloud:35.0.4
     restart: unless-stopped
     environment:
       POSTGRES_HOST: db

@@ -4,7 +4,7 @@ name: "LibreChat"
 tagline: "Enhanced ChatGPT-compatible AI chat interface supporting multiple AI"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/librechat.webp
 category: ai
-version: "latest"
+version: "v1.60.2"
 port: 7050
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

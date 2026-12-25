@@ -1,6 +1,6 @@
 services:
   llamacpp:
-    image: ghcr.io/ggml-org/llama.cpp:server
+    image: ghcr.io/ggml-org/llama.cpp:server-b5350
     restart: unless-stopped
     environment:
       LLAMA_ARG_N_GPU_LAYERS: "999"

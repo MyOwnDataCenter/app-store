@@ -1,6 +1,6 @@
 services:
   librespeed:
-    image: lscr.io/linuxserver/librespeed:latest
+    image: lscr.io/linuxserver/librespeed:version-v6.3.3
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

@@ -4,7 +4,7 @@ name: "bewCloud"
 tagline: "File sharing + sync, notes, and photos (alternative to Nextcloud and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bewcloud.webp
 category: photography
-version: "latest"
+version: "v4.27.0"
 port: 10117
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

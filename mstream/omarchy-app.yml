@@ -4,7 +4,7 @@ name: "mStream"
 tagline: "Stream your music from anywhere"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mstream.png
 category: media
-version: "latest"
+version: "v6.36.1"
 port: 3010
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

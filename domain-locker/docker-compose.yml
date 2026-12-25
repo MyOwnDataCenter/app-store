@@ -1,6 +1,6 @@
 services:
   app:
-    image: lissy93/domain-locker:0.3.0@sha256:5b1b61367159c40469da92aee5af606da4205f9e81d3cebf40252ccaecbbff57
+    image: lissy93/domain-locker:0.3.13@sha256:270d1fceaf762ec4d2c655edd4fc7dbd8b3131d7a96d15582ed52e260d1d1b9b
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -15,7 +15,7 @@ services:
     ports:
       - "8839:3000"
   postgres:
-    image: postgres:17.4@sha256:fe3f571d128e8efadcd8b2fde0e2b73ebab6dbec33f6bfe69d98c682c7d8f7bd
+    image: postgres:17.12@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     restart: unless-stopped
     user: "1000:1000"
     environment:

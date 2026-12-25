@@ -1,6 +1,6 @@
 services:
   halo:
-    image: halohub/halo:2.27.3
+    image: halohub/halo:2.28.1
     restart: unless-stopped
     command:
       - "--spring.r2dbc.url=r2dbc:pool:postgresql://halodb/halo"
@@ -15,7 +15,7 @@ services:
     ports:
       - "8092:8090"
   halodb:
-    image: postgres:15.4
+    image: postgres:15.20
     restart: unless-stopped
     environment:
       POSTGRES_PASSWORD: "${APP_SEED:?set APP_SEED}"

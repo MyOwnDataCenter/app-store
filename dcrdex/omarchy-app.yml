@@ -4,7 +4,7 @@ name: "Bison Wallet"
 tagline: "Trade crypto peer-to-peer without an exchange"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dcrdex.png
 category: crypto
-version: "latest"
+version: "v1.0.5"
 port: 5758
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

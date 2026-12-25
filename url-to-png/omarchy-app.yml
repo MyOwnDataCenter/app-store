@@ -4,7 +4,7 @@ name: "URL-to-PNG"
 tagline: "URL to PNG utility featuring parallel rendering using Playwright for"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/url-to-png.png
 category: files
-version: "latest"
+version: "v2.1.4"
 port: 3089
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

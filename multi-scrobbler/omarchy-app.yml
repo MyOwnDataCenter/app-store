@@ -4,7 +4,7 @@ name: "multi-scrobbler"
 tagline: "Scrobble plays from multiple sources to multiple scrobbling services"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/multi-scrobbler.webp
 category: media
-version: "latest"
+version: "0.21.7"
 port: 9078
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

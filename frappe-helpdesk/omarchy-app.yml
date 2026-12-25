@@ -4,7 +4,7 @@ name: "Frappe Helpdesk"
 tagline: "Helpdesk software which helps you streamline your company's support"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/frappe-helpdesk.webp
 category: files
-version: "latest"
+version: "v5.32.0"
 port: 10140
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

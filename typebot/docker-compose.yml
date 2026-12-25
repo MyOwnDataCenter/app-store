@@ -14,7 +14,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis-data:/data"
   typebot-builder:
-    image: baptistearno/typebot-builder:latest
+    image: baptistearno/typebot-builder:3.21.0
     restart: unless-stopped
     environment:
       REDIS_URL: "redis://typebot-redis:6379"
@@ -24,7 +24,7 @@ services:
     ports:
       - "10099:3000"
   typebot-viewer:
-    image: baptistearno/typebot-viewer:latest
+    image: baptistearno/typebot-viewer:3.21.0
     restart: unless-stopped
     environment:
       REDIS_URL: "redis://typebot-redis:6379"

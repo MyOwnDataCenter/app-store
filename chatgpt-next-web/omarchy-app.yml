@@ -4,7 +4,7 @@ name: "ChatGPT Next Web"
 tagline: "A polished chat app for AI models"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chatgpt-next-web.png
 category: ai
-version: "latest"
+version: "v2.16.1"
 port: 10035
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

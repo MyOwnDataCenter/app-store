@@ -4,7 +4,7 @@ name: "Reaparr"
 tagline: "Cross-platform Plex media downloader that seamlessly adds media from"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/reaparr.webp
 category: media
-version: "latest"
+version: "1.0.0"
 port: 10094
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

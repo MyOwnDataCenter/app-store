@@ -1,6 +1,6 @@
 services:
   cloudreve:
-    image: cloudreve/cloudreve:latest
+    image: cloudreve/cloudreve:4.20.0
     restart: unless-stopped
     environment:
       CR_CONF_Database.Type: postgres

@@ -4,7 +4,7 @@ name: "Homebridge"
 tagline: "Bring non-HomeKit devices into Apple Home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homebridge.png
 category: automation
-version: "latest"
+version: "2026-12-22"
 port: 8581
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Tandoor Recipes"
 tagline: "Django application to manage, tag and search recipes using either"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tandoor-recipes.webp
 category: files
-version: "latest"
+version: "2.7.12"
 port: 9456
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

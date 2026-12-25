@@ -1,6 +1,6 @@
 services:
   panel:
-    image: ghcr.io/pelican/panel:latest
+    image: ghcr.io/pelican/panel:v1.0.1
     restart: unless-stopped
     environment:
       MAIL_DRIVER: log

@@ -1,6 +1,6 @@
 services:
   bracket:
-    image: ghcr.io/evroon/bracket
+    image: ghcr.io/evroon/bracket:v3.0.0-rc1
     restart: unless-stopped
     environment:
       ENVIRONMENT: DEVELOPMENT

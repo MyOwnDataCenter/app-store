@@ -4,7 +4,7 @@ name: "Mailpit"
 tagline: "Catch emails while you develop"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mailpit.png
 category: developer
-version: "latest"
+version: "v1.35.1"
 port: 8025
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

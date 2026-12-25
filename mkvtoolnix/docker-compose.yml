@@ -1,6 +1,6 @@
 services:
   mkvtoolnix:
-    image: jlesage/mkvtoolnix:latest
+    image: jlesage/mkvtoolnix:v26.12.2
     restart: unless-stopped
     environment:
       USER_ID: "${PUID:-1000}"

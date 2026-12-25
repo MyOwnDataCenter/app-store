@@ -1,6 +1,6 @@
 services:
   lubelogger:
-    image: ghcr.io/hargata/lubelogger:latest
+    image: ghcr.io/hargata/lubelogger:v1.7.5
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/App/data

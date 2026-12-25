@@ -4,7 +4,7 @@ name: "Paperclip"
 tagline: "Run a team of AI agents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/paperclip.png
 category: ai
-version: "latest"
+version: "2026.1221.0"
 port: 8860
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

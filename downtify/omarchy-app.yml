@@ -4,7 +4,7 @@ name: "Downtify"
 tagline: "Download music from Spotify links"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/downtify.png
 category: media
-version: "latest"
+version: "3.16.1"
 port: 8030
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

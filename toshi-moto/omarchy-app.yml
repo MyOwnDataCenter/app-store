@@ -4,7 +4,7 @@ name: "Toshi Moto"
 tagline: "Watch your Bitcoin wallets privately"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/toshi-moto.png
 category: finance
-version: "latest"
+version: "1.8.4"
 port: 8021
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

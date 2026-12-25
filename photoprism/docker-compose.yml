@@ -1,6 +1,6 @@
 services:
   photoprism:
-    image: photoprism/photoprism:latest
+    image: photoprism/photoprism:261223
     restart: unless-stopped
     working_dir: /photoprism
     environment:

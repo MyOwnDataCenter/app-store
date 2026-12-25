@@ -1,6 +1,6 @@
 services:
   myip:
-    image: jason5ng32/myip:latest
+    image: jason5ng32/myip:v8.4.0
     restart: unless-stopped
     ports:
       - "18966:18966"

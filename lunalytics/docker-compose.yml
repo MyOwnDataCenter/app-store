@@ -1,6 +1,6 @@
 services:
   lunalytics:
-    image: ksjaay/lunalytics:latest
+    image: ksjaay/lunalytics:0.10.24
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/data

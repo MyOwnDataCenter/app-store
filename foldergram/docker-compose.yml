@@ -1,6 +1,6 @@
 services:
   foldergram:
-    image: ghcr.io/foldergram/foldergram:latest
+    image: ghcr.io/foldergram/foldergram:1.4.2
     restart: unless-stopped
     volumes:
       - ${PICTURES_DIR:-./media/pictures}:/app/data/gallery

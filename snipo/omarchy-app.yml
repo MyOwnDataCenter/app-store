@@ -4,7 +4,7 @@ name: "Snipo"
 tagline: "Lightweight, self‑hosted snippet manager for saving and organizing code"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snipo.png
 category: files
-version: "latest"
+version: "2.2.8"
 port: 10100
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: ghcr.io/maathimself/mailflow-frontend:4.4.0@sha256:74be6c108479985214fe54ac30c14fabe64c7a80a54100f80ad2b89b45fa6f43
+    image: ghcr.io/maathimself/mailflow-frontend:4.8.0@sha256:ae4c4e9a0098b26787fefabd273c241673dbd96e3d968d6ae4a69015ff8118df
     restart: unless-stopped
     stop_grace_period: 1m
     environment:
@@ -11,7 +11,7 @@ services:
     ports:
       - "3395:80"
   backend:
-    image: ghcr.io/maathimself/mailflow-backend:4.4.0@sha256:db540d4bc86da0de6e3c8fe86b0b0b79b42caeb245beb8231d7a4b4428306e5d
+    image: ghcr.io/maathimself/mailflow-backend:4.8.0@sha256:1751c732847c8a486f9441d61f2a9f0122dab8ad4009dc7a6bfe1359f489b4b1
     restart: unless-stopped
     stop_grace_period: 1m
     environment:
@@ -36,7 +36,7 @@ services:
     depends_on:
       - postgres
   postgres:
-    image: postgres:16-alpine@sha256:16bc17c64a573ef34162af9298258d1aec548232985b33ed7b1eac33ba35c229
+    image: postgres:16.16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
     restart: unless-stopped
     user: "1000:1000"
     environment:

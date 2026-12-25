@@ -1,6 +1,6 @@
 services:
   web:
-    image: calagopus/panel:latest
+    image: calagopus/panel:1.2.11
     restart: unless-stopped
     environment:
       TZ: Europe/Berlin
@@ -35,7 +35,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres:/data"
   cache:
-    image: calagopus/valkey:latest
+    image: calagopus/valkey:9.2.2
     restart: unless-stopped
     command: "--protected-mode no --save 60 1"
     environment:

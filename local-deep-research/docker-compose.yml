@@ -1,6 +1,6 @@
 services:
   local-deep-research:
-    image: localdeepresearch/local-deep-research:latest
+    image: localdeepresearch/local-deep-research:2.1.1
     restart: unless-stopped
     stop_grace_period: 60s
     environment:
@@ -24,14 +24,14 @@ services:
       - SETUID
       - SETGID
   ollama:
-    image: ollama/ollama:latest@sha256:8850b8b33936b9fb246e7b3e02849941f1151ea847e5fb15511f17de9589aea1
+    image: ollama/ollama:0.13.1@sha256:8850b8b33936b9fb246e7b3e02849941f1151ea847e5fb15511f17de9589aea1
     restart: unless-stopped
     environment:
       OLLAMA_KEEP_ALIVE: 30m
     volumes:
       - "${APP_DATA_DIR:-.}/data/ollama_data:/root/.ollama"
   searxng:
-    image: searxng/searxng:latest@sha256:6dd0dffc05a75d92bbacd858953b4e93b8f709403c3fb1fb8a33ca8fd02e40a4
+    image: searxng/searxng:2025.12.3-1174fde1f@sha256:6dd0dffc05a75d92bbacd858953b4e93b8f709403c3fb1fb8a33ca8fd02e40a4
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/searxng_data:/etc/searxng"

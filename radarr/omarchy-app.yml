@@ -4,7 +4,7 @@ name: "Radarr"
 tagline: "Finds and organises the movies you want"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/radarr.png
 category: media
-version: "latest"
+version: "7.1.2.11103"
 port: 7070
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

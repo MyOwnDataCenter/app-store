@@ -1,6 +1,6 @@
 services:
   web:
-    image: vabene1111/recipes:2.6.15@sha256:2e759dd1478a2ed119ee474e28522079fb1cfa50b3fd25cba89f6b9a67abad72
+    image: vabene1111/recipes:2.7.12@sha256:03b17d8e70b94ea940df0e2d4ce39eacf25f89e8e1d15faeab44d69db6aea2d4
     restart: unless-stopped
     stop_grace_period: 1m
     environment:
@@ -24,7 +24,7 @@ services:
     ports:
       - "9456:80"
   db:
-    image: postgres:16-alpine@sha256:16bc17c64a573ef34162af9298258d1aec548232985b33ed7b1eac33ba35c229
+    image: postgres:16.16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m

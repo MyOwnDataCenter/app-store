@@ -1,6 +1,6 @@
 services:
   snapotter:
-    image: snapotter/snapotter:2.2.0
+    image: snapotter/snapotter:2.4.0
     restart: unless-stopped
     environment:
       AUTH_ENABLED: "true"

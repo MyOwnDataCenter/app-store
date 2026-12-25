@@ -1,6 +1,6 @@
 services:
   artalk:
-    image: artalk/artalk-go
+    image: artalk/artalk-go:2.11.0
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai

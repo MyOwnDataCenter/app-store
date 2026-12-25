@@ -10,7 +10,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres_data:/var/lib/postgresql/data"
   nimbus:
-    image: turboot/nimbus:latest
+    image: turboot/nimbus:2.1.1
     restart: unless-stopped
     environment:
       DB_PASSWORD: "${APP_PASSWORD:?set APP_PASSWORD}"

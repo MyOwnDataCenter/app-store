@@ -1,6 +1,6 @@
 services:
   rss-bridge:
-    image: rssbridge/rss-bridge:latest
+    image: rssbridge/rss-bridge:2026-12-19
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/config:/config"

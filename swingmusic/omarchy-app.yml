@@ -4,7 +4,7 @@ name: "Swing Music"
 tagline: "A beautiful music player for your library"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/swingmusic.png
 category: media
-version: "latest"
+version: "v3.1.0"
 port: 1970
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

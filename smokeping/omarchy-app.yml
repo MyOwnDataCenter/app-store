@@ -4,7 +4,7 @@ name: "Smokeping"
 tagline: "Measure network latency over time"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/smokeping.png
 category: networking
-version: "latest"
+version: "2.9.0"
 port: 10280
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "MQTTX Web"
 tagline: "An MQTT client in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mqttx-web.png
 category: automation
-version: "latest"
+version: "v1.14.1"
 port: 8396
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/netbirdio/netbird:0.83.0-rootless@sha256:c8bc0eb582d58b75855400145bfbf453d032e58bd80c046981156614ba1acb46
+    image: ghcr.io/netbirdio/netbird:0.86.0-rootless@sha256:7d347a6ef65b9ff7453ed8a9d7bcd64ddbcf3fc883bd3736aeea4fc7e3f913d1
     restart: unless-stopped
     network_mode: host
     user: "1000:1000"
@@ -11,7 +11,7 @@ services:
       - SYS_ADMIN
       - SYS_RESOURCE
   status:
-    image: ghcr.io/netbirdio/netbird:0.83.0-rootless@sha256:c8bc0eb582d58b75855400145bfbf453d032e58bd80c046981156614ba1acb46
+    image: ghcr.io/netbirdio/netbird:0.86.0-rootless@sha256:7d347a6ef65b9ff7453ed8a9d7bcd64ddbcf3fc883bd3736aeea4fc7e3f913d1
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -23,7 +23,7 @@ services:
       - "${APP_DATA_DIR:-.}/data/app_data:/var/lib/netbird:ro"
       - "${APP_DATA_DIR:-.}/data/www:/www"
   web:
-    image: nginx:1.27@sha256:124b44bfc9ccd1f3cedf4b592d4d1e8bddb78b51ec2ed5056c52d3692baebc19
+    image: nginx:1.31.11@sha256:b7045cf4e8f06ed868be035be6769cf74868104a44c0f137edb65385c9ebbae1
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/www:/usr/share/nginx/html:ro"

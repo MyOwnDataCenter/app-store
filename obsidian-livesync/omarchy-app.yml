@@ -4,7 +4,7 @@ name: "Obsidian LiveSync"
 tagline: "Sync your Obsidian vaults"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/obsidian-livesync.png
 category: files
-version: "latest"
+version: "3.5.4"
 port: 5984
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

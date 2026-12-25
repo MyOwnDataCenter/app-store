@@ -4,7 +4,7 @@ name: "WireGuard Easy"
 tagline: "Your own VPN back home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireguard.png
 category: networking
-version: "latest"
+version: "15.5.0"
 port: 51821
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

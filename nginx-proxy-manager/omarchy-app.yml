@@ -4,7 +4,7 @@ name: "Nginx Proxy Manager"
 tagline: "Give your apps addresses and HTTPS"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nginx-proxy-manager.png
 category: networking
-version: "latest"
+version: "2.17.1"
 port: 8412
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

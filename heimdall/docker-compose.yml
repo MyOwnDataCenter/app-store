@@ -1,6 +1,6 @@
 services:
   heimdall:
-    image: lscr.io/linuxserver/heimdall:latest
+    image: lscr.io/linuxserver/heimdall:version-v2.8.8
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

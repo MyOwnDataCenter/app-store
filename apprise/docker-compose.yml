@@ -1,6 +1,6 @@
 services:
   apprise:
-    image: caronc/apprise:latest
+    image: caronc/apprise:2.4.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/config:/config

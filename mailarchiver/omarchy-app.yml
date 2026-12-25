@@ -4,7 +4,7 @@ name: "Mail Archiver"
 tagline: "Web application for archiving, searching, and exporting emails from"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mail-archiver.webp
 category: files
-version: "latest"
+version: "2611.3.1"
 port: 10004
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

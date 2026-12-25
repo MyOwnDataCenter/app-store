@@ -4,7 +4,7 @@ name: "Piler"
 tagline: "Feature-rich email archiving solution"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/piler.webp
 category: files
-version: "latest"
+version: "29.9.0"
 port: 10144
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

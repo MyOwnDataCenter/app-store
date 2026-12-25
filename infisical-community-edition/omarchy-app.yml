@@ -4,7 +4,7 @@ name: "Infisical Community Edition"
 tagline: "Platform for secrets, certificates, and privileged access management"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/infisical-community-edition.png
 category: files
-version: "latest"
+version: "v0.167.31"
 port: 10086
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

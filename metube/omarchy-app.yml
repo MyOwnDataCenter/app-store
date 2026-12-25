@@ -4,7 +4,7 @@ name: "MeTube"
 tagline: "Download videos from YouTube and other sites"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/metube.png
 category: media
-version: "latest"
+version: "2026.12.24"
 port: 8081
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

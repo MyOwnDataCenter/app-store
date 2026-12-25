@@ -1,6 +1,6 @@
 services:
   daily-stars-explorer:
-    image: ghcr.io/emanuelef/daily-stars-explorer:latest
+    image: ghcr.io/emanuelef/daily-stars-explorer:20261016-1248
     restart: unless-stopped
     environment:
       HOST: "0.0.0.0"

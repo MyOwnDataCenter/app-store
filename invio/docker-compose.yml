@@ -1,6 +1,6 @@
 services:
   invio:
-    image: ghcr.io/kittendevv/invio:latest
+    image: ghcr.io/kittendevv/invio:v2.7.2
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/data

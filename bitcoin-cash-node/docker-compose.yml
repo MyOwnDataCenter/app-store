@@ -1,6 +1,6 @@
 services:
   tor:
-    image: ghcr.io/getumbrel/tor:0.4.9.11@sha256:e382b8629c0dfef6ceb396b062622d4e4e955b19d6f16b883fd2c0723ad5671a
+    image: ghcr.io/getumbrel/tor:0.4.9.14@sha256:7663d18fe37b3edd97c859aa36bb5eeaa328d86c57729db0433dff430e8abd8d
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -9,7 +9,7 @@ services:
       - "${APP_DATA_DIR:-.}/data/torrc:/etc/tor/torrc:ro"
       - "${APP_DATA_DIR:-.}/data/tor:/data"
   bitcoind:
-    image: mainnet/bitcoin-cash-node:v29.0.0@sha256:5144a579369cbab859119b04c86e4e078cf8ef830a1cb721be96bdc0b7498a35
+    image: mainnet/bitcoin-cash-node:v29.1.0@sha256:f7e1dc1c06b50a88949f031cf09edd0a6e9e7e7c360c60707b8eeef71810707c
     restart: unless-stopped
     user: "1000:1000"
     command:

@@ -4,7 +4,7 @@ name: "Econumo"
 tagline: "Budgeting application for managing personal and family finances"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/econumo.png
 category: finance
-version: "latest"
+version: "v1.10.0"
 port: 10068
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

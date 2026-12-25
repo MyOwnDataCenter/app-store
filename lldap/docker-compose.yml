@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   lldap:
-    image: lldap/lldap:stable
+    image: lldap/lldap:v0.6.4-alpine
     restart: unless-stopped
     environment:
       UID: ${PUID:-1000}

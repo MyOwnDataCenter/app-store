@@ -4,7 +4,7 @@ name: "Arcane"
 tagline: "A modern Docker manager"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/arcane.png
 category: developer
-version: "latest"
+version: "v2.17.3"
 port: 3552
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

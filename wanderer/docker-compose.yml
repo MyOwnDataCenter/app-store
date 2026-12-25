@@ -26,7 +26,7 @@ services:
     ports:
       - "3111:3000"
   search:
-    image: getmeili/meilisearch:v1.14.0@sha256:8cd411ba5d9ec2dfce02e241305208eebacce0fd74a72bece21cadd03dc566ce
+    image: getmeili/meilisearch:v1.60.2@sha256:b157ba34b1b66bd0a9bfe88a67b50bcd75048a33eea23d5b3a421b42de9fcc64
     restart: unless-stopped
     environment:
       MEILI_NO_ANALYTICS: "true"

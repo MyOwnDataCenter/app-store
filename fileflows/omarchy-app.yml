@@ -4,7 +4,7 @@ name: "FileFlows"
 tagline: "Process media files automatically"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/fileflows.png
 category: media
-version: "latest"
+version: "26.10"
 port: 19200
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

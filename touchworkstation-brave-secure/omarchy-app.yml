@@ -4,7 +4,7 @@ name: Brave (HTTPS)
 tagline: Brave on your server, streamed over a secure connection
 icon: https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/brave-logo.png
 category: networking
-version: "1.99.56-ls145"
+version: "1.101.68-ls154"
 port: 38782
 description: >-
   The Brave browser running on your server, streamed to your device by linuxserver.io's Selkies.

@@ -4,7 +4,7 @@ name: "Glance"
 tagline: "Highly customizable dashboard that puts all your feeds in one place"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/glance.webp
 category: files
-version: "latest"
+version: "v0.8.8"
 port: 8568
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

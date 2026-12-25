@@ -4,7 +4,7 @@ name: "Houndarr"
 tagline: "Scheduled backlog searches for Radarr, Sonarr, Lidarr, Readarr and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/houndarr.webp
 category: media
-version: "latest"
+version: "v1.14.0"
 port: 8877
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

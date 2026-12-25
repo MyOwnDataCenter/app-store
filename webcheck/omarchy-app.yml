@@ -4,7 +4,7 @@ name: "WebCheck"
 tagline: "Look inside any website"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/webcheck.png
 category: networking
-version: "latest"
+version: "2.4.10"
 port: 3023
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

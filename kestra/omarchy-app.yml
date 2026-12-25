@@ -4,7 +4,7 @@ name: "Kestra"
 tagline: "Event-driven, language-agnostic platform to create, schedule, and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kestra.webp
 category: automation
-version: "latest"
+version: "v2.1.2"
 port: 10071
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

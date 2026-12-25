@@ -27,7 +27,7 @@ services:
     ports:
       - "10067:80"
   phpmyadmin:
-    image: phpmyadmin:latest
+    image: phpmyadmin:5.2.3
     restart: unless-stopped
     environment:
       PMA_ARBITRARY: "1"

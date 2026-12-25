@@ -4,7 +4,7 @@ name: "Jellyseerr"
 tagline: "Let your household request movies and shows"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyseerr.png
 category: media
-version: "latest"
+version: "2.7.3-deprecated"
 port: 5055
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

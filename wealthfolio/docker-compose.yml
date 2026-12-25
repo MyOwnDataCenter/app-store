@@ -1,6 +1,6 @@
 services:
   server:
-    image: wealthfolio/wealthfolio:3.13.0@sha256:6600feaa06910a35854bc07a4cdf943a29b4a7a443190912e3d3c02288533ed2
+    image: wealthfolio/wealthfolio:3.14.1@sha256:083fc9542e855fa9f9ef67e3c67ab330bdea4ef8ff17e59f43ec722bff9c2530
     restart: unless-stopped
     user: "1000:1000"
     environment:

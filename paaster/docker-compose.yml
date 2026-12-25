@@ -1,6 +1,6 @@
 services:
   paaster:
-    image: wardpearce/paaster:latest
+    image: wardpearce/paaster:3.6.3
     restart: unless-stopped
     environment:
       S3_ENDPOINT: ""

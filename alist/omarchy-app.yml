@@ -4,7 +4,7 @@ name: "Alist"
 tagline: "One file list for many storage services"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/alist.png
 category: files
-version: "latest"
+version: "v3.70.0"
 port: 5244
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "RustDesk Server"
 tagline: "Your own remote-desktop relay"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rustdesk-server.png
 category: networking
-version: "latest"
+version: "1.1.16"
 port: 21080
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

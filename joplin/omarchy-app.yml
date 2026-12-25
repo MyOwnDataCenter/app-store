@@ -4,7 +4,7 @@ name: "Joplin Server"
 tagline: "Note taking application with markdown editor and encryption support for"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/joplin.webp
 category: files
-version: "latest"
+version: "3.8.1"
 port: 10024
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

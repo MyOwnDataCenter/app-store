@@ -4,7 +4,7 @@ name: "wallabag"
 tagline: "Save articles to read later"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wallabag.png
 category: social
-version: "latest"
+version: "2.6.19"
 port: 8422
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

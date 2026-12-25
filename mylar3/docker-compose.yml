@@ -1,6 +1,6 @@
 services:
   mylar3:
-    image: lscr.io/linuxserver/mylar3:latest
+    image: lscr.io/linuxserver/mylar3:version-v0.11.0
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

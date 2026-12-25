@@ -4,7 +4,7 @@ name: "Cloudreve"
 tagline: "File management and sharing system, supports multiple storage providers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cloudreve.webp
 category: files
-version: "latest"
+version: "4.20.0"
 port: 5212
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

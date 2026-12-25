@@ -1,6 +1,6 @@
 services:
   dokuwiki:
-    image: lscr.io/linuxserver/dokuwiki:2024-02-06b-ls250
+    image: lscr.io/linuxserver/dokuwiki:2024-02-06b-ls232
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

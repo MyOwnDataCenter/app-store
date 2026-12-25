@@ -4,7 +4,7 @@ name: "OvenMediaEngine"
 tagline: "Streaming Server with Sub-Second Latency"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ovenmediaengine.png
 category: media
-version: "latest"
+version: "v0.21.3"
 port: 10054
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

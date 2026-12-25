@@ -1,6 +1,6 @@
 services:
   fileflows:
-    image: revenz/fileflows:stable
+    image: revenz/fileflows:26.10
     restart: unless-stopped
     environment:
       PGID: "${PGID:-1000}"

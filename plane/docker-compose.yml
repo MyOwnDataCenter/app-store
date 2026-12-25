@@ -9,7 +9,7 @@ services:
     ports:
       - "8762:8762"
   db:
-    image: postgres:17.9-alpine@sha256:778d0b486d6daa02b77434d0358ec57a1b21fd8b6d22ac2eef56a33e816928f6
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -46,7 +46,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/postgresql/data"
   redis:
-    image: valkey/valkey:7.2.12-alpine@sha256:d0809f1d763f9fc3d77cd27e7c0393b1b0d69b6ad9269f932328b4793a620c78
+    image: valkey/valkey:7.2.17-alpine@sha256:7dbb7a46179bc0761ec69e549b1d389074e1d110234c68d8e4bbee120e0e9b8a
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"
@@ -128,7 +128,7 @@ services:
     ports:
       - "8763:8763"
   api:
-    image: makeplane/plane-backend:v1.4.3@sha256:9b75bf46cf4ffa94272a337450ab96a4577f2b81ceff00def11f5c71eb8dd743
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -167,7 +167,7 @@ services:
       - redis
       - rabbitmq
   worker:
-    image: makeplane/plane-backend:v1.4.3@sha256:9b75bf46cf4ffa94272a337450ab96a4577f2b81ceff00def11f5c71eb8dd743
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -210,7 +210,7 @@ services:
       - redis
       - rabbitmq
   beat-worker:
-    image: makeplane/plane-backend:v1.4.3@sha256:9b75bf46cf4ffa94272a337450ab96a4577f2b81ceff00def11f5c71eb8dd743
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -254,7 +254,7 @@ services:
       - rabbitmq
       - migrator
   migrator:
-    image: makeplane/plane-backend:v1.4.3@sha256:9b75bf46cf4ffa94272a337450ab96a4577f2b81ceff00def11f5c71eb8dd743
+    image: makeplane/plane-backend:v1.5.3@sha256:089694ff9a074367a621fcf535d5b855b8a15d03cdac77fd3ff0c50a44030f6a
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -295,7 +295,7 @@ services:
     depends_on:
       - db
   web:
-    image: makeplane/plane-frontend:v1.4.3@sha256:95ce1418b7b92ba5ce64e6f6d8a1c8bf7ad664018786bd79fc40a2e5094cf0c5
+    image: makeplane/plane-frontend:v1.5.3@sha256:bcc142874c9aafc9d44e21348cce55482f5fbc896bf1d09c136dea70eaa04445
     restart: unless-stopped
     environment:
       NGINX_PORT: "8762"
@@ -331,7 +331,7 @@ services:
     depends_on:
       - api
   live:
-    image: makeplane/plane-live:v1.4.3@sha256:30741b6d6552533ba3fa80c43a0282e2d6be7769f2840ce9792c1fdacdbce91e
+    image: makeplane/plane-live:v1.5.3@sha256:cad30d244c8bedd366fa3f8cded6db9840f6197fb749d44f9ac5275f32417eea
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -368,7 +368,7 @@ services:
     depends_on:
       - api
   space:
-    image: makeplane/plane-space:v1.4.3@sha256:af9b955874a2ea44f5121bc669200074428081301f950a8e4eeaf1a140e98a88
+    image: makeplane/plane-space:v1.5.3@sha256:6566e53bae230d5046bc961043eb2599d20e68fc911bb43c6f5a3082dc47c947
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -405,7 +405,7 @@ services:
     depends_on:
       - api
   admin:
-    image: makeplane/plane-admin:v1.4.3@sha256:45c95253282508a6c8fc633926231d7c0da003275f09c492bc60ed3cdab83208
+    image: makeplane/plane-admin:v1.5.3@sha256:1fddfeb4deb2f48f0cfa1c5f94da50bb152ee4454440f0c4e69702f6c43ec9fa
     restart: unless-stopped
     environment:
       NGINX_PORT: "8762"

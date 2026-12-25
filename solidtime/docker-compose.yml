@@ -1,6 +1,6 @@
 services:
   app:
-    image: solidtime/solidtime:0.22.1@sha256:ea8cbb7aab29646098bcdcf050e6864e421907c6f5c36307a79bd7a6e34587c0
+    image: solidtime/solidtime:0.25.0@sha256:0d88211a0ca44ace202127e6dc603fdba3a175a1f314771fe10e28608e06242f
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -43,7 +43,7 @@ services:
     ports:
       - "8770:8000"
   scheduler:
-    image: solidtime/solidtime:0.22.1@sha256:ea8cbb7aab29646098bcdcf050e6864e421907c6f5c36307a79bd7a6e34587c0
+    image: solidtime/solidtime:0.25.0@sha256:0d88211a0ca44ace202127e6dc603fdba3a175a1f314771fe10e28608e06242f
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -83,7 +83,7 @@ services:
     depends_on:
       - db
   queue:
-    image: solidtime/solidtime:0.22.1@sha256:ea8cbb7aab29646098bcdcf050e6864e421907c6f5c36307a79bd7a6e34587c0
+    image: solidtime/solidtime:0.25.0@sha256:0d88211a0ca44ace202127e6dc603fdba3a175a1f314771fe10e28608e06242f
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -124,7 +124,7 @@ services:
     depends_on:
       - db
   db:
-    image: postgres:17.3@sha256:0321e2252ebfeecb8bc1a899755084d29bce872953e1a5a3e25ec0860b739098
+    image: postgres:17.12@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -135,6 +135,6 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/postgresql/data"
   gotenberg:
-    image: gotenberg/gotenberg:8.17.1@sha256:46e7b68adeadda1794a9ab194f1e2939f5b09ff21aadef6000e84102c9af6dd5
+    image: gotenberg/gotenberg:8.40.0@sha256:53073e798c8ef39ea2187e44cb67bab77894ea2509100b94c4fe3b461f7b2996
     restart: unless-stopped
     user: "1000:1000"

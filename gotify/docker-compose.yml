@@ -1,6 +1,6 @@
 services:
   gotify:
-    image: gotify/server:latest
+    image: gotify/server:3.2.0
     restart: unless-stopped
     environment:
       GOTIFY_DEFAULTUSER_PASS: "${APP_PASSWORD:?set APP_PASSWORD}"

@@ -4,7 +4,7 @@ name: "Twenty"
 tagline: "Modern CRM offering flexibility, advanced features, and a sleek design"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/twenty.png
 category: files
-version: "latest"
+version: "v2.75.0"
 port: 2020
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

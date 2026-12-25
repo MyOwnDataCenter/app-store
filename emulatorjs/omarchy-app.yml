@@ -4,7 +4,7 @@ name: "Emulatorjs"
 tagline: "Retro games in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/emulatorjs.png
 category: gaming
-version: "latest"
+version: "1.9.2"
 port: 8164
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

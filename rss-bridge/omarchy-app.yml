@@ -4,7 +4,7 @@ name: "RSS-Bridge"
 tagline: "Generate RSS/ATOM feeds for websites which don't have one"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rss-bridge.webp
 category: social
-version: "latest"
+version: "2026-12-19"
 port: 10080
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

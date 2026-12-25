@@ -4,7 +4,7 @@ name: "Transmute"
 tagline: "Convert files in many formats"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/transmute.png
 category: files
-version: "latest"
+version: "v2.5.0"
 port: 3313
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Cup"
 tagline: "See which containers have updates"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cup.png
 category: files
-version: "latest"
+version: "v3.6.0"
 port: 8465
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

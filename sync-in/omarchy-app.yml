@@ -4,7 +4,7 @@ name: "Sync-in"
 tagline: "File storage, syncing, sharing, and collaboration with real-time"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/sync-in.webp
 category: files
-version: "latest"
+version: "2.7.1"
 port: 10064
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

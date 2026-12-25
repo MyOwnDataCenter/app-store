@@ -1,6 +1,6 @@
 services:
   bentopdf:
-    image: bentopdfteam/bentopdf-simple:latest
+    image: bentopdfteam/bentopdf-simple:2.8.12
     restart: unless-stopped
     ports:
       - "8381:8080"

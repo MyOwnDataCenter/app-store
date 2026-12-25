@@ -1,6 +1,6 @@
 services:
   mind:
-    image: mrcas/mind:v1.5.2
+    image: mrcas/mind:v1.5.4
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

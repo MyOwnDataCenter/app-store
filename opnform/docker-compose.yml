@@ -1,6 +1,6 @@
 services:
   api:
-    image: jhumanj/opnform-api:latest
+    image: jhumanj/opnform-api:2.9.0
     restart: unless-stopped
     environment:
       APP_ENV: production
@@ -20,7 +20,7 @@ services:
       - db
       - redis
   api-worker:
-    image: jhumanj/opnform-api:latest
+    image: jhumanj/opnform-api:2.9.0
     restart: unless-stopped
     command:
       - php
@@ -44,7 +44,7 @@ services:
       - db
       - redis
   api-scheduler:
-    image: jhumanj/opnform-api:latest
+    image: jhumanj/opnform-api:2.9.0
     restart: unless-stopped
     command:
       - php
@@ -68,7 +68,7 @@ services:
       - db
       - redis
   ui:
-    image: jhumanj/opnform-client:latest
+    image: jhumanj/opnform-client:2.9.0
     restart: unless-stopped
     depends_on:
       - api

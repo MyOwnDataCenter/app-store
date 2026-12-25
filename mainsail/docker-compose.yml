@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/mainsail-crew/mainsail:v2.19.0@sha256:adcadcdb6f9f6ede1f347ca4ac5f469dcc07f3677d46f8ffcd23696c66681893
+    image: ghcr.io/mainsail-crew/mainsail:v2.20.0@sha256:aadc3e85e157f0b8b1e2c48693074f610d40a1bddb745e963d6ae66b93905575
     restart: unless-stopped
     stop_grace_period: 1m
     volumes:

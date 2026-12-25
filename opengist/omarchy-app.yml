@@ -4,7 +4,7 @@ name: "Opengist"
 tagline: "Share code snippets, Gist style"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/opengist.png
 category: developer
-version: "latest"
+version: "1.16.0"
 port: 6157
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

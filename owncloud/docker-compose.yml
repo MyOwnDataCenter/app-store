@@ -1,6 +1,6 @@
 services:
   server:
-    image: owncloud/server:11.1.0@sha256:fa19b7038631f98929ec1771f1fb43595a18fc2b5f2f2220a7b66237c5ed1966
+    image: owncloud/server:11.1@sha256:48f8b3c857750ab6f52e7e6d8d8d61762fc262881966161fa12b9878c513d41a
     restart: unless-stopped
     environment:
       OWNCLOUD_DOMAIN: "${SERVER_IP:-localhost}:8080"
@@ -25,7 +25,7 @@ services:
     ports:
       - "8666:8080"
   mariadb:
-    image: mariadb:10.11@sha256:24bb6e3d8e46f4581ddcc2b2c22fd78c99c77ac4e3fb7c9aba3a5c4c4d934ca2
+    image: mariadb:10.11.20@sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -40,7 +40,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/mysql"
   redis:
-    image: redis:6-alpine@sha256:7fe72c486b910f6b1a9769c937dad5d63648ddee82e056f47417542dd40825bb
+    image: redis:6.2.24-alpine@sha256:3f9c6e23ed6bea3b41d0ef709fc164c1a0b7c00d5a21a60e0e9c33ada5496881
     restart: unless-stopped
     user: "1000:1000"
     command:

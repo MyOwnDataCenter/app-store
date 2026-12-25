@@ -1,6 +1,6 @@
 services:
   app:
-    image: libredesk/libredesk:latest
+    image: libredesk/libredesk:v2.10.0
     restart: unless-stopped
     command:
       - sh

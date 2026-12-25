@@ -1,0 +1,6 @@
+services:
+  networkingtoolbox:
+    image: lissy93/networking-toolbox:latest
+    restart: unless-stopped
+    ports:
+      - "12002:3000"

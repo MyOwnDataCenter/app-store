@@ -4,7 +4,7 @@ name: "EMQX Open Source"
 tagline: "Scalable MQTT broker"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/emqx.webp
 category: files
-version: "latest"
+version: "6.3.3"
 port: 18083
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   minecraft-server:
-    image: itzg/minecraft-server:latest
+    image: itzg/minecraft-server:2026.12.1
     restart: unless-stopped
     environment:
       EULA: "TRUE"

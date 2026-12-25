@@ -1,6 +1,6 @@
 services:
   home-assistant-fusion-ui:
-    image: ghcr.io/matt8707/ha-fusion:latest
+    image: ghcr.io/matt8707/ha-fusion:2024.10.1
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

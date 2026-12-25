@@ -4,7 +4,7 @@ name: "FileRise"
 tagline: "Web file manager with uploads, tagging, share links, gallery/table"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/filerise.webp
 category: files
-version: "latest"
+version: "v3.51.0"
 port: 10078
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

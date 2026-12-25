@@ -1,6 +1,6 @@
 services:
   ui:
-    image: joni1802/ts3-manager:v2.2.1@sha256:d69890c323e8715cef0f625036c7c51ec7e7da321438897633fff5df83da1e39
+    image: joni1802/ts3-manager:v2.2.7@sha256:d9bf3b8971316550f42d73620fcee3fe8352e6a3ad5cf4a11e881945fbb49d74
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m
@@ -9,7 +9,7 @@ services:
     ports:
       - "50371:8080"
   server:
-    image: teamspeak:3.13.7@sha256:b5bdec55bc87b992c5658e739f3ce465644efa6d997633110b12be3dc3a10796
+    image: teamspeak:3.13.9@sha256:88335936d0969ffb7182c292f72319167db3722770a8db0c175b4e6fb8bc03ad
     restart: unless-stopped
     stop_grace_period: 1m
     environment:

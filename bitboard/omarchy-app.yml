@@ -4,7 +4,7 @@ name: "bitBoard"
 tagline: "A customisable crypto price board"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bitboard.png
 category: finance
-version: "latest"
+version: "1.0.2"
 port: 3711
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   imgcompress:
-    image: karimz1/imgcompress:latest
+    image: karimz1/imgcompress:1.0.0
     restart: unless-stopped
     environment:
       DISABLE_LOGO: "false"

@@ -8,7 +8,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/pgdata:/var/lib/postgresql/data"
   migrate-db:
-    image: docker.flagsmith.com/flagsmith/flagsmith:latest
+    image: docker.flagsmith.com/flagsmith/flagsmith:2.301.2
     restart: unless-stopped
     command:
       - migrate
@@ -26,7 +26,7 @@ services:
     depends_on:
       - postgres
   flagsmith:
-    image: docker.flagsmith.com/flagsmith/flagsmith:latest
+    image: docker.flagsmith.com/flagsmith/flagsmith:2.301.2
     restart: unless-stopped
     command:
       - serve
@@ -46,7 +46,7 @@ services:
     ports:
       - "10066:8000"
   flagsmith-task-processor:
-    image: docker.flagsmith.com/flagsmith/flagsmith:latest
+    image: docker.flagsmith.com/flagsmith/flagsmith:2.301.2
     restart: unless-stopped
     command: run-task-processor
     environment:

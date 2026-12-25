@@ -1,6 +1,6 @@
 services:
   docker:
-    image: docker:28.0.4-dind@sha256:ddb0033088b4fab74881ade341a582e3c6c8021b82377703ba1a6106bd3ded44
+    image: docker:28.5.2-dind@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac
     restart: unless-stopped
     network_mode: host
     privileged: true
@@ -13,7 +13,7 @@ services:
       - "${APP_DATA_DIR:-.}/data/entrypoint.sh:/entrypoint.sh"
       - "${APP_DATA_DIR:-.}/data/docker:/data"
   web:
-    image: ghcr.io/openhands/openhands:1.10.0@sha256:1e5c81b0ccfc4fd33a3524ba2a561f594879e238117c024a1b60edfee0412dc8
+    image: ghcr.io/openhands/openhands:1.13.1@sha256:bb3eabbe1149a07d2a85276c594a99845906764f6b4f1015074850d4a1c501d4
     restart: unless-stopped
     environment:
       AGENT_SERVER_IMAGE_REPOSITORY: ghcr.io/openhands/agent-server

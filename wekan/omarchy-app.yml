@@ -4,7 +4,7 @@ name: "Wekan"
 tagline: "Trello-like kanban"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wekan.webp
 category: developer
-version: "latest"
+version: "v13.89"
 port: 8678
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   qui:
-    image: ghcr.io/autobrr/qui:v1.28.0
+    image: ghcr.io/autobrr/qui:v1.40.0
     restart: unless-stopped
     environment:
       QUI__DATABASE_ENGINE: postgres
@@ -12,7 +12,7 @@ services:
     ports:
       - "7476:7476"
   postgres:
-    image: postgres:16-alpine
+    image: postgres:16.16-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: qui

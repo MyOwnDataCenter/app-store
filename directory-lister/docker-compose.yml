@@ -1,6 +1,6 @@
 services:
   app:
-    image: phlak/directory-lister:dev
+    image: phlak/directory-lister:5.0.4
     restart: unless-stopped
     user: "1000:1000"
     volumes:
@@ -21,7 +21,7 @@ services:
     image: redis:8.0
     restart: unless-stopped
   npm:
-    image: phlak/directory-lister:dev
+    image: phlak/directory-lister:5.0.4
     restart: unless-stopped
     user: "1000:1000"
     command: npm run dev

@@ -4,7 +4,7 @@ name: "Tooljet"
 tagline: "Low-code framework to build & deploy internal tools with minimal"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tooljet.webp
 category: automation
-version: "latest"
+version: "v2.4.2"
 port: 9876
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

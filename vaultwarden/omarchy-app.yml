@@ -4,7 +4,7 @@ name: "Vaultwarden"
 tagline: "A password manager compatible with Bitwarden"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/vaultwarden.png
 category: files
-version: "latest"
+version: "1.38.0"
 port: 8415
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

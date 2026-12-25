@@ -4,7 +4,7 @@ name: "PhotoPrism"
 tagline: "Browse, search and organise your Pictures folder"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/photoprism.png
 category: photography
-version: "latest"
+version: "261223"
 port: 2342
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

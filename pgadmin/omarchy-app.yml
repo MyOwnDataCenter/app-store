@@ -4,7 +4,7 @@ name: "pgAdmin"
 tagline: "Manage PostgreSQL databases"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pgadmin.png
 category: developer
-version: "latest"
+version: "9.20.0"
 port: 8427
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

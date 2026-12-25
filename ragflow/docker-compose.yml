@@ -120,7 +120,7 @@ services:
     ports:
       - "6379:6379"
   ragflow-sandbox-executor-manager:
-    image: infiniflow/sandbox-executor-manager:latest
+    image: infiniflow/sandbox-executor-manager:1.0.0
     restart: unless-stopped
     privileged: true
     environment:

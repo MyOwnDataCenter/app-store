@@ -1,6 +1,6 @@
 services:
   syncthing:
-    image: lscr.io/linuxserver/syncthing:latest
+    image: lscr.io/linuxserver/syncthing:version-v2.2.0
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

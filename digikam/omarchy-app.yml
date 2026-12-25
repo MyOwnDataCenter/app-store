@@ -4,7 +4,7 @@ name: "digiKam"
 tagline: "Professional photo management in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/digikam.png
 category: photography
-version: "latest"
+version: "9.2.0"
 port: 3039
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

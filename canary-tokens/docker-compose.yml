@@ -1,14 +1,6 @@
 services:
   latest:
-    image: thinkst/opencanary
-    restart: unless-stopped
-    network_mode: host
-    volumes:
-      - "${APP_DATA_DIR:-.}/data/.opencanary.conf:/root/.opencanary.conf"
-    tmpfs:
-      - /run
-  stable:
-    image: opencanary
+    image: thinkst/opencanary:0.9.10
     restart: unless-stopped
     network_mode: host
     volumes:

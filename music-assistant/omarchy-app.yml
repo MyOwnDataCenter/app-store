@@ -4,7 +4,7 @@ name: "Music Assistant"
 tagline: "One music library for all your speakers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/music-assistant.png
 category: automation
-version: "latest"
+version: "2.11.2"
 port: 8095
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

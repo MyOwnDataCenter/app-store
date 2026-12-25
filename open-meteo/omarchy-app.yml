@@ -4,7 +4,7 @@ name: "Open-Meteo"
 tagline: "Weather API with open-data forecasts, historical and climate data from"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/open-meteo.png
 category: files
-version: "latest"
+version: "1.10.1"
 port: 8080
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

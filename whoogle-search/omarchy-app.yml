@@ -4,7 +4,7 @@ name: "Whoogle Search"
 tagline: "Google results without the tracking"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/whoogle-search.png
 category: networking
-version: "latest"
+version: "1.2.4"
 port: 5002
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/getumbrel/murmur:v0.14.1@sha256:db92921008c24f09f8d78f7fb138ffac6d6faf1040e4cca6c850776f908c46f1
+    image: ghcr.io/getumbrel/murmur:v0.24.0@sha256:b2428fc100f5c7b6bb7eca94b0deb48aede9dfb37da1e833a8ebbbb5e25c9659
     restart: unless-stopped
     user: "1000:1000"
     init: true
@@ -15,7 +15,7 @@ services:
     ports:
       - "18793:3000"
   hermes:
-    image: ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.1@sha256:b7976dc05ed1348011c82bff15f04064eee53e307839337c9eec0b47af79b4f1
+    image: ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.6@sha256:3f1309473f9e5a084e105800f9db4879a21daa1b9410696091d30c909c08e839
     restart: unless-stopped
     command:
       - gateway

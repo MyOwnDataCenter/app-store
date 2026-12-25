@@ -4,7 +4,7 @@ name: "Centrifugo"
 tagline: "Language-agnostic real-time messaging (Websocket or SockJS) server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/centrifugo.png
 category: social
-version: "latest"
+version: "2.10-alpine"
 port: 10089
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

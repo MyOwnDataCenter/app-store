@@ -4,7 +4,7 @@ name: "Dashy"
 tagline: "A dashboard for your homelab"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashy.png
 category: developer
-version: "latest"
+version: "4.10.10"
 port: 8420
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

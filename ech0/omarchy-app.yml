@@ -4,7 +4,7 @@ name: "Ech0"
 tagline: "Lightweight federated publishing platform focused on personal idea"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ech0.png
 category: social
-version: "latest"
+version: "v6.0.1"
 port: 6277
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Umami (latest image)"
 tagline: "Simple, private website analytics"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/umami.png
 category: developer
-version: "latest"
+version: "3.5.1"
 port: 3021
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

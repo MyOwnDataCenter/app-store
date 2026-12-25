@@ -4,7 +4,7 @@ name: "Ollama - AMD"
 tagline: "Get up and running with Llama 3.3, DeepSeek-R1, Phi-4, Gemma 3, and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ollama.webp
 category: ai
-version: "latest"
+version: "0.40.26"
 port: 10026
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "paaster"
 tagline: "End-to-end encrypted pastebin built with the objective of simplicity"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/paaster.webp
 category: files
-version: "latest"
+version: "v1.0.1"
 port: 10092
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   ollama-amd:
-    image: ollama/ollama:0.40.16
+    image: ollama/ollama:0.40.26
     restart: unless-stopped
     environment:
       PORT: "11434"

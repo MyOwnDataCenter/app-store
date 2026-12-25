@@ -1,6 +1,6 @@
 services:
   vocechat:
-    image: privoce/vocechat-server:v0.5.17
+    image: privoce/vocechat-server:v0.5.41
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

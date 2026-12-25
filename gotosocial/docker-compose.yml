@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   gotosocial:
-    image: docker.io/superseriousbusiness/gotosocial:latest
+    image: docker.io/superseriousbusiness/gotosocial:0.22.6
     restart: unless-stopped
     user: "${PUID:-1000}:${PGID:-1000}"
     environment:

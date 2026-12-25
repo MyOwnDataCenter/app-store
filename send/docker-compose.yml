@@ -1,6 +1,6 @@
 services:
   send:
-    image: registry.gitlab.com/timvisee/send:latest
+    image: registry.gitlab.com/timvisee/send:latest@sha256:bf4e8a328e8ffdc21122b7ee47f6934a0c208f69f46bbef8adea862e937e64ae
     restart: unless-stopped
     environment:
       NODE_ENV: production

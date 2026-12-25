@@ -1,6 +1,6 @@
 services:
   ztnet:
-    image: sinamics/ztnet:0.7.18
+    image: sinamics/ztnet:0.8.8
     restart: unless-stopped
     working_dir: /app
     environment:
@@ -18,7 +18,7 @@ services:
     ports:
       - "3050:3000"
   ztnet-postgres:
-    image: postgres:15.2-alpine
+    image: postgres:15.20-alpine
     restart: unless-stopped
     environment:
       POSTGRES_USER: ztnet

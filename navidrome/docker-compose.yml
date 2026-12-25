@@ -1,6 +1,6 @@
 services:
   navidrome:
-    image: deluan/navidrome:latest
+    image: deluan/navidrome:0.66.0
     restart: unless-stopped
     user: "${PUID:-1000}:${PGID:-1000}"
     volumes:

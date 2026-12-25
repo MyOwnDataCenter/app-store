@@ -4,7 +4,7 @@ name: "Wavelog"
 tagline: "Webbased Logging Software for Radio Amateurs"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wavelog.webp
 category: social
-version: "latest"
+version: "3.2.7"
 port: 10014
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   daemon:
-    image: ghcr.io/mmalmi/nostr-vpn-umbrel:v4.1.20@sha256:efd210787468120fbec95586cb9dc11c3642ced1c104cd7a15c044995530e45f
+    image: ghcr.io/mmalmi/nostr-vpn-umbrel:v4.1.29@sha256:fadc55250a04d84021b4b5e140da441ebeb76cb31eb86bf07d3162dac3ce57bc
     restart: unless-stopped
     network_mode: host
     command:
@@ -20,7 +20,7 @@ services:
     cap_add:
       - NET_ADMIN
   web:
-    image: ghcr.io/mmalmi/nostr-vpn-umbrel:v4.1.20@sha256:efd210787468120fbec95586cb9dc11c3642ced1c104cd7a15c044995530e45f
+    image: ghcr.io/mmalmi/nostr-vpn-umbrel:v4.1.29@sha256:fadc55250a04d84021b4b5e140da441ebeb76cb31eb86bf07d3162dac3ce57bc
     restart: unless-stopped
     command:
       - "--listen"

@@ -4,7 +4,7 @@ name: "Prisme Analytics"
 tagline: "Privacy-focused and progressive analytics service based on Grafana"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prisme-analytics.png
 category: developer
-version: "latest"
+version: "v0.20.0"
 port: 10090
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

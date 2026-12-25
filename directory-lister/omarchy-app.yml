@@ -4,7 +4,7 @@ name: "Directory Lister"
 tagline: "Simple PHP based directory lister that lists a directory and all its"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/directory-lister.png
 category: files
-version: "latest"
+version: "5.0.4"
 port: 10063
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

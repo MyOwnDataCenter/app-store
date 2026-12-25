@@ -4,7 +4,7 @@ name: "SkyBro"
 tagline: "Track planes, satellites and the sky overhead"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/skybro.png
 category: networking
-version: "latest"
+version: "1.6.2"
 port: 7437
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

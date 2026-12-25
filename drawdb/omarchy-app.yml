@@ -4,7 +4,7 @@ name: "drawDB"
 tagline: "Browser-based visual and DBML database diagram editor and SQL generator"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/drawdb.webp
 category: developer
-version: "latest"
+version: "20.20.2-alpine"
 port: 5173
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

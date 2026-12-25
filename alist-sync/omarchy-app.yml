@@ -4,7 +4,7 @@ name: "Alist-Sync"
 tagline: "Sync between AList storages"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/alist-sync.png
 category: files
-version: "latest"
+version: "1.1.5"
 port: 52441
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

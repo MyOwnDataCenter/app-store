@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   pocket-id:
-    image: pocketid/pocket-id:v2
+    image: pocketid/pocket-id:v2.19.3
     restart: unless-stopped
     environment:
       TZ: ${TZ:-UTC}

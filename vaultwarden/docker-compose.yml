@@ -1,6 +1,6 @@
 services:
   vaultwarden:
-    image: vaultwarden/server:latest
+    image: vaultwarden/server:1.38.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/data

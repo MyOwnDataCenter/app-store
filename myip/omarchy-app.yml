@@ -4,7 +4,7 @@ name: "MyIP"
 tagline: "All in one IP Toolbox"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/myip.webp
 category: networking
-version: "latest"
+version: "v8.4.0"
 port: 18966
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   econumo:
-    image: ghcr.io/econumo/econumo:latest
+    image: ghcr.io/econumo/econumo:v1.10.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/app/var/db"

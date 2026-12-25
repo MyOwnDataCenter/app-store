@@ -1,6 +1,6 @@
 services:
   filezilla:
-    image: lscr.io/linuxserver/filezilla:latest
+    image: lscr.io/linuxserver/filezilla:version-3.69.6-1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

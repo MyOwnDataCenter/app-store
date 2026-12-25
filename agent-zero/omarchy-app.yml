@@ -4,7 +4,7 @@ name: "Agent Zero"
 tagline: "A general-purpose AI agent"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/agent-zero.png
 category: ai
-version: "latest"
+version: "v2.16"
 port: 8403
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

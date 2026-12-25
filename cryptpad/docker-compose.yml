@@ -1,6 +1,6 @@
 services:
   cryptpad:
-    image: cryptpad/cryptpad:latest
+    image: cryptpad/cryptpad:version-2026.10.2
     restart: unless-stopped
     environment:
       CPAD_MAIN_DOMAIN: "https://your-main-domain.com"

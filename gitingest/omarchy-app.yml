@@ -4,7 +4,7 @@ name: "Gitingest"
 tagline: "Turn a Git repository into an AI prompt"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gitingest.png
 category: developer
-version: "latest"
+version: "v0.3.1"
 port: 8895
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

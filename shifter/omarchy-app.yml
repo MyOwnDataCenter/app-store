@@ -4,7 +4,7 @@ name: "Shifter"
 tagline: "Simple file-sharing web app"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/shifter.png
 category: files
-version: "latest"
+version: "0.10.0"
 port: 10057
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

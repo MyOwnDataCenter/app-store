@@ -1,6 +1,6 @@
 services:
   ollama-cpu:
-    image: ollama/ollama:0.40.16
+    image: ollama/ollama:0.40.26
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/.ollama:/root/.ollama"

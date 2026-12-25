@@ -4,7 +4,7 @@ name: "This week in past"
 tagline: "Aggregates images taken this week, from previous years and presents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/this-week-in-past.png
 category: photography
-version: "latest"
+version: "4.1.24"
 port: 10058
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

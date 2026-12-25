@@ -1,6 +1,6 @@
 services:
   karakeep:
-    image: ghcr.io/karakeep-app/karakeep:release
+    image: ghcr.io/karakeep-app/karakeep:0.36.0
     restart: unless-stopped
     environment:
       NEXTAUTH_URL: "http://${SERVER_IP:-localhost}:3019"

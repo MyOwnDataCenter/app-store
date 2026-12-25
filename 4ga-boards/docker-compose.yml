@@ -20,7 +20,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis-data-8:/data"
   4gaBoards:
-    image: ghcr.io/rargames/4gaboards:latest
+    image: ghcr.io/rargames/4gaboards:3.3.17
     restart: unless-stopped
     environment:
       BASE_URL: "http://localhost:3000"

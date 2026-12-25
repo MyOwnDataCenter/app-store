@@ -1,6 +1,6 @@
 services:
   origin:
-    image: ovenmedialabs/ovenmediaengine:latest
+    image: ovenmedialabs/ovenmediaengine:v0.21.3
     restart: unless-stopped
     command: /opt/ovenmediaengine/bin/ome_launcher.sh -c origin_conf
     environment:
@@ -19,7 +19,7 @@ services:
       - "3334:3334"
       - "3478:3478"
   edge:
-    image: ovenmedialabs/ovenmediaengine:latest
+    image: ovenmedialabs/ovenmediaengine:v0.21.3
     restart: unless-stopped
     command: /opt/ovenmediaengine/bin/ome_launcher.sh -c edge_conf
     environment:

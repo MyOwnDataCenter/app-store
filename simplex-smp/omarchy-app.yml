@@ -4,7 +4,7 @@ name: "SimpleX SMP"
 tagline: "Your own SimpleX chat relay"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/simplex-smp.png
 category: social
-version: "latest"
+version: "v7.2.0"
 port: 5223
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   opodsync:
-    image: ganeshlab/opodsync:latest
+    image: ganeshlab/opodsync:0.6.1-amd64
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/opodsync:/var/www/server/data"

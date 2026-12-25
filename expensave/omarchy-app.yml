@@ -4,7 +4,7 @@ name: "Expensave"
 tagline: "Expense tracker for personal and family budget management"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/expensave.png
 category: finance
-version: "latest"
+version: "v1.2.0"
 port: 18000
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

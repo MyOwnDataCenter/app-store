@@ -1,13 +1,13 @@
 services:
   redaxo:
-    image: friendsofredaxo/redaxo:5
+    image: friendsofredaxo/redaxo:5.15
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/.:/var/www/html:cached"
     ports:
       - "10077:80"
   db:
-    image: mysql:8
+    image: mysql:8.4.13.1
     restart: unless-stopped
     environment:
       MYSQL_DATABASE: redaxo

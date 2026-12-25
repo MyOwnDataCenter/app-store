@@ -44,6 +44,6 @@ services:
     ports:
       - "10144:80"
   memcached:
-    image: memcached
+    image: memcached:1.6.47
     restart: unless-stopped
     command: "-m 64"

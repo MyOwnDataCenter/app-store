@@ -4,7 +4,7 @@ name: "4ga Boards"
 tagline: "Straightforward realtime kanban boards management for intuitive task"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/4ga-boards.png
 category: developer
-version: "latest"
+version: "3.3.17"
 port: 10128
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

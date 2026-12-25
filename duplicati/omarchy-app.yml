@@ -4,7 +4,7 @@ name: "Duplicati"
 tagline: "Encrypted backups of your folders"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/duplicati.png
 category: files
-version: "latest"
+version: "v2.4.1.2_stable_2026-11-30"
 port: 8200
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

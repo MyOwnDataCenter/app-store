@@ -4,7 +4,7 @@ name: "Homer"
 tagline: "Dead simple static homepage to expose your server services, with an"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/homer.webp
 category: files
-version: "latest"
+version: "v26.12.3"
 port: 8562
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

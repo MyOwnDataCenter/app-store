@@ -4,7 +4,7 @@ name: "Gokapi"
 tagline: "Lightweight server to share files, which expire after a set amount of"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/gokapi.webp
 category: files
-version: "latest"
+version: "v2.2.4"
 port: 53842
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

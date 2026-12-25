@@ -1,6 +1,6 @@
 services:
   wingfit:
-    image: ghcr.io/itskovacs/wingfit:latest
+    image: ghcr.io/itskovacs/wingfit:5.3.1
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/storage:/app/storage

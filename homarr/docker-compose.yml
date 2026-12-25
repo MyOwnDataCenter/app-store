@@ -1,6 +1,6 @@
 services:
   homarr:
-    image: ghcr.io/homarr-labs/homarr:latest
+    image: ghcr.io/homarr-labs/homarr:v2.17.1
     restart: unless-stopped
     environment:
       SECRET_ENCRYPTION_KEY: "${APP_SEED:?set APP_SEED}"

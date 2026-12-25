@@ -1,6 +1,6 @@
 services:
   postiz:
-    image: ghcr.io/gitroomhq/postiz-app:latest
+    image: ghcr.io/gitroomhq/postiz-app:v2.31.0
     restart: unless-stopped
     environment:
       MAIN_URL: "http://localhost:4007"
@@ -90,7 +90,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postiz-redis-data:/data"
   spotlight:
-    image: ghcr.io/getsentry/spotlight:latest
+    image: ghcr.io/getsentry/spotlight:4.12.2
     restart: unless-stopped
     ports:
       - "8969:8969"

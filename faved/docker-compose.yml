@@ -1,6 +1,6 @@
 services:
   apache-php:
-    image: denho/faved
+    image: denho/faved:2.10.2
     restart: unless-stopped
     working_dir: /var/www/html
     volumes:

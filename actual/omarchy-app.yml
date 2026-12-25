@@ -4,7 +4,7 @@ name: "Actual Budget"
 tagline: "Envelope budgeting that stays private"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/actual.png
 category: finance
-version: "latest"
+version: "26.12.0"
 port: 5006
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

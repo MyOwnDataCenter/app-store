@@ -4,7 +4,7 @@ name: "RStudio"
 tagline: "RStudio in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rstudio.png
 category: developer
-version: "latest"
+version: "4.6.2"
 port: 8429
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

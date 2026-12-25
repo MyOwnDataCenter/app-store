@@ -4,7 +4,7 @@ name: "Picsur"
 tagline: "A simple image host"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/picsur.png
 category: files
-version: "latest"
+version: "0.5.6"
 port: 8286
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

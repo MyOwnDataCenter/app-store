@@ -1,6 +1,6 @@
 services:
   label-studio:
-    image: heartexlabs/label-studio:1.23.0
+    image: heartexlabs/label-studio:1.23.2
     restart: unless-stopped
     environment:
       PGID: "${PGID:-1000}"

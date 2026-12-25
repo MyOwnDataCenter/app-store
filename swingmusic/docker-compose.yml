@@ -1,6 +1,6 @@
 services:
   swingmusic:
-    image: ghcr.io/swingmx/swingmusic:latest
+    image: ghcr.io/swingmx/swingmusic:v3.1.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/config:/config

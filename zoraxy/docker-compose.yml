@@ -1,6 +1,6 @@
 services:
   zoraxy:
-    image: zoraxydocker/zoraxy:latest
+    image: zoraxydocker/zoraxy:v3.3.5
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/config:/opt/zoraxy/config

@@ -1,6 +1,6 @@
 services:
   alist:
-    image: xhofe/alist:v3.40.0
+    image: xhofe/alist:v3.70.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/data:/opt/alist/data"

@@ -4,7 +4,7 @@ name: "authentik"
 tagline: "Identity provider for all your apps"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/authentik.png
 category: developer
-version: "latest"
+version: "2026.11.1"
 port: 8703
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

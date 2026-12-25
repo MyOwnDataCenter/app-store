@@ -4,7 +4,7 @@ name: "OpenClaw"
 tagline: "A personal AI assistant on your own server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openclaw.png
 category: ai
-version: "latest"
+version: "2026.12.13"
 port: 18789
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

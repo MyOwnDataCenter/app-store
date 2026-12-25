@@ -1,6 +1,6 @@
 services:
   lazylibrarian:
-    image: lscr.io/linuxserver/lazylibrarian:latest
+    image: lscr.io/linuxserver/lazylibrarian:version-0079ba73
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

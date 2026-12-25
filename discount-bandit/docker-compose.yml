@@ -1,6 +1,6 @@
 services:
   discount-bandit:
-    image: cybrarist/discount-bandit:v4
+    image: cybrarist/discount-bandit:v4.0.5
     restart: unless-stopped
     environment:
       DB_CONNECTION: sqlite

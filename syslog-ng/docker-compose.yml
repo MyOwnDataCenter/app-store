@@ -1,6 +1,6 @@
 services:
   syslog:
-    image: linuxserver/syslog-ng:4.10.2@sha256:b77c32d93b9e9b84f4fdd9261d7dd1db3b8a6f90391459b1ca51c82af9828bf8
+    image: linuxserver/syslog-ng:4.11.0@sha256:842b4d1ef1f585895f519c2427d3a23b4582add3ab172f2fa4d8d177e58d84e1
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m

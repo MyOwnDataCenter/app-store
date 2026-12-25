@@ -4,7 +4,7 @@ name: "Websurfx"
 tagline: "Aggregate results from other search engines (metasearch engine) without"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/websurfx.png
 category: files
-version: "latest"
+version: "1.0.0-hybrid"
 port: 10062
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Tor Snowflake Proxy"
 tagline: "Help people get around censorship"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snowflake.png
 category: networking
-version: "latest"
+version: "v2.15.5"
 port: 3800
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

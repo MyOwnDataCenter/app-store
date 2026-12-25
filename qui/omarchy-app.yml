@@ -4,7 +4,7 @@ name: "Qui"
 tagline: "A fast interface for qBittorrent"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/qui.png
 category: media
-version: "latest"
+version: "v1.40.0"
 port: 7476
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "MongoDB"
 tagline: "The MongoDB document database"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mongo.png
 category: developer
-version: "latest"
+version: "7.0.48"
 port: 27017
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

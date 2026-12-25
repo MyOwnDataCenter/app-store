@@ -1,6 +1,6 @@
 services:
   calibre:
-    image: lscr.io/linuxserver/calibre:latest
+    image: lscr.io/linuxserver/calibre:version-v9.21.0
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

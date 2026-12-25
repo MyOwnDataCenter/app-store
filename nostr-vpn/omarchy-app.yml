@@ -4,7 +4,7 @@ name: "Nostr VPN"
 tagline: "A private mesh VPN coordinated over Nostr"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nostr-vpn.png
 category: networking
-version: "latest"
+version: "v4.1.29"
 port: 38180
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

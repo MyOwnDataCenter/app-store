@@ -61,7 +61,7 @@ services:
     ports:
       - "4566:4566"
   redpanda:
-    image: redpandadata/redpanda:latest
+    image: redpandadata/redpanda:v26.3.2
     restart: unless-stopped
     command:
       - redpanda start

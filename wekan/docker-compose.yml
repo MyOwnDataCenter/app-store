@@ -1,6 +1,6 @@
 services:
   wekan:
-    image: ghcr.io/wekan/wekan:v13.10
+    image: ghcr.io/wekan/wekan:v13.89
     restart: unless-stopped
     environment:
       MONGO_URL: "mongodb://wekan-db:27017/wekan"
@@ -15,7 +15,7 @@ services:
     ports:
       - "8678:8080"
   wekan-db:
-    image: mongo:6
+    image: mongo:6.0.28
     restart: unless-stopped
     command: mongod --logpath /dev/null --oplogSize 128 --quiet
     volumes:

@@ -4,7 +4,7 @@ name: "Zigbee2MQTT"
 tagline: "Use Zigbee devices without the vendor hubs"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zigbee2mqtt.png
 category: automation
-version: "latest"
+version: "2.14.4"
 port: 60082
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

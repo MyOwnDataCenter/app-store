@@ -4,7 +4,7 @@ name: "Papra"
 tagline: "A calm home for your documents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/papra.png
 category: files
-version: "latest"
+version: "26.8.0-rootless"
 port: 1221
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

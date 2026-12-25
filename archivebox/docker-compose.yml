@@ -1,6 +1,6 @@
 services:
   archivebox:
-    image: archivebox/archivebox:latest
+    image: archivebox/archivebox:0.9.77
     restart: unless-stopped
     environment:
       ADMIN_USERNAME: admin

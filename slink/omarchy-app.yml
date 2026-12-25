@@ -4,7 +4,7 @@ name: "Slink"
 tagline: "Image sharing platform designed to give users complete control over"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/slink.webp
 category: files
-version: "latest"
+version: "v1.14.8"
 port: 8811
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

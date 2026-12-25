@@ -4,7 +4,7 @@ name: "Cloudflare Tunnel"
 tagline: "Reach your apps through a Cloudflare tunnel"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cloudflared.png
 category: networking
-version: "latest"
+version: "1.1.0"
 port: 4499
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

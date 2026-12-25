@@ -1,6 +1,6 @@
 services:
   broker:
-    image: eclipse-mosquitto:2.1.2-alpine@sha256:9cfdd46ad59f3e3e5f592f6baf57ab23e1ad00605509d0f5c1e9b179c5314d87
+    image: eclipse-mosquitto:2.1.4-alpine@sha256:fa12172a051310efe5bcb7a6a11b77bd5faacb82cbacd7742aa758bf024fd8e4
     restart: unless-stopped
     user: "1000:1000"
     volumes:
@@ -10,7 +10,7 @@ services:
     ports:
       - "1883:1883"
   web:
-    image: nginx:1.27@sha256:124b44bfc9ccd1f3cedf4b592d4d1e8bddb78b51ec2ed5056c52d3692baebc19
+    image: nginx:1.31.11@sha256:b7045cf4e8f06ed868be035be6769cf74868104a44c0f137edb65385c9ebbae1
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/www:/usr/share/nginx/html:ro"

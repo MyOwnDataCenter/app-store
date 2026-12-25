@@ -4,7 +4,7 @@ name: "Monetr"
 tagline: "Budgeting application focused on planning for recurring expenses"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/monetr.webp
 category: finance
-version: "latest"
+version: "1.23.0"
 port: 8379
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

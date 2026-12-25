@@ -1,6 +1,6 @@
 services:
   trip:
-    image: ghcr.io/itskovacs/trip:1
+    image: ghcr.io/itskovacs/trip:1.50.1
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/storage:/app/storage

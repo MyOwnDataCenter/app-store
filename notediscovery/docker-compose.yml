@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/gamosoft/notediscovery:0.34.0@sha256:be991d08f64b73490ed1465c8d222a29cf83076b6990696624ef38666b61a664
+    image: ghcr.io/gamosoft/notediscovery:0.37.0@sha256:40b9573a4ee08df9c7a251b7b48c2a30a2ddf2cc1d49fa4e1b28d166a199ccfe
     restart: unless-stopped
     user: "1000:1000"
     volumes:

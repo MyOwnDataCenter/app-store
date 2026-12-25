@@ -4,7 +4,7 @@ name: "HoloPlay"
 tagline: "Listen to YouTube as audio"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/holoplay.png
 category: media
-version: "latest"
+version: "1.13.6"
 port: 10031
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

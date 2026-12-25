@@ -4,7 +4,7 @@ name: "Embystat"
 tagline: "Statistics for your Emby or Jellyfin server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/embystat.png
 category: media
-version: "latest"
+version: "0.2.0"
 port: 6555
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

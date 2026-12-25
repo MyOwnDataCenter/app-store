@@ -4,7 +4,7 @@ name: "Ghostfolio"
 tagline: "Track your investments and net worth"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ghostfolio.png
 category: finance
-version: "latest"
+version: "3.108.0"
 port: 3333
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   app:
-    image: evershop/evershop:latest
+    image: evershop/evershop:2.4.0
     restart: unless-stopped
     environment:
       DB_HOST: database

@@ -4,7 +4,7 @@ name: "Planning Poker"
 tagline: "Estimate tasks as a team"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/planning-poker.png
 category: developer
-version: "latest"
+version: "1.2.1"
 port: 10017
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

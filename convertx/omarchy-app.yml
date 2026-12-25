@@ -4,7 +4,7 @@ name: "ConvertX"
 tagline: "Convert files between hundreds of formats"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/convertx.png
 category: files
-version: "latest"
+version: "v0.20.0"
 port: 3013
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

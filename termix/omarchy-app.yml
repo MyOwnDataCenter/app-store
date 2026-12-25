@@ -4,7 +4,7 @@ name: "Termix"
 tagline: "SSH and server management in the browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/termix.png
 category: developer
-version: "latest"
+version: "26.12.2"
 port: 8408
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

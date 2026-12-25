@@ -4,7 +4,7 @@ name: "DDNS Updater"
 tagline: "Keep your domain pointed at home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ddns-updater.png
 category: files
-version: "latest"
+version: "v2.10"
 port: 8356
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

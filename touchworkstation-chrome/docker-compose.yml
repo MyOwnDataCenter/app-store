@@ -9,7 +9,7 @@ services:
       APP_PORT: 38790
 
   web:
-    image: ghcr.io/m1k1o/neko/google-chrome:3.2.0
+    image: ghcr.io/m1k1o/neko/google-chrome:3.2
     network_mode: host
     shm_size: "2gb"
     restart: on-failure

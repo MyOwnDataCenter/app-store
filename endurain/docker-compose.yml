@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/endurain-project/endurain:v0.20.2@sha256:045af8835f82df64203b4e025baa2c603512da9c2e17babd0044533452cc20d6
+    image: ghcr.io/endurain-project/endurain:v0.22.4@sha256:0b2bc3b2ce6274b0189997ae7563d7968d7979d0e870661434077ad67c2557bd
     restart: unless-stopped
     environment:
       DB_TYPE: postgres
@@ -20,7 +20,7 @@ services:
     ports:
       - "8865:8080"
   db:
-    image: postgres:17.4@sha256:4aed4b0525233308fc5de1b8d47f92326460d598dc5f004d14b41f183360b4e9
+    image: postgres:17.12@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     restart: unless-stopped
     user: "1000:1000"
     environment:

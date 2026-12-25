@@ -1,6 +1,6 @@
 services:
   nextcloud-mini:
-    image: nextcloud:35.0.2
+    image: nextcloud:35.0.4
     restart: unless-stopped
     environment:
       POSTGRES_HOST: nextcloud-mini-db
@@ -15,7 +15,7 @@ services:
     ports:
       - "8564:80"
   nextcloud-mini-db:
-    image: postgres:16
+    image: postgres:16.16
     restart: unless-stopped
     environment:
       POSTGRES_DB: nextcloud

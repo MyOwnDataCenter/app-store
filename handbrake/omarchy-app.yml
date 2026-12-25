@@ -4,7 +4,7 @@ name: "HandBrake"
 tagline: "Convert videos to any format"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/handbrake.png
 category: media
-version: "latest"
+version: "v26.12.3"
 port: 5800
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

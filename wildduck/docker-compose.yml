@@ -1,6 +1,6 @@
 services:
   wildduck:
-    image: ghcr.io/zone-eu/wildduck
+    image: ghcr.io/zone-eu/wildduck:1.56.1
     restart: unless-stopped
     environment:
       APPCONF_dbs_mongo: "mongodb://mongo:27017/wildduck"
