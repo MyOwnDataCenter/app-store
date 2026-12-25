@@ -4,7 +4,7 @@ name: "Mind"
 tagline: "Reminders sent to any notification service"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mind.png
 category: files
-version: "latest"
+version: "v1.5.4"
 port: 8143
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

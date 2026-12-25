@@ -1,6 +1,6 @@
 services:
   multi-scrobbler:
-    image: foxxmd/multi-scrobbler
+    image: foxxmd/multi-scrobbler:0.21.7
     restart: unless-stopped
     environment:
       TZ: Etc/GMT

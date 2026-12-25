@@ -4,7 +4,7 @@ name: "CyberChef"
 tagline: "The cyber Swiss Army knife"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/cyberchef.png
 category: developer
-version: "latest"
+version: "11.7.0"
 port: 8418
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

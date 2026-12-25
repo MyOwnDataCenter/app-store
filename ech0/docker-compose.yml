@@ -1,6 +1,6 @@
 services:
   ech0:
-    image: sn0wl1n/ech0:latest
+    image: sn0wl1n/ech0:v6.0.1
     restart: unless-stopped
     environment:
       JWT_SECRET: "\"Hello Echos\""

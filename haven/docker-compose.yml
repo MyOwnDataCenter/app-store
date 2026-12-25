@@ -1,6 +1,6 @@
 services:
   haven:
-    image: ghcr.io/havenweb/haven:latest
+    image: ghcr.io/havenweb/haven:latest@sha256:7d486a3b8246393f2227eb71b734858e78c57b1f88b709fb58e73e63a53ae7ae
     restart: unless-stopped
     environment:
       RAILS_ENV: production

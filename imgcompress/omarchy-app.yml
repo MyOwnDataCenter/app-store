@@ -4,7 +4,7 @@ name: "ImgCompress"
 tagline: "Image processing tool that runs entirely in Docker"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/imgcompress.webp
 category: files
-version: "latest"
+version: "1.0.0"
 port: 10069
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

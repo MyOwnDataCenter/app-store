@@ -4,7 +4,7 @@ name: "Plex Media Server"
 tagline: "Stream your own media library with Plex"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plex.png
 category: media
-version: "latest"
+version: "1.43.6.11212-fa660d0cd"
 port: 32400
 path: "/web"
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

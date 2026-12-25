@@ -4,7 +4,7 @@ name: "HortusFox"
 tagline: "Collaborative plant management and tracking system for plant enthusiasts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/hortusfox.webp
 category: files
-version: "latest"
+version: "v6.5"
 port: 8838
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Anaconda3"
 tagline: "A Python data science environment"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/anaconda3.png
 category: ai
-version: "latest"
+version: "2024.10-1"
 port: 10047
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

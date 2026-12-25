@@ -4,7 +4,7 @@ name: "Tautulli"
 tagline: "Statistics and history for your Plex server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tautulli.png
 category: media
-version: "latest"
+version: "v2.19.2"
 port: 8181
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

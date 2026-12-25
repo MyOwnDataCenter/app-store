@@ -4,7 +4,7 @@ name: "Grafana"
 tagline: "Dashboards and graphs for your data"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/grafana.png
 category: networking
-version: "latest"
+version: "13.0.2"
 port: 3026
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

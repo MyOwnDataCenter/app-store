@@ -4,7 +4,7 @@ name: "Appsmith"
 tagline: "Build internal tools quickly"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/appsmith.png
 category: developer
-version: "latest"
+version: "v2.8.4"
 port: 8407
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

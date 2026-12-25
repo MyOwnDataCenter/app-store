@@ -4,7 +4,7 @@ name: "Chromium"
 tagline: "Chromium, running on your server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/chromium.png
 category: networking
-version: "latest"
+version: "3444baf2"
 port: 3031
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

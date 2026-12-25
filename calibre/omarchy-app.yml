@@ -4,7 +4,7 @@ name: "Calibre"
 tagline: "The Calibre ebook manager in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/calibre.png
 category: media
-version: "latest"
+version: "v9.21.0"
 port: 3038
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

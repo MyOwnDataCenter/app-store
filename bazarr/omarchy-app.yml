@@ -4,7 +4,7 @@ name: "Bazarr"
 tagline: "Subtitles for your movies and shows, automatically"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bazarr.png
 category: media
-version: "latest"
+version: "v1.6.3"
 port: 6767
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

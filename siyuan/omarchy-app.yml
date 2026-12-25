@@ -4,7 +4,7 @@ name: "SiYuan"
 tagline: "Privacy-first personal knowledge management software, written in"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/siyuan.webp
 category: files
-version: "latest"
+version: "v3.9.1"
 port: 6806
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

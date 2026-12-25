@@ -1,6 +1,6 @@
 services:
   scanservjs:
-    image: sbs20/scanservjs:latest
+    image: sbs20/scanservjs:3.3.0
     restart: unless-stopped
     volumes:
       - ${DOCUMENTS_DIR:-./media/documents}/Scans:/var/lib/scanservjs/output

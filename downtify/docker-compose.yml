@@ -1,6 +1,6 @@
 services:
   downtify:
-    image: ghcr.io/henriquesebastiao/downtify:latest
+    image: ghcr.io/henriquesebastiao/downtify:3.16.1
     restart: unless-stopped
     volumes:
       - ${DOWNLOADS_DIR:-./downloads}/Downtify:/downloads

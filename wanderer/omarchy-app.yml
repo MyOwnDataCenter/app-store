@@ -4,7 +4,7 @@ name: "Wanderer"
 tagline: "Trail database where you can upload your recorded tracks or create new"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wanderer.webp
 category: files
-version: "latest"
+version: "v0.21.2"
 port: 3111
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "wildduck"
 tagline: "Scalable no-SPOF IMAP/POP3 mail server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wildduck.png
 category: social
-version: "latest"
+version: "1.56.1"
 port: 10150
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

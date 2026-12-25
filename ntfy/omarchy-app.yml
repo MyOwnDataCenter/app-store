@@ -4,7 +4,7 @@ name: "ntfy"
 tagline: "Send notifications to your phone"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ntfy.png
 category: automation
-version: "latest"
+version: "v2.39.0"
 port: 8093
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

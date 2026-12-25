@@ -1,6 +1,6 @@
 services:
   node-red:
-    image: nodered/node-red:latest
+    image: nodered/node-red:5.0.12-24
     restart: unless-stopped
     environment:
       TZ: ${TZ:-UTC}

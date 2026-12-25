@@ -1,6 +1,6 @@
 services:
   server:
-    image: ghcr.io/basecamp/once-campfire:1.5.8@sha256:4d92aad32f0a284d0a91d476e33a15be7f73d18a5e3fe2bd061ac891c351594e
+    image: ghcr.io/basecamp/once-campfire:1.11.0@sha256:f90a6c69e3b7c0bdf178d7f648c684afedb03b5de435ffee6e3621c73d63afb9
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -18,7 +18,7 @@ services:
     ports:
       - "8004:80"
   redis:
-    image: redis:7-alpine@sha256:ee64a64eaab618d88051c3ade8f6352d11531fcf79d9a4818b9b183d8c1d18ba
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     restart: unless-stopped
     user: "1000:1000"
     command: redis-server --save 60 1 --save 300 10 --save 900 100 --appendonly yes --loglevel warning

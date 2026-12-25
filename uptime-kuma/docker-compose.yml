@@ -1,6 +1,6 @@
 services:
   uptime-kuma:
-    image: louislam/uptime-kuma:1
+    image: louislam/uptime-kuma:1.23.17
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/data

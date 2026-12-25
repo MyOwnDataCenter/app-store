@@ -1,6 +1,6 @@
 services:
   drawio:
-    image: jgraph/drawio:latest
+    image: jgraph/drawio:33.0.9
     restart: unless-stopped
     ports:
       - "8419:8080"

@@ -1,6 +1,6 @@
 services:
   bindery:
-    image: dinkeyes/bindery:latest
+    image: dinkeyes/bindery:4.3.2
     restart: unless-stopped
     environment:
       PUID: "1000"

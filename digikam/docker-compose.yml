@@ -1,6 +1,6 @@
 services:
   digikam:
-    image: lscr.io/linuxserver/digikam:latest
+    image: lscr.io/linuxserver/digikam:version-9.2.0
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

@@ -4,7 +4,7 @@ name: "Spacebot"
 tagline: "An AI agent for teams and communities"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/spacebot.png
 category: ai
-version: "latest"
+version: "v0.5.0"
 port: 19898
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

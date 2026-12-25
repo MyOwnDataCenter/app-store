@@ -1,6 +1,6 @@
 services:
   libreoffice:
-    image: lscr.io/linuxserver/libreoffice:latest
+    image: lscr.io/linuxserver/libreoffice:version-25.8.7.3-r5
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

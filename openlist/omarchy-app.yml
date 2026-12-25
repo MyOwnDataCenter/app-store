@@ -4,7 +4,7 @@ name: "OpenList"
 tagline: "A file list for many cloud drives"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openlist.png
 category: files
-version: "latest"
+version: "v4.2.10"
 port: 10044
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   libretranslate:
-    image: libretranslate/libretranslate:latest
+    image: libretranslate/libretranslate:v1.11.0
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/models:/home/libretranslate/.local

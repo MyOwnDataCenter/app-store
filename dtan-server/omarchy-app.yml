@@ -4,7 +4,7 @@ name: "DTAN Server"
 tagline: "Share torrents over Nostr"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dtan-server.png
 category: networking
-version: "latest"
+version: "v0.2.0"
 port: 8022
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

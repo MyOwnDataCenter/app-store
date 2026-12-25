@@ -11,7 +11,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/influxdb:/var/lib/influxdb"
   chronograf:
-    image: chronograf:1.11.4@sha256:1aa585346868ef0859c507b2c8544a175ad308024765929f5df5b64a9679031d
+    image: chronograf:1.11.9@sha256:4e7605fd446db1e3a3735dd204b45bc3f6a898de58478b1c80cbdbb5a83925c1
     restart: unless-stopped
     user: "1000:1000"
     environment:

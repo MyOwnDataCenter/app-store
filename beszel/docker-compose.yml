@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   beszel:
-    image: henrygd/beszel:latest
+    image: henrygd/beszel:0.21.2
     restart: unless-stopped
     environment:
       APP_URL: http://${SERVER_IP:-localhost}:8704

@@ -1,6 +1,6 @@
 services:
   dashy:
-    image: lissy93/dashy:latest
+    image: lissy93/dashy:4.10.10
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/user-data:/app/user-data

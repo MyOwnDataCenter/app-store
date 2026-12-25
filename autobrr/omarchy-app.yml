@@ -4,7 +4,7 @@ name: "autobrr"
 tagline: "Grab new releases from IRC announce channels"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/autobrr.png
 category: media
-version: "latest"
+version: "v1.94.0"
 port: 7474
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

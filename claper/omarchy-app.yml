@@ -4,7 +4,7 @@ name: "Claper"
 tagline: "Add Q&A, polls, quizzes, forms, live captions and reactions to your"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/claper.png
 category: files
-version: "latest"
+version: "3.3.0"
 port: 4000
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

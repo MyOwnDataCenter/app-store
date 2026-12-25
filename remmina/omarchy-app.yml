@@ -4,7 +4,7 @@ name: "Remmina"
 tagline: "Remote desktop to your other computers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/remmina.png
 category: networking
-version: "latest"
+version: "1.4.43dfsg-0ubuntu0.26.04.2"
 port: 3034
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

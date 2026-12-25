@@ -4,7 +4,7 @@ name: "Hammond"
 tagline: "Track fuel and vehicle costs"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hammond.png
 category: files
-version: "latest"
+version: "v0.0.24"
 port: 8185
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

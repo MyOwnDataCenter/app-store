@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   scrutiny:
-    image: ghcr.io/analogj/scrutiny:v0-omnibus
+    image: ghcr.io/analogj/scrutiny:v0.11.0-omnibus
     restart: unless-stopped
     cap_add:
       - SYS_RAWIO

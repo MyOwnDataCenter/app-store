@@ -1,6 +1,6 @@
 services:
   answer:
-    image: apache/answer
+    image: apache/answer:2.0.4
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/answer-data:/data"

@@ -1,6 +1,6 @@
 services:
   nginx:
-    image: nginx:1.21-alpine@sha256:686aac2769fd6e7bab67663fd38750c135b72d993d0bb0a942ab02ef647fc9c3
+    image: nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
     restart: unless-stopped
     init: true
     volumes:
@@ -12,7 +12,7 @@ services:
     ports:
       - "8676:80"
   app:
-    image: invoiceninja/invoiceninja-debian:5.13.53@sha256:217a0f2d45403b9562f90af51762cdd22bc6d9728c9a8751571ff6bfefc51f64
+    image: invoiceninja/invoiceninja-debian:5.14.1@sha256:001416aa00fda3681f0c678e6f6a6a1424a6c73b74ab1c6431a6e5ab0354c99a
     restart: unless-stopped
     environment:
       APP_URL: "http://${SERVER_IP:-localhost}:8676"
@@ -41,7 +41,7 @@ services:
       - db
       - redis
   db:
-    image: mariadb:11.4.5@sha256:5dfb3093333fa0ea53194ddef0a2bfa21d3b1e1353bd228b22610cd6fc0c04da
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -53,7 +53,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/mysql"
   redis:
-    image: redis:7.4.3@sha256:ee8ec723c831b815c3e2f2c6fbd1c145c68d1c04ba284f044ec1434fbca0fee8
+    image: redis:7.4.12@sha256:19f8c410eb398a34e767a57c9fd37cb9fb6e8c7b34439db8e8b856d861c10669
     restart: unless-stopped
     user: "1000:1000"
     volumes:

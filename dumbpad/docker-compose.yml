@@ -1,6 +1,6 @@
 services:
   dumbpad:
-    image: dumbwareio/dumbpad:latest
+    image: dumbwareio/dumbpad:1.0.5
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/data

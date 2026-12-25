@@ -4,7 +4,7 @@ name: "flaresolverr"
 tagline: "Helps Prowlarr and Jackett get past browser checks"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flaresolverr.png
 category: media
-version: "latest"
+version: "v3.5.2"
 port: 8191
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

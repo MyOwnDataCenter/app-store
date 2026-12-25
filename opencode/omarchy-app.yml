@@ -4,7 +4,7 @@ name: "OpenCode"
 tagline: "An AI coding agent in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/opencode.png
 category: ai
-version: "latest"
+version: "1.19.6"
 port: 4096
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

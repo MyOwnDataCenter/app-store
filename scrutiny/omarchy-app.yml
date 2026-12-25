@@ -4,7 +4,7 @@ name: "Scrutiny"
 tagline: "S.M.A.R.T. disk health dashboard"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/scrutiny.png
 category: files
-version: "latest"
+version: "v0.11.0-omnibus"
 port: 8705
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

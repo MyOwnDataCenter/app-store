@@ -4,7 +4,7 @@ name: "pyLoad (latest image)"
 tagline: "A download manager for direct links and file hosts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pyload-ng.png
 category: files
-version: "latest"
+version: "0.5.0b3.dev102"
 port: 8031
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

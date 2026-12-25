@@ -4,7 +4,7 @@ name: "Uptime Kuma"
 tagline: "Know when your websites and services go down"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/uptime-kuma.png
 category: networking
-version: "latest"
+version: "1.23.17"
 port: 3001
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

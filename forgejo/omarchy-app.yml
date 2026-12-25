@@ -4,7 +4,7 @@ name: "Forgejo"
 tagline: "Community-run Git hosting"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/forgejo.png
 category: developer
-version: "latest"
+version: "11.0.16"
 port: 3024
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

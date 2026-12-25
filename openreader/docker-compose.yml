@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: nginx:1.30.5-alpine@sha256:615b06367e419b29d378b4abc498563db191380469007e5b0153f4387470bff4
+    image: nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
     restart: unless-stopped
     user: "1000:1000"
     entrypoint:
@@ -14,7 +14,7 @@ services:
     ports:
       - "3391:8080"
   web:
-    image: ghcr.io/richardr1126/openreader:5.4.1@sha256:96f4351cd57adeb718707d8647bb5cef73ece71bbb66361024e8b6771f525352
+    image: ghcr.io/richardr1126/openreader:5.8.0@sha256:f00742f294c74f978b7885dbc421f4d9ce7b895d1d7c37f1450b792e6bcb05a7
     restart: unless-stopped
     user: "1000:1000"
     environment:

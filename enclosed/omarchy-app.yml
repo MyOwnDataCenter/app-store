@@ -4,7 +4,7 @@ name: "Enclosed"
 tagline: "Send private notes that self-destruct"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/enclosed.png
 category: files
-version: "latest"
+version: "1.16.1"
 port: 8787
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

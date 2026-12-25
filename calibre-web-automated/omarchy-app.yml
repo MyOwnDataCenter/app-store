@@ -4,7 +4,7 @@ name: "Calibre-Web Automated"
 tagline: "Calibre-Web with automatic book imports"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/calibre-web-automated.png
 category: files
-version: "latest"
+version: "v4.0.8"
 port: 8091
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

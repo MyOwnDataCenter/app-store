@@ -4,7 +4,7 @@ name: "LibrePhotos"
 tagline: "Photo management service with a slight focus on cool graphs"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/librephotos.webp
 category: files
-version: "latest"
+version: "2026w14"
 port: 8150
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

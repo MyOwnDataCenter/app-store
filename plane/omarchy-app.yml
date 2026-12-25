@@ -4,7 +4,7 @@ name: "Plane"
 tagline: "Track issues, epics, and product roadmaps in the simplest way possible"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/plane.webp
 category: files
-version: "latest"
+version: "v1.5.3"
 port: 8762
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

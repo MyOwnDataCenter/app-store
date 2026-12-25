@@ -1,6 +1,6 @@
 services:
   urltopng:
-    image: jasonraimondi/url-to-png
+    image: jasonraimondi/url-to-png:v2.1.4
     restart: unless-stopped
     environment:
       METRICS: "True"
@@ -16,7 +16,7 @@ services:
     ports:
       - "3089:3089"
   couchdb:
-    image: couchdb
+    image: couchdb:3.5.4
     restart: unless-stopped
     environment:
       COUCHDB_USER: admin
@@ -24,7 +24,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/couchdb-data:/opt/couchdb/data"
   couchdb-sidecar:
-    image: curlimages/curl
+    image: curlimages/curl:8.24.0
     restart: unless-stopped
     command: "sh -c \"\n  until curl -f http://admin:${APP_PASSWORD:?set APP_PASSWORD}@couchdb:5984/_up; do\n    echo 'Waiting for CouchDB to be ready...';\n    sleep 1;\n  done;\n  echo 'CouchDB is ready, creating databases...';\n  curl -X PUT http://admin:${APP_PASSWORD:?set APP_PASSWORD}@couchdb:5984/_users;\n  curl -X PUT http://admin:${APP_PASSWORD:?set APP_PASSWORD}@couchdb:5984/_replicator;\n  curl -X PUT http://admin:${APP_PASSWORD:?set APP_PASSWORD}@couchdb:5984/_global_changes;\n  curl -X PUT http://admin:${APP_PASSWORD:?set APP_PASSWORD}@couchdb:5984/images;\n  echo 'Databases created successfully.';\n\"\n"
     depends_on:

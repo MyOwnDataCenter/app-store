@@ -4,7 +4,7 @@ name: "Dozzle"
 tagline: "Live logs for all your containers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dozzle.png
 category: developer
-version: "latest"
+version: "v11.6.6"
 port: 8411
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

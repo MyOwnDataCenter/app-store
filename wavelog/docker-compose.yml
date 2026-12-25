@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/wavelog/wavelog:3.2.5@sha256:e371b599572bbd50b019acf8bf54009df7042bbd8f238d905a540d6e956b2c25
+    image: ghcr.io/wavelog/wavelog:3.2.7@sha256:6f08d288d45a93f0f5cd45ca4c392effb1b960e3f9715f1b3b0c27cdaa05b39d
     restart: unless-stopped
     environment:
       CI_ENV: docker
@@ -13,7 +13,7 @@ services:
     ports:
       - "10014:80"
   wavelog-db:
-    image: mariadb:11.4@sha256:39596f079862334be04f4231664862e55d4febe54309cc62f750f2297de85b06
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     environment:
       MARIADB_RANDOM_ROOT_PASSWORD: "True"

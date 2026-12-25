@@ -1,6 +1,6 @@
 services:
   fredy:
-    image: ghcr.io/orangecoding/fredy
+    image: ghcr.io/orangecoding/fredy:32.3.0
     restart: unless-stopped
     environment:
       NODE_ENV: production

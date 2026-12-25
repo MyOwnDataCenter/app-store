@@ -4,7 +4,7 @@ name: "Yuvomi"
 tagline: "A planner for the whole family"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/yuvomi.png
 category: files
-version: "latest"
+version: "2.101.1"
 port: 10006
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

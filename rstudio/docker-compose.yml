@@ -1,6 +1,6 @@
 services:
   rstudio:
-    image: rocker/rstudio:latest
+    image: rocker/rstudio:4.6.2
     restart: unless-stopped
     environment:
       PASSWORD: "${APP_PASSWORD:?set APP_PASSWORD}"

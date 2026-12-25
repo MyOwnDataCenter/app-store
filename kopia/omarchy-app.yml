@@ -4,7 +4,7 @@ name: "Kopia"
 tagline: "Encrypted snapshots of your folders"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kopia.png
 category: files
-version: "latest"
+version: "0.23.1"
 port: 8706
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

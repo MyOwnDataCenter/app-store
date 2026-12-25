@@ -4,7 +4,7 @@ name: "Healthchecks"
 tagline: "Know when your scheduled jobs stop running"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/healthchecks.png
 category: automation
-version: "latest"
+version: "v5.1"
 port: 8039
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

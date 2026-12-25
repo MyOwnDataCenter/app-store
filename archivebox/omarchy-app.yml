@@ -4,7 +4,7 @@ name: "ArchiveBox"
 tagline: "Archive web pages for good"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/archivebox.png
 category: files
-version: "latest"
+version: "0.9.77"
 port: 8033
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Tube Archivist"
 tagline: "Organize, search, and enjoy your YouTube collection"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/tube-archivist.webp
 category: media
-version: "latest"
+version: "v0.6.1"
 port: 8079
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

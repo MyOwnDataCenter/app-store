@@ -7,7 +7,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/../build/db-data:/var/lib/postgresql/data/"
   app:
-    image: tolgee/tolgee
+    image: tolgee/tolgee:v3.269.4
     restart: unless-stopped
     depends_on:
       - db

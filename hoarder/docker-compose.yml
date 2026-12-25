@@ -16,7 +16,7 @@ services:
     ports:
       - "8685:3000"
   hoarder-chrome:
-    image: ghcr.io/karakeep-app/karakeep-chrome:release
+    image: ghcr.io/karakeep-app/karakeep-chrome:159.0.8154.112-r1
     restart: unless-stopped
     command:
       - "--disable-gpu"

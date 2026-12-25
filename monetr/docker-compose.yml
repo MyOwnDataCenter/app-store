@@ -1,6 +1,6 @@
 services:
   db:
-    image: postgres:17.9@sha256:7ad98329d513dd497293b951c195ca354274a77f12ddbbbbf85e68a811823d72
+    image: postgres:17.12@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -10,13 +10,13 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/postgresql/data"
   valkey:
-    image: valkey/valkey:9@sha256:3b55fbaa0cd93cf0d9d961f405e4dfcc70efe325e2d84da207a0a8e6d8fde4f9
+    image: valkey/valkey:9.2.2@sha256:4f4df4329a2987d49cc51196136f523cbba2f8bd331cca23a7d85ca058e2d28d
     restart: unless-stopped
     user: "1000:1000"
     volumes:
       - "${APP_DATA_DIR:-.}/data/valkey:/data"
   monetr:
-    image: ghcr.io/monetr/monetr:1.22.1@sha256:b761df02afd63d6da5c16f309b00628023c713ba1e0c9c7038af16771628d021
+    image: ghcr.io/monetr/monetr:1.23.0@sha256:e594d3aa57b82bec3e42649797280159d22f6946a6c68e0ca91358fd6a230a6c
     restart: unless-stopped
     user: "1000:1000"
     command:

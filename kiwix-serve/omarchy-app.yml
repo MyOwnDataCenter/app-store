@@ -4,7 +4,7 @@ name: "Kiwix"
 tagline: "HTTP daemon for serving wikis from ZIM files"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kiwix-serve.png
 category: media
-version: "latest"
+version: "3.7.0-2"
 port: 8169
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Komodo"
 tagline: "Build and deploy containers across servers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/komodo.png
 category: developer
-version: "latest"
+version: "2.7.0"
 port: 9120
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Wingfit"
 tagline: "Track workouts and progress"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wingfit.png
 category: files
-version: "latest"
+version: "5.3.1"
 port: 8035
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

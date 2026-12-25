@@ -1,6 +1,6 @@
 services:
   technitium-dns:
-    image: technitium/dns-server:latest
+    image: technitium/dns-server:15.6.2
     restart: unless-stopped
     environment:
       DNS_SERVER_ADMIN_PASSWORD: "${APP_PASSWORD:?set APP_PASSWORD}"

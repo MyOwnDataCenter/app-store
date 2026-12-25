@@ -4,7 +4,7 @@ name: "What To Cook?"
 tagline: "Get a recipe to cook today, based on the ingredients you have at home"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/what-to-cook.png
 category: files
-version: "latest"
+version: "0.4.3"
 port: 12393
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

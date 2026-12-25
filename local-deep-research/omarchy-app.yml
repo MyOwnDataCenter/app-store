@@ -4,7 +4,7 @@ name: "Local Deep Research"
 tagline: "AI-powered deep research tool with multi-source search (arXiv, PubMed"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/local-deep-research.png
 category: ai
-version: "latest"
+version: "0.13.1"
 port: 10055
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

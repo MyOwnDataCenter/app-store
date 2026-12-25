@@ -1,6 +1,6 @@
 services:
   hugo:
-    image: ghcr.io/gohugoio/hugo:v0.161.1
+    image: ghcr.io/gohugoio/hugo:v0.173.1
     restart: unless-stopped
     user: "0:0"
     command:

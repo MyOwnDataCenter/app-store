@@ -1,6 +1,6 @@
 services:
   jackett:
-    image: lscr.io/linuxserver/jackett:latest
+    image: lscr.io/linuxserver/jackett:version-v0.25.267
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

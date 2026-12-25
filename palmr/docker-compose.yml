@@ -1,6 +1,6 @@
 services:
   palmr:
-    image: kyantech/palmr:latest
+    image: kyantech/palmr:v3.3.2-beta
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/server

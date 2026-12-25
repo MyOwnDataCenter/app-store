@@ -1,6 +1,6 @@
 services:
   viewtube:
-    image: mauriceo/viewtube:0.17.0
+    image: mauriceo/viewtube:0.17
     restart: unless-stopped
     environment:
       VIEWTUBE_DATABASE_HOST: viewtube-mongodb
@@ -15,12 +15,12 @@ services:
     ports:
       - "10027:8066"
   viewtube-mongodb:
-    image: mongo:5
+    image: mongo:5.0.33
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/data/db"
   viewtube-redis:
-    image: redis:7
+    image: redis:7.4.12
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"

@@ -4,7 +4,7 @@ name: "Smallweb"
 tagline: "Host small websites from folders"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/smallweb.png
 category: developer
-version: "latest"
+version: "0.28.4"
 port: 7777
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

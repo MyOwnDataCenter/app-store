@@ -4,7 +4,7 @@ name: "DokuWiki"
 tagline: "Easy to use, lightweight, standards-compliant wiki engine with a simple"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dokuwiki.webp
 category: files
-version: "latest"
+version: "2024-02-06b-ls232"
 port: 8149
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "BentoPDF"
 tagline: "PDF tools that run in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bentopdf.png
 category: files
-version: "latest"
+version: "2.8.12"
 port: 8381
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

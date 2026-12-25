@@ -4,7 +4,7 @@ name: "Surmai"
 tagline: "Collaborative personal and family travel organizer"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/surmai.webp
 category: files
-version: "latest"
+version: "v0.6.6"
 port: 10130
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Snapdrop"
 tagline: "Send files between nearby devices"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/snapdrop.png
 category: files
-version: "latest"
+version: "b8b78cc2"
 port: 8222
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Bitcoin Cash Node"
 tagline: "A Bitcoin Cash full node"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/bitcoin-cash-node.png
 category: crypto
-version: "latest"
+version: "v29.1.0"
 port: 3330
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

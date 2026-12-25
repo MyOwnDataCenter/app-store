@@ -4,7 +4,7 @@ name: "PearCircle Seeder"
 tagline: "Keep PearCircle groups in sync"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pearcircle-seeder.png
 category: networking
-version: "latest"
+version: "1.1.4"
 port: 8731
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

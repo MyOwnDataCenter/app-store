@@ -4,7 +4,7 @@ name: "Portainer"
 tagline: "Manage your containers in a web page"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/portainer.png
 category: developer
-version: "latest"
+version: "2.45.6"
 port: 9007
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "openbooks"
 tagline: "Search and download ebooks from IRC"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openbooks.png
 category: media
-version: "latest"
+version: "4.5.0"
 port: 8152
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

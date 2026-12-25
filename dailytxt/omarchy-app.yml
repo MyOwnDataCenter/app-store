@@ -4,7 +4,7 @@ name: "DailyTxT"
 tagline: "Encrypted diary Web application to save your personal memories of each"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/dailytxt.webp
 category: files
-version: "latest"
+version: "2.7.3"
 port: 8156
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

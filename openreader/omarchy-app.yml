@@ -4,7 +4,7 @@ name: "OpenReader"
 tagline: "EPUB, PDF, DOCX, MD, and TXT file text to speech document reader"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/openreader.webp
 category: ai
-version: "latest"
+version: "5.8.0"
 port: 3391
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

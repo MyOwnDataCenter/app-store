@@ -1,6 +1,6 @@
 services:
   remmina:
-    image: lscr.io/linuxserver/remmina:latest
+    image: lscr.io/linuxserver/remmina:version-1.4.43dfsg-0ubuntu0.26.04.2
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

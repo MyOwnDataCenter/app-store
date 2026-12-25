@@ -1,6 +1,6 @@
 services:
   app:
-    image: kimai/kimai2:2.71.0@sha256:19b34043e7631b122c5e5aca27c3f3caa0bb37d2bce1478342c666bcdfe84f48
+    image: kimai/kimai2:2.77.0@sha256:757118290f3b1a8434d58ceb8b7b1a00d36f94bb36288c902061f370f9c7d849
     restart: unless-stopped
     environment:
       ADMINMAIL: "umbrel@umbrel.local"
@@ -14,7 +14,7 @@ services:
     ports:
       - "8734:8001"
   db:
-    image: mariadb:11.4.5@sha256:5dfb3093333fa0ea53194ddef0a2bfa21d3b1e1353bd228b22610cd6fc0c04da
+    image: mariadb:11.8.10@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     restart: unless-stopped
     user: "1000:1000"
     environment:

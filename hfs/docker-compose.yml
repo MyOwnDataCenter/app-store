@@ -1,6 +1,6 @@
 services:
   hfs:
-    image: rejetto/hfs:v3.3.4
+    image: rejetto/hfs:v3.4.3
     restart: unless-stopped
     environment:
       HFS_PORT: "80"

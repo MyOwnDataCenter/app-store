@@ -4,7 +4,7 @@ name: "Artalk"
 tagline: "Comment system built in Golang, providing a lightweight and highly"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/artalk.png
 category: social
-version: "latest"
+version: "2.11.0"
 port: 10074
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

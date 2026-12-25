@@ -4,7 +4,7 @@ name: "Restreamer"
 tagline: "Stream your camera or encoder to many platforms"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/restreamer.png
 category: files
-version: "latest"
+version: "2.12.0"
 port: 8182
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

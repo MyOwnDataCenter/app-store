@@ -1,6 +1,6 @@
 services:
   jenkins:
-    image: jenkins/jenkins:lts
+    image: jenkins/jenkins:2.580.3-lts-jdk21
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/home:/var/jenkins_home

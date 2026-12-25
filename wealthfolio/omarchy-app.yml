@@ -4,7 +4,7 @@ name: "Wealthfolio"
 tagline: "A private investment tracker"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wealthfolio.png
 category: finance
-version: "latest"
+version: "3.14.1"
 port: 10005
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "ErsatzTV"
 tagline: "Your own live TV channels from your media"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ersatztv-legacy.png
 category: media
-version: "latest"
+version: "v26.3.0"
 port: 8409
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   it-tools:
-    image: sharevb/it-tools:latest
+    image: sharevb/it-tools:2026.11.22
     restart: unless-stopped
     ports:
       - "10073:8080"

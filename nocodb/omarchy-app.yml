@@ -4,7 +4,7 @@ name: "NocoDB"
 tagline: "Turn databases into spreadsheets"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nocodb.png
 category: files
-version: "latest"
+version: "2026.12.0"
 port: 8405
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

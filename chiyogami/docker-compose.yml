@@ -1,6 +1,6 @@
 services:
   chiyogami:
-    image: ghcr.io/rhee876527/chiyogami
+    image: ghcr.io/rhee876527/chiyogami:1.5.7
     restart: unless-stopped
     environment:
       SECRET_KEY: "${APP_SEED:?set APP_SEED}"

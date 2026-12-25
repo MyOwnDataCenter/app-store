@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   continuwuity:
-    image: forgejo.ellis.link/continuwuation/continuwuity:latest
+    image: forgejo.ellis.link/continuwuation/continuwuity:v26.11.1
     restart: unless-stopped
     command: /sbin/conduwuit
     environment:

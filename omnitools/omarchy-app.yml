@@ -4,7 +4,7 @@ name: "OmniTools"
 tagline: "Everyday tools for files and text"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/omnitools.png
 category: developer
-version: "latest"
+version: "0.7.0"
 port: 8395
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

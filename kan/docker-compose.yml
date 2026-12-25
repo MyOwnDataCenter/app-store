@@ -1,6 +1,6 @@
 services:
   kan:
-    image: ghcr.io/kanbn/kan:latest
+    image: ghcr.io/kanbn/kan:0.9.0
     restart: unless-stopped
     environment:
       NEXT_PUBLIC_BASE_URL: "http://${SERVER_IP:-localhost}:3017"

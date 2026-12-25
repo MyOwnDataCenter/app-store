@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   tinyauth:
-    image: ghcr.io/tinyauthapp/tinyauth:v5
+    image: ghcr.io/tinyauthapp/tinyauth:v5.2.0
     restart: unless-stopped
     environment:
       APP_PASSWORD: ${APP_PASSWORD:?set APP_PASSWORD}

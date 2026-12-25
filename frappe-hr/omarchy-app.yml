@@ -4,7 +4,7 @@ name: "Frappe HR"
 tagline: "Complete HRMS solution with over 13 different modules right from"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/frappe-hr.webp
 category: files
-version: "latest"
+version: "v5.32.0"
 port: 10096
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

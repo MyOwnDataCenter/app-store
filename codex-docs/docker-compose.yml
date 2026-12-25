@@ -1,6 +1,6 @@
 services:
   codex-docs:
-    image: ghcr.io/codex-team/codex.docs:v2.3
+    image: ghcr.io/codex-team/codex.docs:v2.3.4
     restart: unless-stopped
     environment:
       APP_CONFIG_auth_password: "${APP_PASSWORD:?set APP_PASSWORD}"
@@ -14,7 +14,7 @@ services:
     ports:
       - "8101:3000"
   codex-db:
-    image: mongo:latest
+    image: mongo:9.0.9
     restart: unless-stopped
     environment:
       MONGO_INITDB_ROOT_USERNAME: tipi

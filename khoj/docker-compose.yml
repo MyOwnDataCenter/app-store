@@ -12,21 +12,21 @@ services:
     image: ghcr.io/khoj-ai/terrarium:latest
     restart: unless-stopped
   search:
-    image: docker.io/searxng/searxng:latest
+    image: docker.io/searxng/searxng:2026.12.23-83df62b08
     restart: unless-stopped
     environment:
       SEARXNG_BASE_URL: "http://localhost:8080/"
     volumes:
       - "${APP_DATA_DIR:-.}/data/khoj_search:/etc/searxng"
   computer:
-    image: ghcr.io/khoj-ai/khoj-computer:latest
+    image: ghcr.io/khoj-ai/khoj-computer:1.42.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/khoj_computer:/home/operator"
     ports:
       - "10104:5900"
   server:
-    image: ghcr.io/khoj-ai/khoj:latest
+    image: ghcr.io/khoj-ai/khoj:2.0.0
     restart: unless-stopped
     command: "--host=\"0.0.0.0\" --port=42110 -vv --anonymous-mode --non-interactive"
     working_dir: /app

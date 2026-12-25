@@ -4,7 +4,7 @@ name: "Akaunting"
 tagline: "Accounting software designed for small businesses and freelancers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/akaunting.webp
 category: finance
-version: "latest"
+version: "3.3.3"
 port: 8773
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

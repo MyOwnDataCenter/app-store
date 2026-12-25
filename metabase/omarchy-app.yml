@@ -4,7 +4,7 @@ name: "Metabase"
 tagline: "Easy way for everyone in your company to ask questions and learn from"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/metabase.webp
 category: files
-version: "latest"
+version: "v0.66.3.3"
 port: 8680
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

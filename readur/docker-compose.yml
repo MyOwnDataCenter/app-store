@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/readur/readur:3.1.2@sha256:6883b5cf1528b374b2e3b3026f5f28e76e487811783beaeb495f539208a5406b
+    image: ghcr.io/readur/readur:3.1.7@sha256:0eecc47926a004c12e29139c278a932b4f688e6efec74dabafd10f3d8953d69c
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -28,7 +28,7 @@ services:
     ports:
       - "8111:8000"
   postgres:
-    image: postgres:17.5@sha256:3962158596daaef3682838cc8eb0e719ad1ce520f88e34596ce8d5de1b6330a1
+    image: postgres:17.12@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57
     restart: unless-stopped
     user: "1000:1000"
     environment:

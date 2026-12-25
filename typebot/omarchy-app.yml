@@ -4,7 +4,7 @@ name: "Typebot"
 tagline: "Conversational app builder (alternative to Typeform and Landbot)"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/typebot.webp
 category: social
-version: "latest"
+version: "3.21.0"
 port: 10099
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

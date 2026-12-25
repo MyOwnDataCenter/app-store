@@ -4,7 +4,7 @@ name: "Elengrab"
 tagline: "Fast cross-platform video and audio downloader and media viewer with"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/elengrab.png
 category: media
-version: "latest"
+version: "0.29.3"
 port: 10116
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Wiki.js"
 tagline: "A modern wiki for teams and families"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wikijs.png
 category: developer
-version: "latest"
+version: "2.5.317"
 port: 3016
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

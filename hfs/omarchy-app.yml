@@ -4,7 +4,7 @@ name: "HFS"
 tagline: "Share files from a web page"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hfs.png
 category: files
-version: "latest"
+version: "v3.4.3"
 port: 10051
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

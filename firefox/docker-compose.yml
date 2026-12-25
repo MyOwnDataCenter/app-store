@@ -1,6 +1,6 @@
 services:
   firefox:
-    image: lscr.io/linuxserver/firefox:latest
+    image: lscr.io/linuxserver/firefox:version-1162.0.2build1-1xtradeb1.2404.1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

@@ -1,6 +1,6 @@
 services:
   umami-analytics:
-    image: ghcr.io/umami-software/umami:3.5.0
+    image: ghcr.io/umami-software/umami:3.5.1
     restart: unless-stopped
     environment:
       DATABASE_URL: "postgresql://umami:${APP_SEED:?set APP_SEED}@umami-analytics-db:5432/umami-analytics-db"
@@ -9,7 +9,7 @@ services:
     ports:
       - "8153:3000"
   umami-analytics-db:
-    image: postgres:15-alpine
+    image: postgres:15.20-alpine
     restart: unless-stopped
     environment:
       POSTGRES_DB: umami-analytics-db

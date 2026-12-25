@@ -4,7 +4,7 @@ name: "Unmanic"
 tagline: "Optimise your video library automatically"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/unmanic.png
 category: media
-version: "latest"
+version: "0.4.1"
 port: 8431
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

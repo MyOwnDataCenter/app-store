@@ -4,7 +4,7 @@ name: "LazyLibrarian"
 tagline: "Follow authors and fetch their books"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lazylibrarian.png
 category: media
-version: "latest"
+version: "version-0079ba73"
 port: 5299
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

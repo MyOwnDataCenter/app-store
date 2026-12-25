@@ -1,6 +1,6 @@
 services:
   stash:
-    image: stashapp/stash:latest
+    image: stashapp/stash:v0.32.1
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/config:/root/.stash

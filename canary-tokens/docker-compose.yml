@@ -1,6 +1,6 @@
 services:
   latest:
-    image: thinkst/opencanary
+    image: thinkst/opencanary:0.9.10
     restart: unless-stopped
     network_mode: host
     volumes:

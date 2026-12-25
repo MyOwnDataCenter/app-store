@@ -1,6 +1,6 @@
 services:
   adminer:
-    image: adminer:latest
+    image: adminer:6
     restart: unless-stopped
     ports:
       - "8426:8080"

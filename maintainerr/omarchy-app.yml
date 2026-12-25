@@ -4,7 +4,7 @@ name: "Maintainerr"
 tagline: "Clean up unwatched media automatically"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/maintainerr.png
 category: media
-version: "latest"
+version: "3.34.0"
 port: 10020
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

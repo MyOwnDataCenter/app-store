@@ -1,6 +1,6 @@
 services:
   originless:
-    image: ghcr.io/besoeasy/originless:latest
+    image: ghcr.io/besoeasy/originless:2026.12.15
     restart: unless-stopped
     ports:
       - "3232:3232"

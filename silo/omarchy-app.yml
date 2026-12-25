@@ -4,7 +4,7 @@ name: "Silo"
 tagline: "S3-compatible object storage with a web console"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/silo.png
 category: files
-version: "latest"
+version: "RELEASE.2026-11-12T00-00-00Z"
 port: 9130
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

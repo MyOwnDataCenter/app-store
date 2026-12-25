@@ -4,7 +4,7 @@ name: "VoceChat"
 tagline: "Private team chat"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/vocechat.png
 category: social
-version: "latest"
+version: "v0.5.41"
 port: 3009
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

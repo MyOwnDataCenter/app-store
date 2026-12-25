@@ -9,7 +9,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres-data:/var/lib/postgresql"
   kestra:
-    image: kestra/kestra:latest
+    image: kestra/kestra:v2.1.2
     restart: unless-stopped
     user: root
     command: server standalone

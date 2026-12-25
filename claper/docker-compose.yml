@@ -9,7 +9,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/claper-db:/var/lib/postgresql/data"
   app:
-    image: ghcr.io/claperco/claper:latest
+    image: ghcr.io/claperco/claper:3.3.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/claper-uploads:/app/uploads"

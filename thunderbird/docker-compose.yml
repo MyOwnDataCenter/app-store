@@ -1,6 +1,6 @@
 services:
   thunderbird:
-    image: jlesage/thunderbird:latest
+    image: jlesage/thunderbird:v26.12.2
     restart: unless-stopped
     environment:
       USER_ID: "${PUID:-1000}"

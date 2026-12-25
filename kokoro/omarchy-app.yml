@@ -4,7 +4,7 @@ name: "Kokoro"
 tagline: "Natural text to speech, on your server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kokoro.png
 category: ai
-version: "latest"
+version: "v0.11.0"
 port: 8880
 path: "/web"
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

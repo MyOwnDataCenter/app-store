@@ -4,7 +4,7 @@ name: "Faved"
 tagline: "Handcrafted bookmark manager combining powerful tagging, instant"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/faved.webp
 category: media
-version: "latest"
+version: "2.10.2"
 port: 10133
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

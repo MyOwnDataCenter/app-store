@@ -4,7 +4,7 @@ name: "Rusty Kaspad"
 tagline: "A Kaspa full node"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rusty-kaspad.png
 category: crypto
-version: "latest"
+version: "v2.3.0"
 port: 10013
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

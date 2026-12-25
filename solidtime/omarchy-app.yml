@@ -4,7 +4,7 @@ name: "Solidtime"
 tagline: "Modern time tracking application for freelancers and agencies"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/solidtime.webp
 category: files
-version: "latest"
+version: "0.25.0"
 port: 8770
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

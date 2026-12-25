@@ -4,7 +4,7 @@ name: "Grocy"
 tagline: "Groceries and household management"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/grocy.png
 category: files
-version: "latest"
+version: "v4.7.1"
 port: 9283
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

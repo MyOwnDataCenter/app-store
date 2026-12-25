@@ -4,7 +4,7 @@ name: "OpenSpeedTest"
 tagline: "Test your network speed"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openspeedtest.png
 category: networking
-version: "latest"
+version: "v2.0.9"
 port: 3004
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

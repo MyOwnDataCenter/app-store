@@ -4,7 +4,7 @@ name: "Hugo"
 tagline: "Build fast static websites"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hugo.png
 category: developer
-version: "latest"
+version: "v0.173.1"
 port: 1313
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

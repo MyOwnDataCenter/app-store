@@ -1,6 +1,6 @@
 services:
   smtp:
-    image: mailhog/mailhog:latest
+    image: mailhog/mailhog:v1.0.1
     restart: unless-stopped
     ports:
       - "10125:8025"

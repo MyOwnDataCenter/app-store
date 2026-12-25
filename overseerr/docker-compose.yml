@@ -1,6 +1,6 @@
 services:
   overseerr:
-    image: lscr.io/linuxserver/overseerr:latest
+    image: lscr.io/linuxserver/overseerr:v1.35.0-ls158
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

@@ -1,6 +1,6 @@
 services:
   app:
-    image: dedicatedcode/reitti:5.10.1@sha256:b141afd3e36399151d0c4211d9717a3d8509fe5ce65f8638dc7c9710607fa235
+    image: dedicatedcode/reitti:5.14.3@sha256:bd2b768ea1401f7bab755fd254144efc77bddb0c80163fe8f1aab13bf9a16939
     restart: unless-stopped
     environment:
       POSTGIS_USER: reitti
@@ -26,13 +26,13 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgis:/var/lib/postgresql/data"
   redis:
-    image: redis:7.4.9-alpine@sha256:6ab0b6e7381779332f97b8ca76193e45b0756f38d4c0dcda72dbb3c32061ab99
+    image: redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
     restart: unless-stopped
     user: "1000:1000"
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"
   tile-cache:
-    image: dedicatedcode/reitti-tile-cache:5.10.1@sha256:7107dcd921bc514f3b579f33e25cf3be1d0e809f1295de4c7f283dd811b51051
+    image: dedicatedcode/reitti-tile-cache:5.14.3@sha256:e132c113b2a623e908a2e95f9e3d4d464a8366d75bedf3c17597800f20b38634
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/title-cache:/var/cache/nginx"

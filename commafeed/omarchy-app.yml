@@ -4,7 +4,7 @@ name: "CommaFeed"
 tagline: "A Google Reader-style feed reader"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/commafeed.png
 category: social
-version: "latest"
+version: "7.7.2-h2"
 port: 8082
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Notemark"
 tagline: "Minimal web-based Markdown notes app"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/note-mark.webp
 category: files
-version: "latest"
+version: "0.19.5"
 port: 10022
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

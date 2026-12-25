@@ -1,6 +1,6 @@
 services:
   umami:
-    image: ghcr.io/umami-software/umami:latest
+    image: ghcr.io/umami-software/umami:3.5.1
     restart: unless-stopped
     environment:
       DATABASE_URL: "postgresql://umami:${APP_PASSWORD:?set APP_PASSWORD}@db:5432/umami"

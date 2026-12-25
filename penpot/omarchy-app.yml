@@ -4,7 +4,7 @@ name: "Penpot"
 tagline: "Web-based design and prototyping platform meant for cross-domain teams"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/penpot.webp
 category: developer
-version: "latest"
+version: "2.20.0"
 port: 10010
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

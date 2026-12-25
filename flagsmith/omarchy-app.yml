@@ -4,7 +4,7 @@ name: "Flagsmith"
 tagline: "Dashboard, API and SDKs for adding Feature Flags to your applications"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flagsmith.png
 category: developer
-version: "latest"
+version: "2.301.2"
 port: 10066
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

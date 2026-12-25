@@ -4,7 +4,7 @@ name: "Semaphore UI"
 tagline: "A web interface for Ansible"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/semaphore.png
 category: developer
-version: "latest"
+version: "v2.20.26"
 port: 3025
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

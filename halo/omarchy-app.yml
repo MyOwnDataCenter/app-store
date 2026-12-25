@@ -4,7 +4,7 @@ name: "Halo"
 tagline: "Powerful and easy-to-use website building tool (documentation in"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/halo.png
 category: social
-version: "latest"
+version: "2.28.1"
 port: 8092
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

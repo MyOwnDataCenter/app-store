@@ -4,7 +4,7 @@ name: "Deemix"
 tagline: "Download music from Deezer"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/deemix.png
 category: media
-version: "latest"
+version: "2022.12.14-r222.5d447b6035"
 port: 6595
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

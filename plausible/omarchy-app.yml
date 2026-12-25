@@ -4,7 +4,7 @@ name: "Plausible"
 tagline: "Simple, lightweight (< 1 KB) and privacy-friendly web analytics"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/plausible.png
 category: developer
-version: "latest"
+version: "v3.2.2"
 port: 9093
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

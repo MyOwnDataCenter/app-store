@@ -4,7 +4,7 @@ name: "LibreOffice"
 tagline: "The LibreOffice suite in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/libreoffice.png
 category: files
-version: "latest"
+version: "25.8.7.3-r5"
 port: 3032
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

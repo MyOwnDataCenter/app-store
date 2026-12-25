@@ -1,0 +1,19 @@
+manifestVersion: 1
+id: networkingtoolbox-floating
+name: "Networking Toolbox (floating)"
+tagline: "Network tools in your browser"
+icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/networkingtoolbox.png
+category: networking
+version: "latest"
+port: 12002
+# Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
+web:
+  service: networkingtoolbox
+  port: 3000
+description: >-
+  Networking Toolbox bundles subnet calculators, DNS and SSL checks, IP lookups and other network utilities.
+  This listing follows the project's floating image. Manual update is necessary; My Own Data Center will not offer Update for it.
+developer: "Lissy93 and contributors"
+website: https://www.networkingtoolbox.net/
+repo: https://github.com/Lissy93/networking-toolbox
+# floating listing

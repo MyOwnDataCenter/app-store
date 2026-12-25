@@ -1,6 +1,6 @@
 services:
   send:
-    image: registry.gitlab.com/timvisee/send:latest
+    image: registry.gitlab.com/timvisee/send:latest@sha256:bf4e8a328e8ffdc21122b7ee47f6934a0c208f69f46bbef8adea862e937e64ae
     restart: unless-stopped
     environment:
       NODE_ENV: production
@@ -15,7 +15,7 @@ services:
     ports:
       - "8126:1443"
   send-redis:
-    image: redis:alpine
+    image: redis:8.12.2-alpine
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"

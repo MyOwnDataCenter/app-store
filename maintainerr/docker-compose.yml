@@ -1,6 +1,6 @@
 services:
   maintainerr:
-    image: ghcr.io/maintainerr/maintainerr:3.32.0
+    image: ghcr.io/maintainerr/maintainerr:3.34.0
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

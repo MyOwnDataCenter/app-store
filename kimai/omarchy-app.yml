@@ -4,7 +4,7 @@ name: "Kimai"
 tagline: "Track work time and print out a summary of your activities on demand"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kimai.webp
 category: files
-version: "latest"
+version: "2.77.0"
 port: 8734
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

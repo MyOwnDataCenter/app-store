@@ -4,7 +4,7 @@ name: "Readur"
 tagline: "Document management with text recognition"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/readur.png
 category: files
-version: "latest"
+version: "3.1.7"
 port: 8111
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

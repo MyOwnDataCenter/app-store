@@ -4,7 +4,7 @@ name: "Hoarder (Karakeep's old name)"
 tagline: "Save links, notes and images with AI tagging"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hoarder.png
 category: files
-version: "latest"
+version: "0.34.1"
 port: 8685
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

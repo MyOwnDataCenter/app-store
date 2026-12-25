@@ -4,7 +4,7 @@ name: "TeamSpeak"
 tagline: "Voice chat for groups and gaming"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/teamspeak.png
 category: social
-version: "latest"
+version: "3.13.9"
 port: 50371
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

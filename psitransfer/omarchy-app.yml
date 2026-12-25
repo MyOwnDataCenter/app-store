@@ -4,7 +4,7 @@ name: "PsiTransfer"
 tagline: "Simple file sharing solution with robust up-/download-resume and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/psitransfer.webp
 category: files
-version: "latest"
+version: "v2.4.8"
 port: 13001
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

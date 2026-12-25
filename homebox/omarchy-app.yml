@@ -4,7 +4,7 @@ name: "Homebox"
 tagline: "An inventory of everything you own"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/homebox.png
 category: files
-version: "latest"
+version: "0.27.1"
 port: 7745
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

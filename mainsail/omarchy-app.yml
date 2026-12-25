@@ -4,7 +4,7 @@ name: "Mainsail"
 tagline: "Modern and responsive user interface for the Klipper 3D printer firmware"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/mainsail.webp
 category: files
-version: "latest"
+version: "v2.20.0"
 port: 8070
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

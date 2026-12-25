@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/we-promise/sure:0.7.6@sha256:61cd4c1fa9917200f8db4434b45d968235f375c52cdbdc81bf4a4df555a2f090
+    image: ghcr.io/we-promise/sure:0.7.7@sha256:028986bfc868cd3d3ba58a82b85aa741700ecf7d3a1da29e2592f3278c533913
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -23,7 +23,7 @@ services:
     ports:
       - "3064:3000"
   worker:
-    image: ghcr.io/we-promise/sure:0.7.6@sha256:61cd4c1fa9917200f8db4434b45d968235f375c52cdbdc81bf4a4df555a2f090
+    image: ghcr.io/we-promise/sure:0.7.7@sha256:028986bfc868cd3d3ba58a82b85aa741700ecf7d3a1da29e2592f3278c533913
     restart: unless-stopped
     user: "1000:1000"
     command: bundle exec sidekiq
@@ -45,7 +45,7 @@ services:
       - db
       - redis
   db:
-    image: postgres:18.3-alpine@sha256:52098013b4b64a746626437d38afc03cabff6cdeb4d3d92e2342aa95f0ce56ea
+    image: postgres:18.7-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -56,7 +56,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres:/data"
   redis:
-    image: redis:8.4.2@sha256:4b0ab81cf4d84e610215d0159dcc218d4ec6180f869a9bc83c33a1945d6f3e42
+    image: redis:8.12.2@sha256:1a83f8503a70bf0197c8a1dbf96a12ade5954714e9170955cc6e9159431b7a71
     restart: unless-stopped
     user: "1000:1000"
     volumes:

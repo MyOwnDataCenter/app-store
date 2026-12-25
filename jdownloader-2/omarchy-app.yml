@@ -4,7 +4,7 @@ name: "JDownloader 2"
 tagline: "A download manager for file hosts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jdownloader-2.png
 category: media
-version: "latest"
+version: "v26.12.2"
 port: 5802
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

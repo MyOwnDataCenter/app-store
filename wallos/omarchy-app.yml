@@ -4,7 +4,7 @@ name: "Wallos"
 tagline: "Keep track of your subscriptions"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wallos.png
 category: finance
-version: "latest"
+version: "6.2.0"
 port: 8282
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

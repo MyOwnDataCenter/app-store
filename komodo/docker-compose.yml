@@ -1,6 +1,6 @@
 services:
   docker:
-    image: docker:28.3.0-dind@sha256:d33eb93fe02683e984e6f8a93c0b3d85bb74f56ec83922bc39fb34ba23ab42bc
+    image: docker:28.5.2-dind@sha256:2a232a42256f70d78e3cc5d2b5d6b3276710a0de0596c145f627ecfae90282ac
     restart: unless-stopped
     network_mode: host
     privileged: true
@@ -23,7 +23,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres:/var/lib/postgresql/data"
   ferretdb:
-    image: ghcr.io/ferretdb/ferretdb:2.3.1@sha256:1170bd36c39378614edd3f1d2b92f0c5a9b30e482a79ea0c3fc0fe11baba3afa
+    image: ghcr.io/ferretdb/ferretdb:2.7.0@sha256:5706414241eb84f0515512c37b46db0f1b1eac9e5ceb7e4c2523211c184b1985
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -33,7 +33,7 @@ services:
     depends_on:
       - postgres
   core:
-    image: ghcr.io/moghtech/komodo-core:2.3.4@sha256:bc2f9ae27030091a3468c641f50530cac79edccf993aa37049cd10f626dde0e7
+    image: ghcr.io/moghtech/komodo-core:2.4.0@sha256:696ccc8a657c7ebb1020ef3adfd4c02e360f11bd9f58867b01adc36c6bd871aa
     restart: unless-stopped
     user: "1000:1000"
     init: true
@@ -52,7 +52,7 @@ services:
     ports:
       - "9120:9120"
   periphery:
-    image: ghcr.io/moghtech/komodo-periphery:2.3.4@sha256:71da0378b22d541b9b84390ffdb69863a8eeb5b16bbd9d457eb26a37a1be022e
+    image: ghcr.io/moghtech/komodo-periphery:2.4.0@sha256:f7bc1821f469c3e689411467685d210a785e6a76cc51337113dbced26a5ddef3
     restart: unless-stopped
     environment:
       COMPOSE_KOMODO_IMAGE_TAG: latest

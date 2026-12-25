@@ -1,6 +1,6 @@
 services:
   appsmith:
-    image: appsmith/appsmith-ce:latest
+    image: appsmith/appsmith-ce:v2.8.4
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/stacks:/appsmith-stacks

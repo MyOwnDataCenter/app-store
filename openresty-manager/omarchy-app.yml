@@ -4,7 +4,7 @@ name: "OpenResty Manager"
 tagline: "Manage OpenResty sites and certificates"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/openresty-manager.png
 category: networking
-version: "latest"
+version: "2.4.8"
 port: 34567
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   simplex-smp:
-    image: simplexchat/smp-server:v7.0.1
+    image: simplexchat/smp-server:v7.2.0
     restart: unless-stopped
     environment:
       PASS: "${APP_PASSWORD:?set APP_PASSWORD}"

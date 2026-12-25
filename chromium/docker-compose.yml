@@ -1,6 +1,6 @@
 services:
   chromium:
-    image: lscr.io/linuxserver/chromium:latest
+    image: lscr.io/linuxserver/chromium:version-3444baf2
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

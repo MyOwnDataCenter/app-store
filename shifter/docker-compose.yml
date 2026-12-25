@@ -1,6 +1,6 @@
 services:
   shifter:
-    image: ghcr.io/tobysuch/shifter:latest
+    image: ghcr.io/tobysuch/shifter:0.10.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/media:/home/app/web/media"

@@ -4,7 +4,7 @@ name: "Navidrome"
 tagline: "Your own music streaming service"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/navidrome.png
 category: media
-version: "latest"
+version: "0.66.0"
 port: 4533
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Zipline"
 tagline: "Lightweight, fast and reliable file sharing server that is commonly"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/zipline.webp
 category: media
-version: "latest"
+version: "4.8.5"
 port: 9318
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   flatnotes:
-    image: dullage/flatnotes:latest
+    image: dullage/flatnotes:v5.5.5
     restart: unless-stopped
     environment:
       FLATNOTES_AUTH_TYPE: password

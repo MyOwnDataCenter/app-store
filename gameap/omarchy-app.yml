@@ -4,7 +4,7 @@ name: "GameAP"
 tagline: "Game Administration Panel for managing game servers on Linux and Windows"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gameap.png
 category: gaming
-version: "latest"
+version: "4.5.11"
 port: 10065
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

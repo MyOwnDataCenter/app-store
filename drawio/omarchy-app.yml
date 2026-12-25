@@ -4,7 +4,7 @@ name: "draw.io"
 tagline: "Diagrams and flowcharts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/drawio.png
 category: files
-version: "latest"
+version: "33.0.9"
 port: 8419
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

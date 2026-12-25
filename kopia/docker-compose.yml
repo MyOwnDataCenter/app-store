@@ -3,7 +3,7 @@
 # (APP_PASSWORD and APP_SEED where used) and run: docker compose up -d
 services:
   kopia:
-    image: kopia/kopia:latest
+    image: kopia/kopia:0.23.1
     restart: unless-stopped
     command:
       - server

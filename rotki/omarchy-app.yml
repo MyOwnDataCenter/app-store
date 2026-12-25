@@ -4,7 +4,7 @@ name: "rotki"
 tagline: "Private portfolio tracking and accounting"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/rotki.png
 category: finance
-version: "latest"
+version: "v1.44.3"
 port: 8394
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

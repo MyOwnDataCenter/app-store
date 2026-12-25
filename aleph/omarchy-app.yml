@@ -4,7 +4,7 @@ name: "Aleph"
 tagline: "Tool for indexing large amounts of both documents (PDF, Word, HTML) and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/aleph.png
 category: files
-version: "latest"
+version: "4.1.7"
 port: 10072
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

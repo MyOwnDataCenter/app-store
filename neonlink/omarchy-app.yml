@@ -4,7 +4,7 @@ name: "NeonLink"
 tagline: "Bookmark service with unique design and simple installation with Docker"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/neonlink.webp
 category: media
-version: "latest"
+version: "v1.5.1"
 port: 10143
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

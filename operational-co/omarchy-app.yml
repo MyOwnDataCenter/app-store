@@ -4,7 +4,7 @@ name: "Operational.co"
 tagline: "Receive alerts in a live timeline from your product"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/operational-co.png
 category: files
-version: "latest"
+version: "0.4.0"
 port: 10120
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

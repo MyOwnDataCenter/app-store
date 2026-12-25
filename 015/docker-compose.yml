@@ -1,6 +1,6 @@
 services:
   app:
-    image: fudaoyuanicu/015-app:latest
+    image: fudaoyuanicu/015-app:0.17.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/uploads:/uploads"
@@ -10,7 +10,7 @@ services:
     ports:
       - "10083:80"
   worker:
-    image: fudaoyuanicu/015-worker:latest
+    image: fudaoyuanicu/015-worker:0.17.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/uploads:/uploads"

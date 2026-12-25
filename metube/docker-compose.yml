@@ -1,6 +1,6 @@
 services:
   metube:
-    image: ghcr.io/alexta69/metube:latest
+    image: ghcr.io/alexta69/metube:2026.12.24
     restart: unless-stopped
     volumes:
       - ${DOWNLOADS_DIR:-./downloads}:/downloads

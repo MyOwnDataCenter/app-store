@@ -4,7 +4,7 @@ name: "AdventureLog"
 tagline: "Travel tracker and trip planner"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/adventure-log.webp
 category: files
-version: "latest"
+version: "v0.14.0"
 port: 8015
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

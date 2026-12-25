@@ -1,6 +1,6 @@
 services:
   whoogle-search:
-    image: benbusby/whoogle-search:latest
+    image: benbusby/whoogle-search:1.2.4
     restart: unless-stopped
     ports:
       - "5002:5000"

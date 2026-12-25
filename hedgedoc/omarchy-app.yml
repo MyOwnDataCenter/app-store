@@ -4,7 +4,7 @@ name: "HedgeDoc"
 tagline: "Collaborative Markdown notes"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hedgedoc.png
 category: files
-version: "latest"
+version: "1.12.3-debian"
 port: 3036
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

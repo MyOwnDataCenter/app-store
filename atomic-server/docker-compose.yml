@@ -1,6 +1,6 @@
 services:
   atomic-server:
-    image: ghcr.io/ontola/atomic-server
+    image: ghcr.io/ontola/atomic-server:v0.42.2
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/atomic-storage:/atomic-storage"

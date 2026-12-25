@@ -4,7 +4,7 @@ name: "PodFetch"
 tagline: "Sleek and efficient podcast downloader"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/podfetch.webp
 category: media
-version: "latest"
+version: "v6.1.1"
 port: 8177
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

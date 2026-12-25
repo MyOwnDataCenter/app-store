@@ -4,7 +4,7 @@ name: "Planka"
 tagline: "A Trello-like board for teams"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/planka.png
 category: files
-version: "latest"
+version: "2.3.1"
 port: 1337
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   server:
-    image: ghcr.io/glasshome/dash:1.4.5@sha256:173777a0d0f575907486448f339e33c8268ff8497d8292c59989bb8294540307
+    image: ghcr.io/glasshome/dash:1.6.0@sha256:53949c7dc007fd6ea588081b090ae16199c79c637ad907ad6c40b73dd65faa68
     restart: unless-stopped
     environment:
       PORT: "3123"

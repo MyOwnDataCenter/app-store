@@ -1,6 +1,6 @@
 services:
   sabnzbd:
-    image: lscr.io/linuxserver/sabnzbd:latest
+    image: lscr.io/linuxserver/sabnzbd:version-5.2.0
     restart: unless-stopped
     environment:
       PUID: ${PUID:-1000}

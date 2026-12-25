@@ -1,6 +1,6 @@
 services:
   healthchecks:
-    image: lscr.io/linuxserver/healthchecks:latest
+    image: lscr.io/linuxserver/healthchecks:version-v5.1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

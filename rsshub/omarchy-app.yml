@@ -4,7 +4,7 @@ name: "RSSHub"
 tagline: "Easy to use, and extensible RSS feed aggregator capable of generating"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/rsshub.webp
 category: files
-version: "latest"
+version: "2026-04-17"
 port: 8223
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   dayglance:
-    image: ghcr.io/krelltunez/dayglance:latest
+    image: ghcr.io/krelltunez/dayglance:5.22.0
     restart: unless-stopped
     ports:
       - "10141:80"

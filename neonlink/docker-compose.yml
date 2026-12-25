@@ -1,6 +1,6 @@
 services:
   neonlink:
-    image: neonlink:latest
+    image: alexscifier/neonlink:v1.5.1
     restart: unless-stopped
     environment:
       FASTIFY_PLUGIN_TIMEOUT: "120000"

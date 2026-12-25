@@ -1,6 +1,6 @@
 services:
   gateway:
-    image: ghcr.io/getumbrel/openclaw-umbrel:2026.9.36@sha256:28d23a27bce7fc8ee2ad815ca26ee548ab14b56ff66c0c136f74c717d013a3c0
+    image: ghcr.io/getumbrel/openclaw-umbrel:2026.12.13@sha256:22cda6a6e90c5a6009eb58acfa618970a850f25d95efa3739a3253de01b0e5f6
     restart: unless-stopped
     user: "1000:1000"
     init: true

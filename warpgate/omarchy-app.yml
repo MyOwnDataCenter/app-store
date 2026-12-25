@@ -4,7 +4,7 @@ name: "Warpgate"
 tagline: "Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/warpgate.webp
 category: files
-version: "latest"
+version: "0.32.0"
 port: 10107
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

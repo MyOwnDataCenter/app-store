@@ -4,7 +4,7 @@ name: "ownCloud"
 tagline: "All-in-one solution for saving, synchronizing, viewing, editing and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/owncloud.webp
 category: files
-version: "latest"
+version: "11.1"
 port: 8666
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

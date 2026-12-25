@@ -4,7 +4,7 @@ name: "Dropgate Server"
 tagline: "Private file sharing, uploaded or peer-to-peer"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dropgate-server.png
 category: files
-version: "latest"
+version: "3.0.14"
 port: 52443
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

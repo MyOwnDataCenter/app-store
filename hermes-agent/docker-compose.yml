@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.1@sha256:b7976dc05ed1348011c82bff15f04064eee53e307839337c9eec0b47af79b4f1
+    image: ghcr.io/getumbrel/hermes-agent-umbrel:v0.23.6@sha256:3f1309473f9e5a084e105800f9db4879a21daa1b9410696091d30c909c08e839
     restart: unless-stopped
     command:
       - gateway

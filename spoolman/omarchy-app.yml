@@ -4,7 +4,7 @@ name: "Spoolman"
 tagline: "Keep track of your inventory of 3D-printer filament spools"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/spoolman.webp
 category: files
-version: "latest"
+version: "0.27.1"
 port: 10021
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

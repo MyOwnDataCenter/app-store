@@ -4,7 +4,7 @@ name: "GitLab"
 tagline: "Code, reviews and CI/CD in one place"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gitlab.png
 category: developer
-version: "latest"
+version: "19.7.0-ce.0"
 port: 8416
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

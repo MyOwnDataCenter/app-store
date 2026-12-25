@@ -1,6 +1,6 @@
 services:
   filegator:
-    image: filegator:latest
+    image: filegator/filegator:v8.2.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/repository:/var/www/filegator/repository"

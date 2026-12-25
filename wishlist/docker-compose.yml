@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/cmintey/wishlist
+    image: ghcr.io/cmintey/wishlist:v0.70.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/uploads:/usr/src/app/uploads"

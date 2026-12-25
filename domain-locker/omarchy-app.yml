@@ -4,7 +4,7 @@ name: "Domain Locker"
 tagline: "Domain name portfolio management and tracker"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/domain-locker.webp
 category: networking
-version: "latest"
+version: "0.3.13"
 port: 8839
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

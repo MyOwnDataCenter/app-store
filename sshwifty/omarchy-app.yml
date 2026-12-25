@@ -4,7 +4,7 @@ name: "Sshwifty"
 tagline: "SSH and Telnet connector made for the Web"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sshwifty.webp
 category: developer
-version: "latest"
+version: "0.4.12"
 port: 8274
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

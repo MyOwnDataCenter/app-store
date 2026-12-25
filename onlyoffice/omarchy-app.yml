@@ -4,7 +4,7 @@ name: "ONLYOFFICE"
 tagline: "Edit Office documents in the browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/onlyoffice.png
 category: files
-version: "latest"
+version: "10.0.0.1"
 port: 8707
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

@@ -1,6 +1,6 @@
 services:
   pingvin-share-x:
-    image: smp46/pingvin-share-x
+    image: smp46/pingvin-share-x:v2.3.0
     restart: unless-stopped
     environment:
       TRUST_PROXY: "false"

@@ -4,7 +4,7 @@ name: "Bitmagnet"
 tagline: "BitTorrent indexer, DHT crawler, content classifier and torrent search"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bitmagnet.webp
 category: media
-version: "latest"
+version: "v0.10.1"
 port: 3335
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

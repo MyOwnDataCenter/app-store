@@ -1,6 +1,6 @@
 services:
   dispatcharr:
-    image: ghcr.io/dispatcharr/dispatcharr:0.29.0
+    image: ghcr.io/dispatcharr/dispatcharr:0.35.1
     restart: unless-stopped
     environment:
       DISPATCHARR_ENV: aio

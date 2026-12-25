@@ -1,6 +1,6 @@
 services:
   homehub:
-    image: ghcr.io/surajverma/homehub:latest
+    image: ghcr.io/surajverma/homehub:v0.7.0
     restart: unless-stopped
     environment:
       SECRET_KEY: "${APP_SEED:?set APP_SEED}"

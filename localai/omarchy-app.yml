@@ -4,7 +4,7 @@ name: "LocalAI"
 tagline: "An OpenAI-compatible API running locally"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/localai.png
 category: ai
-version: "latest"
+version: "v5.3.1"
 port: 8402
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

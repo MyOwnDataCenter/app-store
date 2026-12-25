@@ -4,7 +4,7 @@ name: "Countly Community Edition"
 tagline: "Real time mobile and web analytics, crash reporting and push"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/countly-community-edition.png
 category: developer
-version: "latest"
+version: "25.03.62"
 port: 10149
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

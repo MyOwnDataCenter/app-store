@@ -4,7 +4,7 @@ name: "Beszel"
 tagline: "Lightweight server monitoring"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/beszel.png
 category: files
-version: "latest"
+version: "0.21.2"
 port: 8704
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

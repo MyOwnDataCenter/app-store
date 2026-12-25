@@ -1,6 +1,6 @@
 services:
   server:
-    image: fireflyiii/core:version-6.7.9@sha256:4409f9f0f87378ba95d40811352f4f49338d276bb638c1e6d18a5579f332fbe8
+    image: fireflyiii/core:version-6.7.23@sha256:7dcdf25e2cbed5370c4e42ddd641835f04e30fd11818befc88a3831b08214613
     restart: unless-stopped
     environment:
       APP_KEY: "${APP_SEED_32:?set APP_SEED_32}"
@@ -16,7 +16,7 @@ services:
     ports:
       - "30009:8080"
   db:
-    image: mariadb:10.9.4@sha256:f5146e2e0999a6afcf2a9134bb415ad068bf80ec29704f374f6f7dabb145738d
+    image: mariadb:10.11.20@sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71
     restart: unless-stopped
     user: "1000:1000"
     stop_grace_period: 1m

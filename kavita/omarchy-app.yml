@@ -4,7 +4,7 @@ name: "Kavita"
 tagline: "A reading server for books, comics and manga"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/kavita.png
 category: media
-version: "latest"
+version: "0.9.2.0"
 port: 5000
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

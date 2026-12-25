@@ -4,7 +4,7 @@ name: "Flowise AI"
 tagline: "Build AI agents visually"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flowise.png
 category: ai
-version: "latest"
+version: "3.1.4"
 port: 8009
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

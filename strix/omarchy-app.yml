@@ -4,7 +4,7 @@ name: "Strix"
 tagline: "Auto-discovers working stream URLs for IP cameras and generates"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/strix.png
 category: automation
-version: "latest"
+version: "2.2"
 port: 4567
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

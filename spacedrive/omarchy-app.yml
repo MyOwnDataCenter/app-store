@@ -4,7 +4,7 @@ name: "Spacedrive"
 tagline: "A file explorer across all your devices"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/spacedrive.png
 category: files
-version: "latest"
+version: "0.4.2"
 port: 9300
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

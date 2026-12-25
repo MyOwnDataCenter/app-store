@@ -4,7 +4,7 @@ name: "Endurain"
 tagline: "Fitness tracking service designed to give users full control over their"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/endurain.webp
 category: social
-version: "latest"
+version: "v0.22.4"
 port: 8865
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

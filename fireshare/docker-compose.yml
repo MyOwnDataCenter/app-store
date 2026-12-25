@@ -1,6 +1,6 @@
 services:
   fireshare:
-    image: shaneisrael/fireshare:1.9.0
+    image: shaneisrael/fireshare:1.10.2
     restart: unless-stopped
     environment:
       ADMIN_USERNAME: admin

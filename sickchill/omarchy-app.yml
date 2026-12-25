@@ -4,7 +4,7 @@ name: "Sickchill"
 tagline: "Automatic TV show downloads"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sickchill.png
 category: media
-version: "latest"
+version: "2023.6.27"
 port: 10046
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Olivetin"
 tagline: "Web interface for running Linux shell commands"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/olivetin.webp
 category: files
-version: "latest"
+version: "3000.24.3"
 port: 10025
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

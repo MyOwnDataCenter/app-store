@@ -1,6 +1,6 @@
 services:
   importer:
-    image: fireflyiii/data-importer:version-2.3.5@sha256:59f2f26ddf6eb55e84ce0d571259c9aabd6ddfcc23dd4d3825ab01ad79e34930
+    image: fireflyiii/data-importer:version-2.3.12@sha256:a63769142257d4a49b6f94e8bd283e836dbc91c5b5d7847b67b1166d7f815da7
     restart: unless-stopped
     environment:
       FIREFLY_III_URL: "http://firefly-iii_server_1:8080"

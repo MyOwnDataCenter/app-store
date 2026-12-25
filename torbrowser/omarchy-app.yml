@@ -4,7 +4,7 @@ name: "Tor Browser"
 tagline: "Tor Browser on your server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/torbrowser.png
 category: networking
-version: "latest"
+version: "15.0.17"
 port: 5832
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

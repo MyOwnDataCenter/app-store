@@ -4,7 +4,7 @@ name: "flatnotes"
 tagline: "Simple Markdown notes, stored as files"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/flatnotes.png
 category: files
-version: "latest"
+version: "v5.5.5"
 port: 8387
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

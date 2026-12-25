@@ -1,6 +1,6 @@
 services:
   watcharr:
-    image: ghcr.io/sbondco/watcharr:latest
+    image: ghcr.io/sbondco/watcharr:v4.6.1
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/data:/data"

@@ -1,6 +1,6 @@
 services:
   obsidian:
-    image: lscr.io/linuxserver/obsidian:latest
+    image: lscr.io/linuxserver/obsidian:version-v1.15.1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

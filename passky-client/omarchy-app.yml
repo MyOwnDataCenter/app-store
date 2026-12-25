@@ -4,7 +4,7 @@ name: "Passky Client"
 tagline: "The Passky password manager in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/passky-client.png
 category: files
-version: "latest"
+version: "8.1.1"
 port: 5052
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "ThinkDashboard"
 tagline: "A bookmark start page with keyboard shortcuts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/thinkdashboard.png
 category: files
-version: "latest"
+version: "v0.7.6"
 port: 8229
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

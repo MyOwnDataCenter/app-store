@@ -4,7 +4,7 @@ name: "Watcharr"
 tagline: "Add and track all the shows and movies you are watching"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/watcharr.webp
 category: media
-version: "latest"
+version: "v4.6.1"
 port: 10112
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

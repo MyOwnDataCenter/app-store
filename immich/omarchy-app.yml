@@ -4,7 +4,7 @@ name: "Immich"
 tagline: "Back up and browse your photos and videos"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/immich.png
 category: photography
-version: "latest"
+version: "v4.0.1"
 port: 2283
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

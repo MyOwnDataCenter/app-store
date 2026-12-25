@@ -1,6 +1,6 @@
 services:
   surmai_server:
-    image: ghcr.io/rohitkumbhar/surmai:main
+    image: ghcr.io/rohitkumbhar/surmai:v0.6.6
     restart: unless-stopped
     environment:
       SURMAI_ADMIN_EMAIL: "admin@example.com"

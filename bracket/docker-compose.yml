@@ -1,6 +1,6 @@
 services:
   bracket:
-    image: ghcr.io/evroon/bracket
+    image: ghcr.io/evroon/bracket:v3.0.0-rc1
     restart: unless-stopped
     environment:
       ENVIRONMENT: DEVELOPMENT
@@ -15,7 +15,7 @@ services:
     ports:
       - "10098:8400"
   postgres:
-    image: postgres
+    image: postgres:19.0
     restart: unless-stopped
     environment:
       POSTGRES_DB: bracket_dev

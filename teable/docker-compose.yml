@@ -1,6 +1,6 @@
 services:
   teable:
-    image: teableio/teable:latest
+    image: teableio/teable:release.2026-12-23T13-42-39Z.4470
     restart: unless-stopped
     environment:
       TZ: "${TZ:-UTC}"

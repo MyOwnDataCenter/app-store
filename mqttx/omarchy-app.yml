@@ -4,7 +4,7 @@ name: "MQTTX"
 tagline: "Test and debug MQTT"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/mqttx.png
 category: files
-version: "latest"
+version: "v1.14.1"
 port: 8217
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Yamtrack"
 tagline: "Track the shows, movies, games and books you enjoy"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/yamtrack.png
 category: media
-version: "latest"
+version: "0.26.3"
 port: 8036
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

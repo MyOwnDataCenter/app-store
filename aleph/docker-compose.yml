@@ -16,7 +16,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/elasticsearch-data:/usr/share/elasticsearch/data"
   redis:
-    image: redis:alpine
+    image: redis:8.12.2-alpine
     restart: unless-stopped
     command:
       - redis-server

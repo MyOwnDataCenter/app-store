@@ -1,6 +1,6 @@
 services:
   kiwix:
-    image: ghcr.io/kiwix/kiwix-serve:latest
+    image: ghcr.io/kiwix/kiwix-serve:4.0.0
     restart: unless-stopped
     command: '*.zim'
     volumes:

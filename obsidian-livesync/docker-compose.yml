@@ -1,6 +1,6 @@
 services:
   obsidian-livesync:
-    image: couchdb:3.5.3
+    image: couchdb:3.5.4
     restart: unless-stopped
     environment:
       COUCHDB_USER: admin

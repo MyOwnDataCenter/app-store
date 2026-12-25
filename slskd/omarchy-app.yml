@@ -4,7 +4,7 @@ name: "SLSKD"
 tagline: "Modern client-server application for the Soulseek file sharing network"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/slskd.webp
 category: files
-version: "latest"
+version: "0.26.2"
 port: 5030
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

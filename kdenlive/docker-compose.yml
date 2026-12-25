@@ -1,6 +1,6 @@
 services:
   kdenlive:
-    image: lscr.io/linuxserver/kdenlive:latest
+    image: lscr.io/linuxserver/kdenlive:version-26.12.0-2
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

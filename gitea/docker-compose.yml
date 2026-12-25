@@ -1,6 +1,6 @@
 services:
   gitea:
-    image: docker.gitea.com/gitea:latest
+    image: docker.gitea.com/gitea:28.5.0
     restart: unless-stopped
     environment:
       USER_UID: ${PUID:-1000}

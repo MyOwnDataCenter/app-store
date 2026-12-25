@@ -4,7 +4,7 @@ name: "Sure"
 tagline: "Personal finance application for everyone (fork of Maybe)"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/sure.webp
 category: finance
-version: "latest"
+version: "0.7.7"
 port: 3064
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

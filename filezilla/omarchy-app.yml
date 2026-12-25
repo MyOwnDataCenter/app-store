@@ -4,7 +4,7 @@ name: "FileZilla"
 tagline: "Transfer files over FTP and SFTP"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/filezilla.png
 category: networking
-version: "latest"
+version: "3.69.6-1"
 port: 3041
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

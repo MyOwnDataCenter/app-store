@@ -1,6 +1,6 @@
 services:
   web:
-    image: wger/server:2.7@sha256:eb6e30666ae3058f3094b6030ab661fa3062c9e2ab33c72b554031acf37a3104
+    image: wger/server:2.7.0@sha256:1c5789b93bfe5eed0b7287255782d9177027b255de2b22b59f511a693a48db04
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -19,7 +19,7 @@ services:
       - cache
       - powersync_setup
   powersync_setup:
-    image: wger/server:2.7@sha256:eb6e30666ae3058f3094b6030ab661fa3062c9e2ab33c72b554031acf37a3104
+    image: wger/server:2.7.0@sha256:1c5789b93bfe5eed0b7287255782d9177027b255de2b22b59f511a693a48db04
     restart: unless-stopped
     user: "1000:1000"
     command: ./manage.py setup-powersync-storage
@@ -30,7 +30,7 @@ services:
     depends_on:
       - db
   powersync:
-    image: journeyapps/powersync-service:1.22.0@sha256:2d5084910f03a029174ebc7f7ce0c0d2c43e932ead63a2d87b919e90ebbb0e77
+    image: journeyapps/powersync-service:1.32.4@sha256:4b6ea04c510abac8fd3854690cfa0445224cc8327afa3328b125e60adfc91a77
     restart: unless-stopped
     command:
       - start
@@ -62,7 +62,7 @@ services:
     ports:
       - "8450:80"
   db:
-    image: postgres:17.5-alpine@sha256:6567bca8d7bc8c82c5922425a0baee57be8402df92bae5eacad5f01ae9544daa
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     restart: unless-stopped
     user: "1000:1000"
     command:
@@ -88,13 +88,13 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/postgres-data:/var/lib/postgresql/data/"
   cache:
-    image: redis:8.0.3-alpine@sha256:25c0ae32c6c2301798579f5944af53729766a18eff5660bbef196fc2e6214a9c
+    image: redis:8.12.2-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
     restart: unless-stopped
     user: "1000:1000"
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis-data:/data"
   celery_worker:
-    image: wger/server:2.7@sha256:eb6e30666ae3058f3094b6030ab661fa3062c9e2ab33c72b554031acf37a3104
+    image: wger/server:2.7.0@sha256:1c5789b93bfe5eed0b7287255782d9177027b255de2b22b59f511a693a48db04
     restart: unless-stopped
     user: "1000:1000"
     command: /start-worker
@@ -107,7 +107,7 @@ services:
     depends_on:
       - web
   celery_beat:
-    image: wger/server:2.7@sha256:eb6e30666ae3058f3094b6030ab661fa3062c9e2ab33c72b554031acf37a3104
+    image: wger/server:2.7.0@sha256:1c5789b93bfe5eed0b7287255782d9177027b255de2b22b59f511a693a48db04
     restart: unless-stopped
     user: "1000:1000"
     command: /start-beat

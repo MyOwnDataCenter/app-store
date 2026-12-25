@@ -4,7 +4,7 @@ name: "OneDev"
 tagline: "Git hosting with built-in CI"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/onedev.png
 category: developer
-version: "latest"
+version: "17.2.13"
 port: 6610
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Neko"
 tagline: "Virtual browser that runs in docker and uses WebRTC"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/neko.webp
 category: networking
-version: "latest"
+version: "3.2"
 port: 3880
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

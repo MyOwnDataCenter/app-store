@@ -4,7 +4,7 @@ name: "Pastefy"
 tagline: "Beautiful, simple and easy to deploy Pastebin with optional client"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/pastefy.webp
 category: developer
-version: "latest"
+version: "7.2.7"
 port: 9900
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

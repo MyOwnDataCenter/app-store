@@ -1,6 +1,6 @@
 services:
   wikijs:
-    image: ghcr.io/requarks/wiki:2
+    image: ghcr.io/requarks/wiki:2.5.317
     restart: unless-stopped
     environment:
       DB_TYPE: sqlite

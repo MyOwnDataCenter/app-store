@@ -4,7 +4,7 @@ name: "Invio"
 tagline: "Simple invoicing for freelancers"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/invio.png
 category: finance
-version: "latest"
+version: "v2.7.2"
 port: 8037
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

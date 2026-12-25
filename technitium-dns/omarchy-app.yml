@@ -4,7 +4,7 @@ name: "Technitium DNS Server"
 tagline: "A full DNS server for your network"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/technitium-dns.png
 category: networking
-version: "latest"
+version: "15.6.2"
 port: 5380
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "linkding"
 tagline: "A tidy, fast bookmark manager"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/linkding.png
 category: files
-version: "latest"
+version: "1.47.0"
 port: 9090
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

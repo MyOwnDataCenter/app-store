@@ -1,6 +1,6 @@
 services:
   siyuan:
-    image: b3log/siyuan:v3.8.10
+    image: b3log/siyuan:v3.9.1
     restart: unless-stopped
     user: "1000:1000"
     command:

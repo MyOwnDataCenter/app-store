@@ -4,7 +4,7 @@ name: "wger"
 tagline: "Web-based personal workout, fitness and weight logger/tracker"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/wger.webp
 category: files
-version: "latest"
+version: "2.7.0"
 port: 8450
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

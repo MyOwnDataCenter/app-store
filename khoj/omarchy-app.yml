@@ -4,7 +4,7 @@ name: "Khoj"
 tagline: "Your AI second brain"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/khoj.webp
 category: ai
-version: "latest"
+version: "1.42.0"
 port: 10104
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

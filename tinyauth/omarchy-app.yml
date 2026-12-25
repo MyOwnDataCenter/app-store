@@ -4,7 +4,7 @@ name: "Tinyauth"
 tagline: "A tiny login screen for your apps"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/tinyauth.png
 category: developer
-version: "latest"
+version: "v5.2.0"
 port: 8701
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

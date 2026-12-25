@@ -1,6 +1,6 @@
 services:
   icewhale-stable-diffusion-webui:
-    image: johnguan/stable-diffusion-webui:latest
+    image: johnguan/stable-diffusion-webui:v1.7.0
     restart: unless-stopped
     environment:
       NVIDIA_VISIBLE_DEVICES: all

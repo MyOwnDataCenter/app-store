@@ -4,7 +4,7 @@ name: "Gupt"
 tagline: "Encrypted chat and notes with no accounts"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gupt.png
 category: social
-version: "latest"
+version: "6.2.5"
 port: 10012
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

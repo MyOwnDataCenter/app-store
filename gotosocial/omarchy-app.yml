@@ -4,7 +4,7 @@ name: "GoToSocial"
 tagline: "A light ActivityPub social server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gotosocial.png
 category: social
-version: "latest"
+version: "0.22.6"
 port: 8708
 path: ""
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).

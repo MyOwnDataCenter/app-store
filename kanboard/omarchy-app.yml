@@ -4,7 +4,7 @@ name: "Kanboard"
 tagline: "Simple visual task board"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/kanboard.webp
 category: developer
-version: "latest"
+version: "v1.2.60"
 port: 10019
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

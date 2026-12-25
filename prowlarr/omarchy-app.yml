@@ -4,7 +4,7 @@ name: "Prowlarr"
 tagline: "One place to manage indexers for Sonarr, Radarr and Lidarr"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prowlarr.png
 category: media
-version: "latest"
+version: "3.2.1.5871"
 port: 9696
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

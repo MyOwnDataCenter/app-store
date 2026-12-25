@@ -4,7 +4,7 @@ name: "Affine"
 tagline: "Docs, whiteboards and databases in one"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/affine.png
 category: files
-version: "latest"
+version: "0.27.4"
 port: 10009
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

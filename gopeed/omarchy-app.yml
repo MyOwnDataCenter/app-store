@@ -4,7 +4,7 @@ name: "Gopeed"
 tagline: "A fast download manager"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/gopeed.png
 category: media
-version: "latest"
+version: "v1.9.3"
 port: 10043
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

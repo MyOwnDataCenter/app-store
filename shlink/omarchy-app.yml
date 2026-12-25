@@ -4,7 +4,7 @@ name: "Shlink"
 tagline: "URL shortener with REST API and command line interface"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/shlink.webp
 category: files
-version: "latest"
+version: "5.1.8"
 port: 8207
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

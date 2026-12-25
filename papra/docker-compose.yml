@@ -1,6 +1,6 @@
 services:
   papra:
-    image: ghcr.io/papra-hq/papra:latest
+    image: ghcr.io/papra-hq/papra:26.8.0-rootless
     restart: unless-stopped
     environment:
       AUTH_SECRET: "${APP_SEED:?set APP_SEED}"

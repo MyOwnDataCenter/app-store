@@ -4,7 +4,7 @@ name: "DB Browser for SQLite"
 tagline: "Open and edit SQLite databases"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sqlitebrowser.png
 category: developer
-version: "latest"
+version: "3.13.1-r1"
 port: 3027
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

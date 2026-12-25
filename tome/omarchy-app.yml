@@ -4,7 +4,7 @@ name: "Tome"
 tagline: "Ebook and manga library server with web reader, OPDS and metadata"
 icon: https://raw.githubusercontent.com/bndct-devops/tome/main/frontend/public/pwa-512x512.png
 category: media
-version: "latest"
+version: "3.5.1"
 port: 10123
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

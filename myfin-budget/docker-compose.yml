@@ -12,7 +12,7 @@ services:
     ports:
       - "3306:3306"
   myfin-api:
-    image: ghcr.io/afaneca/myfin-api:latest
+    image: ghcr.io/afaneca/myfin-api:5.8.0
     restart: unless-stopped
     environment:
       DB_NAME: myfin
@@ -34,7 +34,7 @@ services:
     depends_on:
       - db
   myfin-frontend:
-    image: ghcr.io/afaneca/myfin:latest
+    image: ghcr.io/afaneca/myfin:10.12.0
     restart: unless-stopped
     environment:
       VITE_MYFIN_BASE_API_URL: "https://myfin.domain.tld:3001"

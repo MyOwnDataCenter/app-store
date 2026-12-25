@@ -4,7 +4,7 @@ name: "Jackett"
 tagline: "Search many torrent sites from one place"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jackett.png
 category: media
-version: "latest"
+version: "v0.25.267"
 port: 9117
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   psitransfer:
-    image: psitrax/psitransfer:v2.4.1
+    image: psitrax/psitransfer:v2.4.8
     restart: unless-stopped
     environment:
       PSITRANSFER_ADMIN_PASS: "${APP_PASSWORD:?set APP_PASSWORD}"

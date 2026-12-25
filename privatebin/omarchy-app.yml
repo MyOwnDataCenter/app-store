@@ -4,7 +4,7 @@ name: "PrivateBin"
 tagline: "Minimalist pastebin/discussion board where the server has zero"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/privatebin.webp
 category: files
-version: "latest"
+version: "2.1.1"
 port: 3070
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

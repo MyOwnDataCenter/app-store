@@ -4,7 +4,7 @@ name: "CTFd"
 tagline: "Run capture-the-flag competitions"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/ctfd.png
 category: files
-version: "latest"
+version: "3.8.9"
 port: 8546
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Daily Stars Explorer"
 tagline: "Track GitHub repo trends with daily star insights to see growth and"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/daily-stars-explorer.png
 category: developer
-version: "latest"
+version: "20261016-1248"
 port: 10145
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

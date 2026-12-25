@@ -4,7 +4,7 @@ name: "Answer"
 tagline: "Knowledge-based community software"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/apache-answer.webp
 category: social
-version: "latest"
+version: "2.0.4"
 port: 9080
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

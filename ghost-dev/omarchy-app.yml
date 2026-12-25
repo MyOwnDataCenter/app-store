@@ -4,7 +4,7 @@ name: "Ghost Development"
 tagline: "Just a blogging platform"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/ghost.webp
 category: social
-version: "latest"
+version: "5.130.6"
 port: 8225
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

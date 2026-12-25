@@ -4,7 +4,7 @@ name: "Lidarr on Steroids"
 tagline: "Lidarr with Deezer downloads built in"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lidarr-deemix.png
 category: media
-version: "latest"
+version: "1.5.2"
 port: 8186
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

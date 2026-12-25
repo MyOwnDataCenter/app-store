@@ -4,7 +4,7 @@ name: "LibreSpeed"
 tagline: "Test the speed between your devices and your server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/librespeed.png
 category: networking
-version: "latest"
+version: "v6.3.3"
 port: 8097
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

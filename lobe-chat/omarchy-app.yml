@@ -4,7 +4,7 @@ name: "Lobe Hub"
 tagline: "A polished chat interface for many AI models"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lobe-chat.png
 category: ai
-version: "latest"
+version: "1.143.3"
 port: 3210
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

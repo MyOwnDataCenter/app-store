@@ -4,7 +4,7 @@ name: "CryptPad"
 tagline: "Collaboration suite built to enable collaboration, synchronizing"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cryptpad.webp
 category: files
-version: "latest"
+version: "2026.10.2"
 port: 10129
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Palmr"
 tagline: "Share files with a link"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/palmr.png
 category: files
-version: "latest"
+version: "v3.3.2-beta"
 port: 5487
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

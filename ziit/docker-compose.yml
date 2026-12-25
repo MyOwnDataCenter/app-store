@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/0pandadev/ziit:v1.2.2
+    image: ghcr.io/0pandadev/ziit:v1.3.5
     restart: unless-stopped
     environment:
       NUXT_DATABASE_URL: "postgresql://postgres:${APP_PASSWORD:?set APP_PASSWORD}@postgres:5432/ziit"

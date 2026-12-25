@@ -4,7 +4,7 @@ name: "DumbPad"
 tagline: "A shared notepad that autosaves"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dumbpad.png
 category: files
-version: "latest"
+version: "1.0.5"
 port: 3014
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

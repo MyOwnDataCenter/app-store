@@ -1,6 +1,6 @@
 services:
   ombi:
-    image: linuxserver/ombi:4.53.5
+    image: linuxserver/ombi:4.53.10
     restart: unless-stopped
     environment:
       BASE_URL: /ombi

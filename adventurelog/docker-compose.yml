@@ -1,6 +1,6 @@
 services:
   web:
-    image: ghcr.io/seanmorley15/adventurelog-frontend:v0.13.1@sha256:568b1be1c42f456df066a8bb55be8ce0046b2c6fc96b1650db5d2162eb4f1ce9
+    image: ghcr.io/seanmorley15/adventurelog-frontend:v0.14.0@sha256:f3f4642d8d09ebd04e23d54aa61f5892a5d6e20bd4285e34e1b761ee4935d23e
     restart: unless-stopped
     environment:
       PUBLIC_SERVER_URL: "http://server:8000"
@@ -21,7 +21,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/postgresql/data/"
   server:
-    image: ghcr.io/seanmorley15/adventurelog-backend:v0.13.1@sha256:8c45e21f95875ccd35a6e68f7da72504df9e837d6ee703379512cb8de6a67082
+    image: ghcr.io/seanmorley15/adventurelog-backend:v0.14.0@sha256:741a11ab16f53de555149f9750178873dd75b5ff1cb189fc6d55b577f26fbdc6
     restart: unless-stopped
     environment:
       PGHOST: db

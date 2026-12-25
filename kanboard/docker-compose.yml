@@ -1,6 +1,6 @@
 services:
   kanboard:
-    image: kanboard/kanboard:v1.2.57
+    image: kanboard/kanboard:v1.2.60
     restart: unless-stopped
     environment:
       PLUGIN_INSTALLER: "false"

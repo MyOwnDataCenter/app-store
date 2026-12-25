@@ -4,7 +4,7 @@ name: "Activepieces"
 tagline: "No-code business automation tool like Zapier or Tray"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/activepieces.webp
 category: automation
-version: "latest"
+version: "0.95.0"
 port: 8146
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

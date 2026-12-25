@@ -1,6 +1,6 @@
 services:
   nzbget:
-    image: lscr.io/linuxserver/nzbget:latest
+    image: lscr.io/linuxserver/nzbget:version-v26.3
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

@@ -4,7 +4,7 @@ name: "code-server"
 tagline: "VS Code in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/code-server.png
 category: developer
-version: "latest"
+version: "4.151.0"
 port: 8443
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

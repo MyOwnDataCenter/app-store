@@ -4,7 +4,7 @@ name: "Route96"
 tagline: "A media server for Nostr"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/route96.png
 category: social
-version: "latest"
+version: "v0.8.1"
 port: 8002
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

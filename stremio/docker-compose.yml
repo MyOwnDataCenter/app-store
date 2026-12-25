@@ -1,6 +1,6 @@
 services:
   stremio:
-    image: tsaridas/stremio-docker:v1.3.4
+    image: tsaridas/stremio-docker:v1.3.19
     restart: unless-stopped
     environment:
       NO_CORS: "1"

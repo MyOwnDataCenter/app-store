@@ -4,7 +4,7 @@ name: "Telegrapho"
 tagline: "Private copy and paste between devices"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/telegrapho.png
 category: networking
-version: "latest"
+version: "1.0.1"
 port: 3712
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

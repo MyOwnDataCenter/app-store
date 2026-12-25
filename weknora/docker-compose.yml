@@ -1,6 +1,6 @@
 services:
   weknora:
-    image: wechatopenai/weknora-ui:v0.2.14
+    image: wechatopenai/weknora-ui:v0.9.1
     restart: unless-stopped
     environment:
       MAX_FILE_SIZE_MB: "50"
@@ -9,7 +9,7 @@ services:
     ports:
       - "1080:80"
   app:
-    image: wechatopenai/weknora-app:v0.2.14
+    image: wechatopenai/weknora-app:v0.9.1
     restart: unless-stopped
     environment:
       OTEL_EXPORTER_OTLP_ENDPOINT: "jaeger:4317"
@@ -58,7 +58,7 @@ services:
       - weknora-postgres
       - weknora-docreader
   weknora-docreader:
-    image: wechatopenai/weknora-docreader:v0.2.14
+    image: wechatopenai/weknora-docreader:v0.9.1
     restart: unless-stopped
     environment:
       MAX_FILE_SIZE_MB: "50"
@@ -67,7 +67,7 @@ services:
       MINIO_SECRET_ACCESS_KEY: "${APP_SEED:?set APP_SEED}"
       MINIO_BUCKET_NAME: weknora
   weknora-postgres:
-    image: paradedb/paradedb:v0.18.9-pg17
+    image: paradedb/paradedb:v0.28.4-pg17
     restart: unless-stopped
     stop_grace_period: 1m
     environment:
@@ -77,7 +77,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/data:/var/lib/postgresql/data"
   weknora-redis:
-    image: redis:7.0-alpine
+    image: redis:7.4.12-alpine
     restart: unless-stopped
     command:
       - redis-server
@@ -113,7 +113,7 @@ services:
       - "14250:14250"
       - "14268:14268"
   neo4j:
-    image: neo4j:2025.10.1
+    image: neo4j:2025.12.1
     restart: unless-stopped
     environment:
       NEO4J_AUTH: neo4j/password
@@ -124,7 +124,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/neo4j-data:/data"
   qdrant:
-    image: qdrant/qdrant:v1.16.2
+    image: qdrant/qdrant:v1.21.0
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/storage:/qdrant/storage"

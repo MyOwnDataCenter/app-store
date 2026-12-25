@@ -4,7 +4,7 @@ name: "MySpeed"
 tagline: "Track your internet speed over time"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/myspeed.png
 category: networking
-version: "latest"
+version: "1.0.9"
 port: 5216
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

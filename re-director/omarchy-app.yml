@@ -4,7 +4,7 @@ name: "re:Director"
 tagline: "Simple domain redirection management tool"
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/webp/re-director.webp
 category: files
-version: "latest"
+version: "0.1.0"
 port: 10121
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   web:
-    image: outlinewiki/outline:1.12.0@sha256:25d6a2ced2f1f0cf03c09abd776d87ba31941ed96d3a99992aa84b3bd0afc074
+    image: outlinewiki/outline:1.14.1@sha256:72281a2664d5128729f28c649595a3f32e3910db272b5c97da3389e759958c87
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -32,7 +32,7 @@ services:
     ports:
       - "8942:3000"
   db:
-    image: postgres:17.9-alpine@sha256:778d0b486d6daa02b77434d0358ec57a1b21fd8b6d22ac2eef56a33e816928f6
+    image: postgres:17.12-alpine@sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325
     restart: unless-stopped
     user: "1000:1000"
     environment:
@@ -42,13 +42,13 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db:/var/lib/postgresql/data"
   redis:
-    image: redis:8.4.2-alpine@sha256:812a2556fa70318d980d248a65f62a3bdb72c0882e90d96e50d5c8cf2bed438d
+    image: redis:8.12.2-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
     restart: unless-stopped
     user: "1000:1000"
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis:/data"
   dex:
-    image: dexidp/dex:v2.45.1@sha256:8499afd690c437f52301efd2b05b2455da5bd2dfc20332cd697dc9937f808462
+    image: dexidp/dex:v2.46.1@sha256:65b72ca0f4b0bf6d4ada84ec21da8851782563404ac7b8f926923d27ceced9ab
     restart: unless-stopped
     user: "1000:1000"
     command:

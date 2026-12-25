@@ -1,6 +1,6 @@
 services:
   termix:
-    image: ghcr.io/termix-ssh/termix:latest
+    image: ghcr.io/termix-ssh/termix:26.12.2
     restart: unless-stopped
     volumes:
       - ${APP_DATA_DIR:-.}/data/data:/app/data

@@ -4,7 +4,7 @@ name: "nzbfast"
 tagline: "A fast Usenet downloader"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/nzbfast.png
 category: media
-version: "latest"
+version: "1.11.0"
 port: 6790
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

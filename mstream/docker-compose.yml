@@ -1,6 +1,6 @@
 services:
   mstream:
-    image: lscr.io/linuxserver/mstream:latest
+    image: lscr.io/linuxserver/mstream:version-v6.36.1
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"

@@ -4,7 +4,7 @@ name: "Just. Download."
 tagline: "Search indexers and download in one step"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/just-download.png
 category: media
-version: "latest"
+version: "v1.0.9"
 port: 3684
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -1,6 +1,6 @@
 services:
   this-week-in-past:
-    image: rouhim/this-week-in-past
+    image: rouhim/this-week-in-past:4.1.24
     restart: unless-stopped
     volumes:
       - "${APP_DATA_DIR:-.}/data/~/Pictures/:/resources:ro"

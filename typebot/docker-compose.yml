@@ -8,13 +8,13 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/db-data:/var/lib/postgresql/data"
   typebot-redis:
-    image: redis:alpine
+    image: redis:8.12.2-alpine
     restart: unless-stopped
     command: "--save 60 1 --loglevel warning"
     volumes:
       - "${APP_DATA_DIR:-.}/data/redis-data:/data"
   typebot-builder:
-    image: baptistearno/typebot-builder:latest
+    image: baptistearno/typebot-builder:3.21.0
     restart: unless-stopped
     environment:
       REDIS_URL: "redis://typebot-redis:6379"
@@ -24,7 +24,7 @@ services:
     ports:
       - "10099:3000"
   typebot-viewer:
-    image: baptistearno/typebot-viewer:latest
+    image: baptistearno/typebot-viewer:3.21.0
     restart: unless-stopped
     environment:
       REDIS_URL: "redis://typebot-redis:6379"

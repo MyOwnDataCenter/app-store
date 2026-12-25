@@ -1,6 +1,6 @@
 services:
   linkwarden:
-    image: ghcr.io/linkwarden/linkwarden:latest
+    image: ghcr.io/linkwarden/linkwarden:v2.18.0
     restart: unless-stopped
     environment:
       NEXTAUTH_URL: "http://${SERVER_IP:-localhost}:3020/api/v1/auth"

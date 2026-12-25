@@ -4,7 +4,7 @@ name: Brave
 tagline: Brave, running on your server and streamed to any device
 icon: https://raw.githubusercontent.com/linuxserver/docker-templates/master/linuxserver.io/img/brave-logo.png
 category: networking
-version: "3.2.0-2"
+version: "3.2"
 port: 38781
 # The video stream (WebRTC) reaches your device on these ports, so the server's firewall lets them in.
 openPorts: [52250, 52251, 52252, 52253, 52254, 52255, 52256, 52257, 52258, 52259]

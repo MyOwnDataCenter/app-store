@@ -4,7 +4,7 @@ name: "Dawarich"
 tagline: "Visualize your location history, track your movements, and analyze your"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/dawarich.webp
 category: files
-version: "latest"
+version: "1.26.1"
 port: 10059
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

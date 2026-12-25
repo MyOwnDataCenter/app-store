@@ -4,7 +4,7 @@ name: "PdfDing"
 tagline: "PDF manager, viewer and editor offering a seamless user experience on"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pdfding.webp
 category: files
-version: "latest"
+version: "v1.15.1"
 port: 10053
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

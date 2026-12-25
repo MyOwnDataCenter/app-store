@@ -4,7 +4,7 @@ name: "CloudBeaver"
 tagline: "Manage databases, supports PostgreSQL, MySQL, SQLite and more"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/cloudbeaver.webp
 category: developer
-version: "latest"
+version: "26.3.1"
 port: 8978
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

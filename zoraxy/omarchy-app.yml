@@ -4,7 +4,7 @@ name: "Zoraxy"
 tagline: "A reverse proxy with a friendly dashboard"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/zoraxy.png
 category: networking
-version: "latest"
+version: "v3.3.5"
 port: 8413
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

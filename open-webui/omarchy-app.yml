@@ -4,7 +4,7 @@ name: "Open WebUI"
 tagline: "Chat with AI models running on your server"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/open-webui.png
 category: ai
-version: "latest"
+version: "v0.14.3"
 port: 3080
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

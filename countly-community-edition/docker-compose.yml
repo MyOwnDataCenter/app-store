@@ -5,7 +5,7 @@ services:
     volumes:
       - "${APP_DATA_DIR:-.}/data/mongodb_data:/bitnami"
   countly-api:
-    image: countly/api:latest
+    image: countly/api:25.03.62
     restart: unless-stopped
     environment:
       COUNTLY_PLUGINS: "mobile,web,desktop,plugins,density,locale,browser,sources,views,logger,systemlogs,populator,reports,crashes,push,star-rating,slipping-away-users,compare,server-stats,dbviewer,times-of-day,compliance-hub,alerts,onboarding,consolidate,remote-config,hooks,dashboards,sdk,data-manager"
@@ -16,7 +16,7 @@ services:
     depends_on:
       - mongodb
   countly-frontend:
-    image: countly/frontend:latest
+    image: countly/frontend:25.03.62
     restart: unless-stopped
     environment:
       COUNTLY_PLUGINS: "mobile,web,desktop,plugins,density,locale,browser,sources,views,logger,systemlogs,populator,reports,crashes,push,star-rating,slipping-away-users,compare,server-stats,dbviewer,times-of-day,compliance-hub,alerts,onboarding,consolidate,remote-config,hooks,dashboards,sdk,data-manager"

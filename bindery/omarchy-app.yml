@@ -4,7 +4,7 @@ name: "Bindery"
 tagline: "Folder-watching converter for e-books and comics"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/bindery.webp
 category: media
-version: "latest"
+version: "4.3.2"
 port: 10087
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

@@ -4,7 +4,7 @@ name: "Morphos server"
 tagline: "Convert images and documents"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/morphos.png
 category: files
-version: "latest"
+version: "0.6.0"
 port: 8383
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

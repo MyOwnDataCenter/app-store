@@ -4,7 +4,7 @@ name: "Pelican Panel"
 tagline: "Web application for easy management of game servers, offering a"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/pelican-panel.webp
 category: gaming
-version: "latest"
+version: "v1.0.1"
 port: 10151
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

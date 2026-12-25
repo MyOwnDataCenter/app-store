@@ -4,7 +4,7 @@ name: "Atomic Server"
 tagline: "Knowledge graph database with documents (similar to Notion), tables"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/atomic-server.png
 category: files
-version: "latest"
+version: "v0.42.2"
 port: 10079
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

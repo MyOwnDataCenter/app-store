@@ -4,7 +4,7 @@ name: "Networking Toolbox"
 tagline: "Network tools in your browser"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/networkingtoolbox.png
 category: networking
-version: "latest"
+version: "1.6.0"
 port: 3022
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

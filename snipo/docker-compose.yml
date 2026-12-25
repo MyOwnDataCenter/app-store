@@ -1,6 +1,6 @@
 services:
   snipo:
-    image: ghcr.io/mohamedelashri/snipo:latest
+    image: ghcr.io/mohamedelashri/snipo:2.2.8
     restart: unless-stopped
     user: "1000:1000"
     environment:

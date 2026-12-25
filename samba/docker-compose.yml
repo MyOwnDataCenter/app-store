@@ -8,7 +8,7 @@ services:
     ports:
       - "9445:80"
   server:
-    image: dockurr/samba:4.23.5@sha256:63428d1cb6c1ace60cfa782c1d6c9e4b3686044fc47600c97055e6b62e9bb5fa
+    image: dockurr/samba:4.23.10@sha256:2a0452a12b7a244a22f18d0f233101bb8d4952b5500ae263905e3b9dad3bf2ae
     restart: unless-stopped
     environment:
       USER: umbrel

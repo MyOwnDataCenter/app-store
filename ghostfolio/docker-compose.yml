@@ -1,6 +1,6 @@
 services:
   ghostfolio:
-    image: ghostfolio/ghostfolio:latest
+    image: ghostfolio/ghostfolio:3.108.0
     restart: unless-stopped
     environment:
       ACCESS_TOKEN_SALT: "${APP_SEED:?set APP_SEED}"

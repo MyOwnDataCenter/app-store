@@ -4,7 +4,7 @@ name: "Firefly III"
 tagline: "Modern financial manager"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/firefly-iii.webp
 category: finance
-version: "latest"
+version: "6.7.23"
 port: 30009
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:

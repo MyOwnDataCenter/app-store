@@ -4,7 +4,7 @@ name: "Langflow"
 tagline: "Build AI workflows visually"
 icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/langflow.png
 category: ai
-version: "latest"
+version: "1.14.1"
 port: 7660
 # Which service and container port is the web page (My Own Data Center puts its sign-in in front of it).
 web:
