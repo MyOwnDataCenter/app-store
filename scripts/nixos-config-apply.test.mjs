@@ -37,15 +37,34 @@ exit 0
 `)
 	await writeFile(join(bin, 'systemd-run'), `#!/bin/sh
 echo "systemd-run $*" >> "${log}"
+envfile="${join(dir, 'unit.env')}"
+: > "$envfile"
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --setenv=*) printf '%s\\n' "\${1#--setenv=}" >> "$envfile" ;;
+    --wait|--collect) ;;
+    --unit=*) ;;
+    --*) echo "unexpected systemd-run flag $1" >&2; exit 2 ;;
+    *) break ;;
+  esac
+  shift
+done
+exec /usr/bin/env -i /bin/sh -c '
+  while IFS= read -r line; do
+    [ -n "$line" ] || continue
+    export "$line"
+  done < "$1"
+  shift
+  exec "$@"
+' sh "$envfile" "$@"
+`)
+	await writeFile(join(bin, 'nixos-rebuild'), `#!/bin/sh
+echo "nixos-rebuild $*" >> "${log}"
 if [ "${rebuild}" = fail ]; then exit 1; fi
 if [ "${rebuild}" = switch ]; then
   ln -sfn "${join(dir, 'new-system')}" "${join(dir, 'current')}"
 fi
 exit 0
-`)
-	await writeFile(join(bin, 'nixos-rebuild'), `#!/bin/sh
-echo "nixos-rebuild $*" >> "${log}"
-exit 1
 `)
 	for (const name of ['systemctl', 'systemd-run', 'nixos-rebuild']) await chmod(join(bin, name), 0o755)
 	return {dir, mount, dest, bin, state, log, stamp: join(state, 'stamp'), pending: join(state, 'pending')}
@@ -98,7 +117,7 @@ test('rebuild runs outside the apply service', async () => {
 	assert.equal(result.status, 0, result.stderr)
 	const log = await readFile(fx.log, 'utf8')
 	assert.match(log, /systemd-run .*--unit=modc-nixos-config-rebuild/)
-	assert.doesNotMatch(log, /^nixos-rebuild switch/m)
+	assert.match(log, /^nixos-rebuild switch$/m)
 	assert.equal((await readFile(fx.stamp, 'utf8')).trim().length > 0, true)
 })
 
@@ -115,6 +134,27 @@ test('a finished switch that never stamped reboots without rebuilding again', as
 	const log = await readFile(fx.log, 'utf8')
 	assert.equal(log.split('systemd-run').length - 1, 1)
 	assert.match(log, /systemctl reboot/)
+})
+
+test('the rebuild unit is given PATH and NIX_PATH', async () => {
+	const fx = await fixture({rebuild: 'switch'})
+	const result = run(fx)
+	assert.equal(result.status, 0, result.stderr)
+	const log = await readFile(fx.log, 'utf8')
+	assert.match(log, /systemd-run .*--setenv=PATH=/)
+	assert.match(log, /systemd-run .*--setenv=NIX_PATH=nixos-config=/)
+})
+
+test('the rebuild unit stamps and reboots, not the apply script', async () => {
+	const fx = await fixture({rebuild: 'switch'})
+	const result = run(fx)
+	assert.equal(result.status, 0, result.stderr)
+	const log = await readFile(fx.log, 'utf8')
+	assert.match(log, /systemd-run .* --finish/)
+	assert.doesNotMatch(log, /systemd-run .* nixos-rebuild switch/)
+	assert.match(log, /^nixos-rebuild switch$/m)
+	assert.match(log, /^systemctl reboot$/m)
+	assert.equal((await readFile(fx.stamp, 'utf8')).trim().length > 0, true)
 })
 
 test('a rebuild already running is left alone', async () => {

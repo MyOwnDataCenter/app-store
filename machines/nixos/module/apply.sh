@@ -5,6 +5,21 @@ PENDING=${MODC_NIXOS_PENDING:-/var/lib/modc/nixos-config.pending}
 DEST=${MODC_NIXOS_DEST:-/etc/nixos}
 BOOTED=${MODC_NIXOS_BOOTED:-/run/booted-system}
 CURRENT=${MODC_NIXOS_CURRENT:-/run/current-system}
+
+if [ "${1:-}" = --finish ]; then
+  if ! nixos-rebuild switch; then
+    rm -f "$PENDING"
+    echo "modc-nixos-config: nixos-rebuild failed" >&2
+    exit 1
+  fi
+  printf '%s\n' "$MODC_NIXOS_NEW" > "$STAMP"
+  rm -f "$PENDING"
+  if [ "$(readlink -f "$BOOTED")" != "$(readlink -f "$CURRENT")" ]; then
+    systemctl reboot
+  fi
+  exit 0
+fi
+
 mkdir -p "$(dirname "$STAMP")" "$DEST"
 for i in $(seq 1 60); do
   if [ -d "$MOUNT" ] && [ -f "$MOUNT/configuration.nix" ]; then break; fi
@@ -51,14 +66,19 @@ if [ -f "$MOUNT/nix-cache.conf" ]; then
   cp -a "$MOUNT/nix-cache.conf" /etc/nix/nix.conf.d/99-modc-cache.conf
 fi
 printf '%s\n' "$NEW" > "$PENDING"
-export NIX_PATH="nixos-config=$DEST/configuration.nix:nixpkgs=flake:nixpkgs"
-if ! systemd-run --wait --collect --unit=modc-nixos-config-rebuild nixos-rebuild switch; then
+NIX_PATH="nixos-config=$DEST/configuration.nix:nixpkgs=flake:nixpkgs"
+# Activation can stop this service. The rebuild unit stamps and reboots on its own.
+if ! systemd-run --wait --collect --unit=modc-nixos-config-rebuild \
+  --setenv=PATH="$PATH" \
+  --setenv=NIX_PATH="$NIX_PATH" \
+  --setenv=MODC_NIXOS_STAMP="$STAMP" \
+  --setenv=MODC_NIXOS_PENDING="$PENDING" \
+  --setenv=MODC_NIXOS_BOOTED="$BOOTED" \
+  --setenv=MODC_NIXOS_CURRENT="$CURRENT" \
+  --setenv=MODC_NIXOS_NEW="$NEW" \
+  /bin/sh "$0" --finish
+then
   rm -f "$PENDING"
   echo "modc-nixos-config: nixos-rebuild failed" >&2
   exit 1
-fi
-printf '%s\n' "$NEW" > "$STAMP"
-rm -f "$PENDING"
-if [ "$(readlink -f "$BOOTED")" != "$(readlink -f "$CURRENT")" ]; then
-  systemctl reboot
 fi
