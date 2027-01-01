@@ -129,6 +129,9 @@ of their owners.
 Each entry points at the publisher's own cloud image and checksum file; My Own Data Center refuses any
 download that doesn't match. No hashes are stored here, so "latest" entries stay valid.
 
+An image that asks for a disk password is listed in `encryptedImages`, not `images`. A server that
+does not know that field only reads `images`, so it never offers the image.
+
 ## My Own Data Center
 
 My Own Data Center reads this store natively; it's the store every server starts with. Each app has an `omarchy-app.yml` (its listing in My Own Data Center) next to the
