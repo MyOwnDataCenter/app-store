@@ -86,7 +86,8 @@ they listen only on the server's internal network.
 
 ## Add this store
 
-**My Own Data Center:** it's there already. This is the built-in store.
+**My Own Data Center:** it's there already. This is the built-in store. On the server itself, the `modc`
+command shows the address and opens the app; `modc help` lists the rest (`modc logs`, `modc restart`, `modc uninstall`).
 
 **umbrelOS (the browser apps only):** App Store → ⋯ (next to search) → Community App Stores → paste
 `https://github.com/MyOwnDataCenter/app-store` → Add. umbrelOS doesn't review community stores, so only add ones
