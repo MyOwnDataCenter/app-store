@@ -133,3 +133,9 @@ download that doesn't match. No hashes are stored here, so "latest" entries stay
 
 My Own Data Center reads this store natively; it's the store every server starts with. Each app has an `omarchy-app.yml` (its listing in My Own Data Center) next to the
 listing used by umbrelOS; both share the same compose file.
+
+## License
+
+The catalog's own files in this repository — the listings, scripts, and documentation — are under the
+[MIT License](LICENSE). Each app keeps its upstream license; listing it here does not relicense the app
+or its image.
