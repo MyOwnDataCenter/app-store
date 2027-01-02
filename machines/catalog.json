@@ -280,20 +280,6 @@
       "minDiskGb": 40
     },
     {
-      "id": "up-modc-server-1.0.1c-amd64",
-      "familyId": "up",
-      "name": "Up MODC Server",
-      "variantName": "(test)",
-      "version": "1.0.1C",
-      "arch": "amd64",
-      "kind": "iso",
-      "install": "manual",
-      "url": "https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/test-1.0.1C/up-modc-server.iso",
-      "sha256": "8a6af6488631dbabb5c6e92c44ffdfb7e2cbd66f90586722a8ce018c93f432ff",
-      "sizeMb": 1286,
-      "minDiskGb": 40
-    },
-    {
       "id": "modc-os-pre-alpha-amd64",
       "familyId": "modc-os",
       "name": "MODC-OS",
