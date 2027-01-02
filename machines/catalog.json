@@ -280,31 +280,17 @@
       "minDiskGb": 40
     },
     {
-      "id": "up-modc-server-1.0.1c-amd64",
-      "familyId": "up",
-      "name": "Up MODC Server",
-      "variantName": "(test)",
-      "version": "1.0.1C",
-      "arch": "amd64",
-      "kind": "iso",
-      "install": "manual",
-      "url": "https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/test-1.0.1C/up-modc-server.iso",
-      "sha256": "8a6af6488631dbabb5c6e92c44ffdfb7e2cbd66f90586722a8ce018c93f432ff",
-      "sizeMb": 1286,
-      "minDiskGb": 40
-    },
-    {
-      "id": "modc-os-pre-alpha-amd64",
+      "id": "modc-os-1.0.1h-amd64",
       "familyId": "modc-os",
       "name": "MODC-OS",
       "variantName": "Pre-Alpha",
-      "version": "1.0.1F",
+      "version": "1.0.1H",
       "arch": "amd64",
       "kind": "iso",
       "install": "manual",
-      "url": "https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/pre-alpha-1.0.1F/up-modc-server.iso",
-      "sha256": "bdf4af8f7f5c0f9796c603eeee9119f422f9834a18a330be8ac020b27d8ce370",
-      "sizeMb": 1286,
+      "url": "https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/pre-alpha-1.0.1H/up-modc-server.iso",
+      "sha256": "afe4c3f4113d2480921c8fd34017d19c12780e3d3c0618a3833dc204750ba9ad",
+      "sizeMb": 2031,
       "minDiskGb": 40
     },
     {
