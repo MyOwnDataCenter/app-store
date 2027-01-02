@@ -38,16 +38,19 @@ test('Up Linux catalog does not keep the previous 0.6.8 pin', async () => {
 	assert.equal(catalogText.includes('6beed13c23238524e4e5418a7b40aab6b79608ecb4cdfb62b7e7eb3c3a88a013'), false)
 })
 
-test('Up MODC Server is the published test-1.0.1C ISO, installed by hand and marked test', async () => {
-	const images = (await catalog()).images.filter((image) => image.name === 'Up MODC Server')
+test('MODC-OS Pre-Alpha is the published pre-alpha-1.0.1F ISO, installed by hand, the same as the server’s own list', async () => {
+	const images = (await catalog()).images.filter((image) => image.familyId === 'modc-os')
 	assert.equal(images.length, 1)
 	const image = images[0]
-	assert.equal(image.id, 'up-modc-server-1.0.1c-amd64')
-	assert.equal(image.familyId, 'up')
-	assert.equal(image.variantName, '(test)')
+	assert.equal(image.id, 'modc-os-pre-alpha-amd64')
+	assert.equal(image.name, 'MODC-OS')
+	assert.equal(image.variantName, 'Pre-Alpha')
+	assert.equal(image.version, '1.0.1F')
 	assert.equal(image.kind, 'iso')
 	assert.equal(image.install, 'manual')
-	assert.equal(image.url, 'https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/test-1.0.1C/up-modc-server.iso')
-	assert.equal(image.sha256, '8a6af6488631dbabb5c6e92c44ffdfb7e2cbd66f90586722a8ce018c93f432ff')
+	assert.equal(image.url, 'https://github.com/MyOwnDataCenter/UP-MODC-OS/releases/download/pre-alpha-1.0.1F/up-modc-server.iso')
+	assert.equal(image.sha256, 'bdf4af8f7f5c0f9796c603eeee9119f422f9834a18a330be8ac020b27d8ce370')
 	assert.equal(image.minDiskGb, 40)
+	const catalogText = await readFile(join(ROOT, 'machines/catalog.json'), 'utf8')
+	assert.equal(catalogText.includes('test-1.0.1C'), false, 'the older test ISO is gone')
 })
